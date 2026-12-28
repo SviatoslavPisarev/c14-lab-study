@@ -1,0 +1,212 @@
+{
+ "id": "6.2",
+ "title": "This bottle is getting dangerous",
+ "era": "all",
+ "duration": 38.459999999999994,
+ "scenes": [
+  {
+   "id": "hook",
+   "pages": [
+    50
+   ],
+   "start": 0,
+   "lines": [
+    {
+     "start": 0.12,
+     "end": 3.49,
+     "phrases": [
+      {
+       "cap": "Nobody has touched this bottle for a year.",
+       "say": "Nobody has touched this bottle for a year.",
+       "start": 0.12,
+       "end": 2.603625
+      },
+      {
+       "cap": "That's the problem.",
+       "say": "That's the problem.",
+       "start": 2.603625,
+       "end": 3.49
+      }
+     ]
+    }
+   ],
+   "end": 3.6420000000000003
+  },
+  {
+   "id": "ether",
+   "pages": [
+    50
+   ],
+   "start": 3.6420000000000003,
+   "lines": [
+    {
+     "start": 3.87,
+     "end": 9.32,
+     "phrases": [
+      {
+       "cap": "Some chemicals get dangerous with age.",
+       "say": "Some chemicals get dangerous with age.",
+       "start": 3.87,
+       "end": 6.550375000000001
+      },
+      {
+       "cap": "Ethyl ether can form explosive peroxides.",
+       "say": "Ethyl ether can form explosive peroxides.",
+       "start": 6.550375000000001,
+       "end": 9.32
+      }
+     ]
+    },
+    {
+     "start": 9.52,
+     "end": 12.44,
+     "phrases": [
+      {
+       "cap": "Picric acid can explode from a shock when it dries out.",
+       "say": "Picric acid can explode from a shock when it dries out.",
+       "start": 9.52,
+       "end": 12.44
+      }
+     ]
+    }
+   ],
+   "end": 12.592
+  },
+  {
+   "id": "date",
+   "pages": [
+    50
+   ],
+   "start": 12.592,
+   "lines": [
+    {
+     "start": 12.82,
+     "end": 13.795,
+     "phrases": [
+      {
+       "cap": "So write the date.",
+       "say": "So write the date.",
+       "start": 12.82,
+       "end": 13.795
+      }
+     ]
+    },
+    {
+     "start": 13.995,
+     "end": 20.52,
+     "phrases": [
+      {
+       "cap": "If it goes bad once it's open, date it the day you open it.",
+       "say": "If it goes bad once it's open, date it the day you open it.",
+       "start": 13.995,
+       "end": 17.609541666666665
+      },
+      {
+       "cap": "If it can go bad while sealed, date it the day it arrives.",
+       "say": "If it can go bad while sealed, date it the day it arrives.",
+       "start": 17.609541666666665,
+       "end": 20.52
+      }
+     ]
+    }
+   ],
+   "end": 20.671999999999997
+  },
+  {
+   "id": "six",
+   "pages": [
+    50
+   ],
+   "start": 20.671999999999997,
+   "lines": [
+    {
+     "start": 20.9,
+     "end": 26.13,
+     "phrases": [
+      {
+       "cap": "If it passes its inspection,",
+       "say": "If it passes its inspection,",
+       "start": 20.9,
+       "end": 22.575833333333332
+      },
+      {
+       "cap": "you can keep it for 6 more months. If it fails, it goes.",
+       "say": "you can keep it for six more months. If it fails, it goes.",
+       "start": 22.575833333333332,
+       "end": 26.13
+      }
+     ]
+    }
+   ],
+   "end": 26.281999999999996
+  },
+  {
+   "id": "label",
+   "pages": [
+    50
+   ],
+   "start": 26.281999999999996,
+   "lines": [
+    {
+     "start": 26.509999999999998,
+     "end": 31.255,
+     "phrases": [
+      {
+       "cap": "And if nobody can read the label or tell what's inside?",
+       "say": "And if nobody can read the label or tell what's inside?",
+       "start": 26.509999999999998,
+       "end": 29.590708333333332
+      },
+      {
+       "cap": "Treat it as hazardous waste.",
+       "say": "Treat it as hazardous waste.",
+       "start": 29.590708333333332,
+       "end": 31.255
+      }
+     ]
+    }
+   ],
+   "end": 31.406999999999996
+  },
+  {
+   "id": "remember",
+   "pages": [
+    50
+   ],
+   "start": 31.406999999999996,
+   "lines": [
+    {
+     "start": 31.634999999999998,
+     "end": 33.419999999999995,
+     "phrases": [
+      {
+       "cap": "Remember: label it, and date it.",
+       "say": "Remember: label it, and date it.",
+       "start": 31.634999999999998,
+       "end": 33.419999999999995
+      }
+     ]
+    },
+    {
+     "start": 33.62,
+     "end": 37.16,
+     "phrases": [
+      {
+       "cap": "Date anything that ages,",
+       "say": "Date anything that ages,",
+       "start": 33.62,
+       "end": 35.22875
+      },
+      {
+       "cap": "and unknown means hazardous waste.",
+       "say": "and unknown means hazardous waste.",
+       "start": 35.22875,
+       "end": 37.16
+      }
+     ]
+    }
+   ],
+   "end": 38.459999999999994
+  }
+ ]
+}

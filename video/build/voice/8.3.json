@@ -1,0 +1,243 @@
+{
+ "id": "8.3",
+ "title": "You moved. Who did you tell?",
+ "era": "all",
+ "duration": 38.62,
+ "scenes": [
+  {
+   "id": "hook",
+   "pages": [
+    65
+   ],
+   "start": 0,
+   "lines": [
+    {
+     "start": 0.12,
+     "end": 3.45,
+     "phrases": [
+      {
+       "cap": "You moved to a new apartment.",
+       "say": "You moved to a new apartment.",
+       "start": 0.12,
+       "end": 1.9096250000000001
+      },
+      {
+       "cap": "Did you tell the Fire Department?",
+       "say": "Did you tell the Fire Department?",
+       "start": 1.9096250000000001,
+       "end": 3.45
+      }
+     ]
+    }
+   ],
+   "end": 3.6020000000000003
+  },
+  {
+   "id": "must",
+   "pages": [
+    65
+   ],
+   "start": 3.6020000000000003,
+   "lines": [
+    {
+     "start": 3.83,
+     "end": 5.915,
+     "phrases": [
+      {
+       "cap": "If you hold a C-14, you have to.",
+       "say": "If you hold a C-14, you have to.",
+       "start": 3.83,
+       "end": 5.915
+      }
+     ]
+    },
+    {
+     "start": 6.115,
+     "end": 10.365,
+     "phrases": [
+      {
+       "cap": "Report a new home address,",
+       "say": "Report a new home address,",
+       "start": 6.115,
+       "end": 7.8500000000000005
+      },
+      {
+       "cap": "and a new work location if it's on your certificate.",
+       "say": "and a new work location if it's on your certificate.",
+       "start": 7.8500000000000005,
+       "end": 10.365
+      }
+     ]
+    }
+   ],
+   "end": 10.517000000000001
+  },
+  {
+   "id": "who",
+   "pages": [
+    65
+   ],
+   "start": 10.517000000000001,
+   "lines": [
+    {
+     "start": 10.745000000000001,
+     "end": 13.285,
+     "phrases": [
+      {
+       "cap": "Don't leave it to your employer.",
+       "say": "Don't leave it to your employer.",
+       "start": 10.745000000000001,
+       "end": 12.314
+      },
+      {
+       "cap": "It's not their duty.",
+       "say": "It's not their duty.",
+       "start": 12.314,
+       "end": 13.285
+      }
+     ]
+    },
+    {
+     "start": 13.485,
+     "end": 15.434999999999999,
+     "phrases": [
+      {
+       "cap": "It's yours, and it has to be prompt.",
+       "say": "It's yours, and it has to be prompt.",
+       "start": 13.485,
+       "end": 15.434999999999999
+      }
+     ]
+    }
+   ],
+   "end": 15.587
+  },
+  {
+   "id": "rules",
+   "pages": [
+    65
+   ],
+   "start": 15.587,
+   "lines": [
+    {
+     "start": 15.815,
+     "end": 23.33,
+     "phrases": [
+      {
+       "cap": "The certificate also makes you responsible for the lab.",
+       "say": "The certificate also makes you responsible for the lab.",
+       "start": 15.815,
+       "end": 19.288333333333334
+      },
+      {
+       "cap": "You make sure that it follows the Fire Code",
+       "say": "You make sure that it follows the Fire Code",
+       "start": 19.288333333333334,
+       "end": 21.69625
+      },
+      {
+       "cap": "and the Fire Department's rules.",
+       "say": "and the Fire Department's rules.",
+       "start": 21.69625,
+       "end": 23.33
+      }
+     ]
+    }
+   ],
+   "end": 23.481999999999996
+  },
+  {
+   "id": "or",
+   "pages": [
+    25,
+    65
+   ],
+   "start": 23.481999999999996,
+   "lines": [
+    {
+     "start": 23.709999999999997,
+     "end": 27.345,
+     "phrases": [
+      {
+       "cap": "If it doesn't, you can face",
+       "say": "If it doesn't, you can face",
+       "start": 23.709999999999997,
+       "end": 24.9
+      },
+      {
+       "cap": "violations,",
+       "say": "violations,",
+       "start": 24.9,
+       "end": 25.91
+      },
+      {
+       "cap": "summonses,",
+       "say": "summonses,",
+       "start": 25.91,
+       "end": 26.63
+      },
+      {
+       "cap": "and fines.",
+       "say": "and fines.",
+       "start": 26.63,
+       "end": 27.345
+      }
+     ]
+    },
+    {
+     "start": 27.544999999999998,
+     "end": 30.72,
+     "phrases": [
+      {
+       "cap": "And for missing permits, you can lose the certificate itself.",
+       "say": "And for missing permits, you can lose the certificate itself.",
+       "start": 27.544999999999998,
+       "end": 30.72
+      }
+     ]
+    }
+   ],
+   "end": 30.871999999999996
+  },
+  {
+   "id": "remember",
+   "pages": [
+    65
+   ],
+   "start": 30.871999999999996,
+   "lines": [
+    {
+     "start": 31.099999999999998,
+     "end": 33.364999999999995,
+     "phrases": [
+      {
+       "cap": "Remember: it's your name on the certificate.",
+       "say": "Remember: it's your name on the certificate.",
+       "start": 31.099999999999998,
+       "end": 33.364999999999995
+      }
+     ]
+    },
+    {
+     "start": 33.565,
+     "end": 37.32,
+     "phrases": [
+      {
+       "cap": "If you move, report it promptly.",
+       "say": "If you move, report it promptly.",
+       "start": 33.565,
+       "end": 35.6575
+      },
+      {
+       "cap": "And keep your lab within the rules.",
+       "say": "And keep your lab within the rules.",
+       "start": 35.6575,
+       "end": 37.32
+      }
+     ]
+    }
+   ],
+   "end": 38.62
+  }
+ ]
+}

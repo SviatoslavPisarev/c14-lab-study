@@ -1,0 +1,260 @@
+{
+ "id": "7.4",
+ "title": "Don't fight this fire",
+ "era": "all",
+ "duration": 40.55,
+ "scenes": [
+  {
+   "id": "hook",
+   "pages": [
+    63
+   ],
+   "start": 0,
+   "lines": [
+    {
+     "start": 0.12,
+     "end": 3.975,
+     "phrases": [
+      {
+       "cap": "There's one fire you should never fight.",
+       "say": "There's one fire you should never fight.",
+       "start": 0.12,
+       "end": 2.3767083333333336
+      },
+      {
+       "cap": "Extinguishers don't work on it.",
+       "say": "Extinguishers don't work on it.",
+       "start": 2.3767083333333336,
+       "end": 3.975
+      }
+     ]
+    }
+   ],
+   "end": 4.127000000000001
+  },
+  {
+   "id": "leave",
+   "pages": [
+    62
+   ],
+   "start": 4.127000000000001,
+   "lines": [
+    {
+     "start": 4.355,
+     "end": 6.180000000000001,
+     "phrases": [
+      {
+       "cap": "It's a lithium-ion battery fire.",
+       "say": "It's a lithium-ion battery fire.",
+       "start": 4.355,
+       "end": 6.180000000000001
+      }
+     ]
+    },
+    {
+     "start": 6.380000000000001,
+     "end": 10.64,
+     "phrases": [
+      {
+       "cap": "Leave.",
+       "say": "Leave.",
+       "start": 6.380000000000001,
+       "end": 6.85
+      },
+      {
+       "cap": "Close the door behind you.",
+       "say": "Close the door behind you.",
+       "start": 6.85,
+       "end": 8.579333333333334
+      },
+      {
+       "cap": "Then call 911 from a safe place.",
+       "say": "Then call nine one one from a safe place.",
+       "start": 8.579333333333334,
+       "end": 10.64
+      }
+     ]
+    }
+   ],
+   "end": 10.792000000000002
+  },
+  {
+   "id": "again",
+   "pages": [
+    63,
+    64
+   ],
+   "start": 10.792000000000002,
+   "lines": [
+    {
+     "start": 11.020000000000001,
+     "end": 16.625,
+     "phrases": [
+      {
+       "cap": "The cells can explode and spread the fire.",
+       "say": "The cells can explode and spread the fire.",
+       "start": 11.020000000000001,
+       "end": 13.722833333333334
+      },
+      {
+       "cap": "And the fire can come back hours or even days later.",
+       "say": "And the fire can come back hours or even days later.",
+       "start": 13.722833333333334,
+       "end": 16.625
+      }
+     ]
+    }
+   ],
+   "end": 16.776999999999997
+  },
+  {
+   "id": "signs",
+   "pages": [
+    61
+   ],
+   "start": 16.776999999999997,
+   "lines": [
+    {
+     "start": 17.005,
+     "end": 23.16,
+     "phrases": [
+      {
+       "cap": "So watch for the warning signs.",
+       "say": "So watch for the warning signs.",
+       "start": 17.005,
+       "end": 19.03470833333333
+      },
+      {
+       "cap": "It's hot,",
+       "say": "It's hot,",
+       "start": 19.03470833333333,
+       "end": 19.559708333333333
+      },
+      {
+       "cap": "it changed shape,",
+       "say": "it changed shape,",
+       "start": 19.559708333333333,
+       "end": 20.533875
+      },
+      {
+       "cap": "it's leaking,",
+       "say": "it's leaking,",
+       "start": 20.533875,
+       "end": 21.304666666666666
+      },
+      {
+       "cap": "or it smells or sounds strange.",
+       "say": "or it smells or sounds strange.",
+       "start": 21.304666666666666,
+       "end": 23.16
+      }
+     ]
+    }
+   ],
+   "end": 23.311999999999998
+  },
+  {
+   "id": "charge",
+   "pages": [
+    62
+   ],
+   "start": 23.311999999999998,
+   "lines": [
+    {
+     "start": 23.54,
+     "end": 28.5,
+     "phrases": [
+      {
+       "cap": "Charge it straight from a wall outlet,",
+       "say": "Charge it straight from a wall outlet,",
+       "start": 23.54,
+       "end": 25.74233333333333
+      },
+      {
+       "cap": "never overnight,",
+       "say": "never overnight,",
+       "start": 25.74233333333333,
+       "end": 26.88625
+      },
+      {
+       "cap": "and never where it blocks your way out.",
+       "say": "and never where it blocks your way out.",
+       "start": 26.88625,
+       "end": 28.5
+      }
+     ]
+    }
+   ],
+   "end": 28.651999999999997
+  },
+  {
+   "id": "five",
+   "pages": [
+    62
+   ],
+   "start": 28.651999999999997,
+   "lines": [
+    {
+     "start": 28.88,
+     "end": 33.91,
+     "phrases": [
+      {
+       "cap": "Charging more than 5 e-bikes or scooters",
+       "say": "Charging more than five e-bikes or scooters",
+       "start": 28.88,
+       "end": 31.744041666666664
+      },
+      {
+       "cap": "takes a dedicated, ventilated room.",
+       "say": "takes a dedicated, ventilated room.",
+       "start": 31.744041666666664,
+       "end": 33.91
+      }
+     ]
+    }
+   ],
+   "end": 34.062
+  },
+  {
+   "id": "remember",
+   "pages": [
+    62,
+    63
+   ],
+   "start": 34.062,
+   "lines": [
+    {
+     "start": 34.29,
+     "end": 36.04,
+     "phrases": [
+      {
+       "cap": "Remember: leave, close, call.",
+       "say": "Remember: leave, close, call.",
+       "start": 34.29,
+       "end": 36.04
+      }
+     ]
+    },
+    {
+     "start": 36.24,
+     "end": 39.25,
+     "phrases": [
+      {
+       "cap": "No extinguisher works on this,",
+       "say": "No extinguisher works on this,",
+       "start": 36.24,
+       "end": 37.95108333333334
+      },
+      {
+       "cap": "so get out and get help.",
+       "say": "so get out and get help.",
+       "start": 37.95108333333334,
+       "end": 39.25
+      }
+     ]
+    }
+   ],
+   "end": 40.55
+  }
+ ]
+}

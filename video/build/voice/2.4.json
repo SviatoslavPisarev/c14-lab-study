@@ -1,0 +1,308 @@
+{
+ "id": "2.4",
+ "title": "Read any door in three seconds",
+ "era": "all",
+ "duration": 43.035,
+ "scenes": [
+  {
+   "id": "hook",
+   "pages": [
+    21
+   ],
+   "start": 0,
+   "lines": [
+    {
+     "start": 0.12,
+     "end": 3.9850000000000003,
+     "phrases": [
+      {
+       "cap": "This sign tells firefighters what's behind the door",
+       "say": "This sign tells firefighters what's behind the door",
+       "start": 0.12,
+       "end": 3.1397083333333335
+      },
+      {
+       "cap": "before they open it.",
+       "say": "before they open it.",
+       "start": 3.1397083333333335,
+       "end": 3.9850000000000003
+      }
+     ]
+    }
+   ],
+   "end": 4.1370000000000005
+  },
+  {
+   "id": "colors",
+   "pages": [
+    21
+   ],
+   "start": 4.1370000000000005,
+   "lines": [
+    {
+     "start": 4.365,
+     "end": 6.075,
+     "phrases": [
+      {
+       "cap": "Blue is health.",
+       "say": "Blue is health.",
+       "start": 4.365,
+       "end": 5.232541666666667
+      },
+      {
+       "cap": "Red is fire.",
+       "say": "Red is fire.",
+       "start": 5.232541666666667,
+       "end": 6.075
+      }
+     ]
+    },
+    {
+     "start": 6.275,
+     "end": 9.575,
+     "phrases": [
+      {
+       "cap": "Yellow is instability.",
+       "say": "Yellow is instability.",
+       "start": 6.275,
+       "end": 7.9350000000000005
+      },
+      {
+       "cap": "White is for special hazards.",
+       "say": "White is for special hazards.",
+       "start": 7.9350000000000005,
+       "end": 9.575
+      }
+     ]
+    }
+   ],
+   "end": 9.727
+  },
+  {
+   "id": "numbers",
+   "pages": [
+    21
+   ],
+   "start": 9.727,
+   "lines": [
+    {
+     "start": 9.955,
+     "end": 12.92,
+     "phrases": [
+      {
+       "cap": "Numbers go from 0, minimal,",
+       "say": "Numbers go from zero, minimal,",
+       "start": 9.955,
+       "end": 11.875
+      },
+      {
+       "cap": "to 4, severe.",
+       "say": "to four, severe.",
+       "start": 11.875,
+       "end": 12.92
+      }
+     ]
+    }
+   ],
+   "end": 13.072000000000001
+  },
+  {
+   "id": "fours",
+   "pages": [
+    21,
+    22
+   ],
+   "start": 13.072000000000001,
+   "lines": [
+    {
+     "start": 13.3,
+     "end": 20.685000000000002,
+     "phrases": [
+      {
+       "cap": "A blue 4 can kill.",
+       "say": "A blue four can kill.",
+       "start": 13.3,
+       "end": 15.027916666666668
+      },
+      {
+       "cap": "A red 4 turns to vapor and burns readily.",
+       "say": "A red four turns to vapor and burns readily.",
+       "start": 15.027916666666668,
+       "end": 18.051916666666667
+      },
+      {
+       "cap": "A yellow 4 can detonate at normal temperature.",
+       "say": "A yellow four can detonate at room conditions.",
+       "start": 18.051916666666667,
+       "end": 20.685000000000002
+      }
+     ]
+    }
+   ],
+   "end": 20.837
+  },
+  {
+   "id": "white",
+   "pages": [
+    21,
+    22
+   ],
+   "start": 20.837,
+   "lines": [
+    {
+     "start": 21.065,
+     "end": 22.76,
+     "phrases": [
+      {
+       "cap": "Two symbols go in the white part.",
+       "say": "Two symbols go in the white part.",
+       "start": 21.065,
+       "end": 22.76
+      }
+     ]
+    },
+    {
+     "start": 22.96,
+     "end": 26.135,
+     "phrases": [
+      {
+       "cap": "A W with a line through it",
+       "say": "A W with a line through it",
+       "start": 22.96,
+       "end": 24.573708333333336
+      },
+      {
+       "cap": "means be careful with water.",
+       "say": "means be careful with water.",
+       "start": 24.573708333333336,
+       "end": 26.135
+      }
+     ]
+    },
+    {
+     "start": 26.335,
+     "end": 27.895,
+     "phrases": [
+      {
+       "cap": "OX means oxidizer.",
+       "say": "O X means oxidizer.",
+       "start": 26.335,
+       "end": 27.895
+      }
+     ]
+    }
+   ],
+   "end": 28.046999999999997
+  },
+  {
+   "id": "try",
+   "pages": [
+    21
+   ],
+   "start": 28.046999999999997,
+   "lines": [
+    {
+     "start": 28.275,
+     "end": 30.584999999999997,
+     "phrases": [
+      {
+       "cap": "Now read this one,",
+       "say": "Now read this one,",
+       "start": 28.275,
+       "end": 29.419541666666664
+      },
+      {
+       "cap": "clockwise from the left.",
+       "say": "clockwise from the left.",
+       "start": 29.419541666666664,
+       "end": 30.584999999999997
+      }
+     ]
+    },
+    {
+     "start": 30.784999999999997,
+     "end": 35.864999999999995,
+     "phrases": [
+      {
+       "cap": "It can cause serious injury,",
+       "say": "It can cause serious injury,",
+       "start": 30.784999999999997,
+       "end": 32.535291666666666
+      },
+      {
+       "cap": "burns readily,",
+       "say": "burns readily,",
+       "start": 32.535291666666666,
+       "end": 33.415
+      },
+      {
+       "cap": "is normally stable,",
+       "say": "is normally stable,",
+       "start": 33.415,
+       "end": 34.77795833333333
+      },
+      {
+       "cap": "and reacts with water.",
+       "say": "and reacts with water.",
+       "start": 34.77795833333333,
+       "end": 35.864999999999995
+      }
+     ]
+    }
+   ],
+   "end": 36.016999999999996
+  },
+  {
+   "id": "remember",
+   "pages": [
+    21
+   ],
+   "start": 36.016999999999996,
+   "lines": [
+    {
+     "start": 36.245,
+     "end": 38.32,
+     "phrases": [
+      {
+       "cap": "Remember: 4 is always the worst.",
+       "say": "Remember: four is always the worst.",
+       "start": 36.245,
+       "end": 38.32
+      }
+     ]
+    },
+    {
+     "start": 38.52,
+     "end": 41.735,
+     "phrases": [
+      {
+       "cap": "Blue health,",
+       "say": "Blue health,",
+       "start": 38.52,
+       "end": 39.240125000000006
+      },
+      {
+       "cap": "red fire,",
+       "say": "red fire,",
+       "start": 39.240125000000006,
+       "end": 39.95258333333334
+      },
+      {
+       "cap": "yellow instability,",
+       "say": "yellow instability,",
+       "start": 39.95258333333334,
+       "end": 40.95441666666667
+      },
+      {
+       "cap": "white special.",
+       "say": "white special.",
+       "start": 40.95441666666667,
+       "end": 41.735
+      }
+     ]
+    }
+   ],
+   "end": 43.035
+  }
+ ]
+}

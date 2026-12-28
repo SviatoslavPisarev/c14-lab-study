@@ -1,0 +1,226 @@
+{
+ "id": "5.3",
+ "title": "Your fume hood isn't a cabinet",
+ "era": "all",
+ "duration": 38.47500000000001,
+ "scenes": [
+  {
+   "id": "hook",
+   "pages": [
+    40
+   ],
+   "start": 0,
+   "lines": [
+    {
+     "start": 0.12,
+     "end": 2.72,
+     "phrases": [
+      {
+       "cap": "See those bottles in the hood?",
+       "say": "See those bottles in the hood?",
+       "start": 0.12,
+       "end": 1.57
+      },
+      {
+       "cap": "They shouldn't be there.",
+       "say": "They shouldn't be there.",
+       "start": 1.57,
+       "end": 2.72
+      }
+     ]
+    }
+   ],
+   "end": 2.872
+  },
+  {
+   "id": "flow",
+   "pages": [
+    40
+   ],
+   "start": 2.872,
+   "lines": [
+    {
+     "start": 3.1,
+     "end": 8.745,
+     "phrases": [
+      {
+       "cap": "A hood pulls air in at the front,",
+       "say": "A hood pulls air in at the front,",
+       "start": 3.1,
+       "end": 5.003708333333334
+      },
+      {
+       "cap": "and sends it out above the roof.",
+       "say": "and sends it out above the roof.",
+       "start": 5.003708333333334,
+       "end": 6.805208333333333
+      },
+      {
+       "cap": "That moving air is what protects you.",
+       "say": "That moving air is what protects you.",
+       "start": 6.805208333333333,
+       "end": 8.745
+      }
+     ]
+    }
+   ],
+   "end": 8.897
+  },
+  {
+   "id": "duct",
+   "pages": [
+    40
+   ],
+   "start": 8.897,
+   "lines": [
+    {
+     "start": 9.125,
+     "end": 15.120000000000001,
+     "phrases": [
+      {
+       "cap": "In New York City, it has to vent outside.",
+       "say": "In New York City, it has to vent outside.",
+       "start": 9.125,
+       "end": 12.213125
+      },
+      {
+       "cap": "Hoods that filter the air back into the room aren't allowed.",
+       "say": "Hoods that filter the air back into the room aren't allowed.",
+       "start": 12.213125,
+       "end": 15.120000000000001
+      }
+     ]
+    }
+   ],
+   "end": 15.272000000000002
+  },
+  {
+   "id": "sash",
+   "pages": [
+    40,
+    41
+   ],
+   "start": 15.272000000000002,
+   "lines": [
+    {
+     "start": 15.500000000000002,
+     "end": 20.060000000000002,
+     "phrases": [
+      {
+       "cap": "The sliding window is the sash.",
+       "say": "The sliding window is the sash.",
+       "start": 15.500000000000002,
+       "end": 17.669
+      },
+      {
+       "cap": "Open it slowly, and only when you need to.",
+       "say": "Open it slowly, and only when you need to.",
+       "start": 17.669,
+       "end": 20.060000000000002
+      }
+     ]
+    },
+    {
+     "start": 20.26,
+     "end": 22.365000000000002,
+     "phrases": [
+      {
+       "cap": "And if you walk away, close it completely.",
+       "say": "And if you walk away, close it completely.",
+       "start": 20.26,
+       "end": 22.365000000000002
+      }
+     ]
+    }
+   ],
+   "end": 22.517
+  },
+  {
+   "id": "store",
+   "pages": [
+    40
+   ],
+   "start": 22.517,
+   "lines": [
+    {
+     "start": 22.745,
+     "end": 25.75,
+     "phrases": [
+      {
+       "cap": "And storing chemicals here has only 3 exceptions:",
+       "say": "And storing chemicals here has only three exceptions:",
+       "start": 22.745,
+       "end": 25.75
+      }
+     ]
+    },
+    {
+     "start": 25.95,
+     "end": 31.725,
+     "phrases": [
+      {
+       "cap": "a long-term experiment,",
+       "say": "a long-term experiment,",
+       "start": 25.95,
+       "end": 27.765
+      },
+      {
+       "cap": "a chemical that needs special ventilation,",
+       "say": "a chemical that needs special ventilation,",
+       "start": 27.765,
+       "end": 30.23
+      },
+      {
+       "cap": "or Fire Department approval.",
+       "say": "or Fire Department approval.",
+       "start": 30.23,
+       "end": 31.725
+      }
+     ]
+    }
+   ],
+   "end": 31.877000000000002
+  },
+  {
+   "id": "remember",
+   "pages": [
+    40,
+    41
+   ],
+   "start": 31.877000000000002,
+   "lines": [
+    {
+     "start": 32.105000000000004,
+     "end": 33.86000000000001,
+     "phrases": [
+      {
+       "cap": "Remember: a hood is for working.",
+       "say": "Remember: a hood is for working.",
+       "start": 32.105000000000004,
+       "end": 33.86000000000001
+      }
+     ]
+    },
+    {
+     "start": 34.06000000000001,
+     "end": 37.17500000000001,
+     "phrases": [
+      {
+       "cap": "Don't store things in it,",
+       "say": "Don't store things in it,",
+       "start": 34.06000000000001,
+       "end": 35.440291666666674
+      },
+      {
+       "cap": "and close the sash when you walk away.",
+       "say": "and close the sash when you walk away.",
+       "start": 35.440291666666674,
+       "end": 37.17500000000001
+      }
+     ]
+    }
+   ],
+   "end": 38.47500000000001
+  }
+ ]
+}

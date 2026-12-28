@@ -1,0 +1,265 @@
+{
+ "id": "5.1",
+ "title": "Read the door first",
+ "era": "all",
+ "duration": 43.30500000000001,
+ "scenes": [
+  {
+   "id": "hook",
+   "pages": [
+    36
+   ],
+   "start": 0,
+   "lines": [
+    {
+     "start": 0.12,
+     "end": 4.775,
+     "phrases": [
+      {
+       "cap": "A firefighter gets to your lab door.",
+       "say": "A firefighter gets to your lab door.",
+       "start": 0.12,
+       "end": 2.491041666666667
+      },
+      {
+       "cap": "The sign is all they know about what's inside.",
+       "say": "The sign is all they know about what's inside.",
+       "start": 2.491041666666667,
+       "end": 4.775
+      }
+     ]
+    }
+   ],
+   "end": 4.9270000000000005
+  },
+  {
+   "id": "two",
+   "pages": [
+    36
+   ],
+   "start": 4.9270000000000005,
+   "lines": [
+    {
+     "start": 5.155,
+     "end": 6.335,
+     "phrases": [
+      {
+       "cap": "There are two versions.",
+       "say": "There are two versions.",
+       "start": 5.155,
+       "end": 6.335
+      }
+     ]
+    },
+    {
+     "start": 6.535,
+     "end": 12.705,
+     "phrases": [
+      {
+       "cap": "Older labs say \"Potentially Hazardous Substances.\"",
+       "say": "Older labs say: potentially hazardous substances.",
+       "start": 6.535,
+       "end": 9.897791666666667
+      },
+      {
+       "cap": "New labs say \"Caution: Hazardous Materials.\"",
+       "say": "New labs say: caution, hazardous materials.",
+       "start": 9.897791666666667,
+       "end": 12.705
+      }
+     ]
+    }
+   ],
+   "end": 12.857000000000001
+  },
+  {
+   "id": "ok",
+   "pages": [
+    36
+   ],
+   "start": 12.857000000000001,
+   "lines": [
+    {
+     "start": 13.085,
+     "end": 17.325000000000003,
+     "phrases": [
+      {
+       "cap": "The new wording is preferred for every lab,",
+       "say": "The new wording is preferred for every lab,",
+       "start": 13.085,
+       "end": 15.696416666666668
+      },
+      {
+       "cap": "but the old one is still accepted.",
+       "say": "but the old one is still accepted.",
+       "start": 15.696416666666668,
+       "end": 17.325000000000003
+      }
+     ]
+    }
+   ],
+   "end": 17.477
+  },
+  {
+   "id": "look",
+   "pages": [
+    36
+   ],
+   "start": 17.477,
+   "lines": [
+    {
+     "start": 17.705000000000002,
+     "end": 21.955000000000002,
+     "phrases": [
+      {
+       "cap": "The sign has red letters,",
+       "say": "The sign has red letters,",
+       "start": 17.705000000000002,
+       "end": 19.45625
+      },
+      {
+       "cap": "on a white background,",
+       "say": "on a white background,",
+       "start": 19.45625,
+       "end": 20.79125
+      },
+      {
+       "cap": "around the middle of the door.",
+       "say": "around the middle of the door.",
+       "start": 20.79125,
+       "end": 21.955000000000002
+      }
+     ]
+    }
+   ],
+   "end": 22.107
+  },
+  {
+   "id": "extra",
+   "pages": [
+    36
+   ],
+   "start": 22.107,
+   "lines": [
+    {
+     "start": 22.335,
+     "end": 30.715000000000003,
+     "phrases": [
+      {
+       "cap": "Unusual hazards need their own warning sign too,",
+       "say": "Unusual hazards need their own warning sign too,",
+       "start": 22.335,
+       "end": 25.185
+      },
+      {
+       "cap": "in words or pictures:",
+       "say": "in words or pictures:",
+       "start": 25.185,
+       "end": 27.001125000000002
+      },
+      {
+       "cap": "radioactive,",
+       "say": "radioactive,",
+       "start": 27.001125000000002,
+       "end": 28.210333333333335
+      },
+      {
+       "cap": "toxic,",
+       "say": "toxic,",
+       "start": 28.210333333333335,
+       "end": 28.920333333333335
+      },
+      {
+       "cap": "or water reactive, for example.",
+       "say": "or water reactive, for example.",
+       "start": 28.920333333333335,
+       "end": 30.715000000000003
+      }
+     ]
+    }
+   ],
+   "end": 30.867
+  },
+  {
+   "id": "smoke",
+   "pages": [
+    39
+   ],
+   "start": 30.867,
+   "lines": [
+    {
+     "start": 31.095000000000002,
+     "end": 32.79,
+     "phrases": [
+      {
+       "cap": "And if the whole building is smoke-free?",
+       "say": "And if the whole building is smoke-free?",
+       "start": 31.095000000000002,
+       "end": 32.79
+      }
+     ]
+    },
+    {
+     "start": 32.99,
+     "end": 36.945,
+     "phrases": [
+      {
+       "cap": "You still need the \"No Smoking\" signs,",
+       "say": "You still need the No Smoking signs,",
+       "start": 32.99,
+       "end": 34.89691666666667
+      },
+      {
+       "cap": "in English, where people can see them.",
+       "say": "in English, where people can see them.",
+       "start": 34.89691666666667,
+       "end": 36.945
+      }
+     ]
+    }
+   ],
+   "end": 37.097
+  },
+  {
+   "id": "remember",
+   "pages": [
+    36,
+    39
+   ],
+   "start": 37.097,
+   "lines": [
+    {
+     "start": 37.325,
+     "end": 39.105000000000004,
+     "phrases": [
+      {
+       "cap": "Remember: the door speaks first.",
+       "say": "Remember: the door speaks first.",
+       "start": 37.325,
+       "end": 39.105000000000004
+      }
+     ]
+    },
+    {
+     "start": 39.30500000000001,
+     "end": 42.00500000000001,
+     "phrases": [
+      {
+       "cap": "Red on white,",
+       "say": "Red on white,",
+       "start": 39.30500000000001,
+       "end": 40.302041666666675
+      },
+      {
+       "cap": "and \"No Smoking\" signs, always.",
+       "say": "and No Smoking signs, always.",
+       "start": 40.302041666666675,
+       "end": 42.00500000000001
+      }
+     ]
+    }
+   ],
+   "end": 43.30500000000001
+  }
+ ]
+}

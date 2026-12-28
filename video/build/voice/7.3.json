@@ -1,0 +1,217 @@
+{
+ "id": "7.3",
+ "title": "Pull, aim, squeeze, sweep",
+ "era": "all",
+ "duration": 36.099999999999994,
+ "scenes": [
+  {
+   "id": "hook",
+   "pages": [
+    56,
+    59
+   ],
+   "start": 0,
+   "lines": [
+    {
+     "start": 0.12,
+     "end": 4.305,
+     "phrases": [
+      {
+       "cap": "There's a small fire on the bench.",
+       "say": "There's a small fire on the bench.",
+       "start": 0.12,
+       "end": 2.0895
+      },
+      {
+       "cap": "You have a few seconds. Do you know what to do?",
+       "say": "You have a few seconds. Do you know what to do?",
+       "start": 2.0895,
+       "end": 4.305
+      }
+     ]
+    }
+   ],
+   "end": 4.457
+  },
+  {
+   "id": "use",
+   "pages": [
+    59
+   ],
+   "start": 4.457,
+   "lines": [
+    {
+     "start": 4.685,
+     "end": 10.86,
+     "phrases": [
+      {
+       "cap": "Pull the pin.",
+       "say": "Pull the pin.",
+       "start": 4.685,
+       "end": 5.553791666666666
+      },
+      {
+       "cap": "Start 20 feet back.",
+       "say": "Start twenty feet back.",
+       "start": 5.553791666666666,
+       "end": 7.091458333333333
+      },
+      {
+       "cap": "Aim at the base of the fire.",
+       "say": "Aim at the base of the fire.",
+       "start": 7.091458333333333,
+       "end": 8.74475
+      },
+      {
+       "cap": "Then squeeze, and sweep side to side.",
+       "say": "Then squeeze, and sweep side to side.",
+       "start": 8.74475,
+       "end": 10.86
+      }
+     ]
+    }
+   ],
+   "end": 11.012
+  },
+  {
+   "id": "big",
+   "pages": [
+    56
+   ],
+   "start": 11.012,
+   "lines": [
+    {
+     "start": 11.24,
+     "end": 14.7,
+     "phrases": [
+      {
+       "cap": "If the fire is large or spreading,",
+       "say": "If the fire is large or spreading,",
+       "start": 11.24,
+       "end": 13.200375000000001
+      },
+      {
+       "cap": "don't fight it. Leave.",
+       "say": "don't fight it. Leave.",
+       "start": 13.200375000000001,
+       "end": 14.7
+      }
+     ]
+    }
+   ],
+   "end": 14.852
+  },
+  {
+   "id": "where",
+   "pages": [
+    56,
+    57
+   ],
+   "start": 14.852,
+   "lines": [
+    {
+     "start": 15.08,
+     "end": 23.89,
+     "phrases": [
+      {
+       "cap": "The top hangs no higher than 5 feet.",
+       "say": "The top hangs no higher than five feet.",
+       "start": 15.08,
+       "end": 17.930375
+      },
+      {
+       "cap": "The bottom stays at least 4 inches off the floor.",
+       "say": "The bottom stays at least four inches off the floor.",
+       "start": 17.930375,
+       "end": 20.907041666666665
+      },
+      {
+       "cap": "And you should never have to walk more than 50 feet to reach one.",
+       "say": "And you should never have to walk more than fifty feet to reach one.",
+       "start": 20.907041666666665,
+       "end": 23.89
+      }
+     ]
+    }
+   ],
+   "end": 24.041999999999998
+  },
+  {
+   "id": "check",
+   "pages": [
+    60,
+    61
+   ],
+   "start": 24.041999999999998,
+   "lines": [
+    {
+     "start": 24.27,
+     "end": 29.84,
+     "phrases": [
+      {
+       "cap": "Someone checks it every month,",
+       "say": "Someone checks it every month,",
+       "start": 24.27,
+       "end": 26.143708333333333
+      },
+      {
+       "cap": "and a licensed company services it every year and puts on a new tag.",
+       "say": "and a licensed company services it every year and puts on a new tag.",
+       "start": 26.143708333333333,
+       "end": 29.84
+      }
+     ]
+    }
+   ],
+   "end": 29.991999999999997
+  },
+  {
+   "id": "remember",
+   "pages": [
+    56,
+    57,
+    59
+   ],
+   "start": 29.991999999999997,
+   "lines": [
+    {
+     "start": 30.22,
+     "end": 31.765,
+     "phrases": [
+      {
+       "cap": "Remember: aim at the base.",
+       "say": "Remember: aim at the base.",
+       "start": 30.22,
+       "end": 31.765
+      }
+     ]
+    },
+    {
+     "start": 31.965,
+     "end": 34.8,
+     "phrases": [
+      {
+       "cap": "5 feet high,",
+       "say": "Five feet high,",
+       "start": 31.965,
+       "end": 33.00479166666667
+      },
+      {
+       "cap": "50 feet away,",
+       "say": "fifty feet away,",
+       "start": 33.00479166666667,
+       "end": 33.937375
+      },
+      {
+       "cap": "checked every month.",
+       "say": "checked every month.",
+       "start": 33.937375,
+       "end": 34.8
+      }
+     ]
+    }
+   ],
+   "end": 36.099999999999994
+  }
+ ]
+}

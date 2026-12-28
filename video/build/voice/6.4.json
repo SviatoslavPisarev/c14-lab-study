@@ -1,0 +1,207 @@
+{
+ "id": "6.4",
+ "title": "The fridge that blew its door off",
+ "era": "all",
+ "duration": 40.044999999999995,
+ "scenes": [
+  {
+   "id": "hook",
+   "pages": [
+    52
+   ],
+   "start": 0,
+   "lines": [
+    {
+     "start": 0.12,
+     "end": 5.105,
+     "phrases": [
+      {
+       "cap": "One bottle of flammable liquid in an ordinary refrigerator.",
+       "say": "One bottle of flammable liquid in an ordinary refrigerator.",
+       "start": 0.12,
+       "end": 4.05375
+      },
+      {
+       "cap": "It blew the door off.",
+       "say": "It blew the door off.",
+       "start": 4.05375,
+       "end": 5.105
+      }
+     ]
+    }
+   ],
+   "end": 5.257000000000001
+  },
+  {
+   "id": "why",
+   "pages": [
+    52
+   ],
+   "start": 5.257000000000001,
+   "lines": [
+    {
+     "start": 5.485,
+     "end": 8.98,
+     "phrases": [
+      {
+       "cap": "The vapor builds up inside,",
+       "say": "The vapor builds up inside,",
+       "start": 5.485,
+       "end": 7.266875000000001
+      },
+      {
+       "cap": "and one small spark sets it off.",
+       "say": "and one small spark sets it off.",
+       "start": 7.266875000000001,
+       "end": 8.98
+      }
+     ]
+    }
+   ],
+   "end": 9.132000000000001
+  },
+  {
+   "id": "rule",
+   "pages": [
+    52
+   ],
+   "start": 9.132000000000001,
+   "lines": [
+    {
+     "start": 9.360000000000001,
+     "end": 16.105,
+     "phrases": [
+      {
+       "cap": "You can have an ordinary refrigerator in the lab.",
+       "say": "You can have an ordinary refrigerator in the lab.",
+       "start": 9.360000000000001,
+       "end": 12.55075
+      },
+      {
+       "cap": "But it needs a sign like this, and it can't hold flammable liquids.",
+       "say": "But it needs a sign like this, and it can't hold flammable liquids.",
+       "start": 12.55075,
+       "end": 16.105
+      }
+     ]
+    }
+   ],
+   "end": 16.256999999999998
+  },
+  {
+   "id": "cabinet",
+   "pages": [
+    51
+   ],
+   "start": 16.256999999999998,
+   "lines": [
+    {
+     "start": 16.485,
+     "end": 19,
+     "phrases": [
+      {
+       "cap": "Flammable liquids belong in the right cabinet.",
+       "say": "Flammable liquids belong in the right cabinet.",
+       "start": 16.485,
+       "end": 19
+      }
+     ]
+    },
+    {
+     "start": 19.2,
+     "end": 26.23,
+     "phrases": [
+      {
+       "cap": "It has a red label,",
+       "say": "It has a red label,",
+       "start": 19.2,
+       "end": 20.725708333333333
+      },
+      {
+       "cap": "doors that close by themselves with a three-point latch,",
+       "say": "doors that close by themselves with a three-point latch,",
+       "start": 20.725708333333333,
+       "end": 23.998541666666668
+      },
+      {
+       "cap": "and at most 120 gallons inside.",
+       "say": "and at most one hundred twenty gallons inside.",
+       "start": 23.998541666666668,
+       "end": 26.23
+      }
+     ]
+    }
+   ],
+   "end": 26.381999999999998
+  },
+  {
+   "id": "three",
+   "pages": [
+    51
+   ],
+   "start": 26.381999999999998,
+   "lines": [
+    {
+     "start": 26.61,
+     "end": 31.755,
+     "phrases": [
+      {
+       "cap": "You can group up to 3 cabinets in a fire area.",
+       "say": "You can group up to three cabinets in a fire area.",
+       "start": 26.61,
+       "end": 29.603583333333333
+      },
+      {
+       "cap": "Any others have to be 100 feet away.",
+       "say": "Any others have to be a hundred feet away.",
+       "start": 29.603583333333333,
+       "end": 31.755
+      }
+     ]
+    }
+   ],
+   "end": 31.906999999999996
+  },
+  {
+   "id": "remember",
+   "pages": [
+    51,
+    52
+   ],
+   "start": 31.906999999999996,
+   "lines": [
+    {
+     "start": 32.135,
+     "end": 34.964999999999996,
+     "phrases": [
+      {
+       "cap": "Remember: no flammables in an ordinary fridge.",
+       "say": "Remember: no flammables in an ordinary fridge.",
+       "start": 32.135,
+       "end": 34.964999999999996
+      }
+     ]
+    },
+    {
+     "start": 35.165,
+     "end": 38.745,
+     "phrases": [
+      {
+       "cap": "120 gallons per cabinet,",
+       "say": "One hundred twenty gallons per cabinet,",
+       "start": 35.165,
+       "end": 37.357791666666664
+      },
+      {
+       "cap": "and 3 cabinets together.",
+       "say": "and three cabinets together.",
+       "start": 37.357791666666664,
+       "end": 38.745
+      }
+     ]
+    }
+   ],
+   "end": 40.044999999999995
+  }
+ ]
+}

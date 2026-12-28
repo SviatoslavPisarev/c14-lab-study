@@ -1,0 +1,278 @@
+{
+ "id": "1.3",
+ "title": "One card instead of six",
+ "era": "all",
+ "duration": 46.82,
+ "scenes": [
+  {
+   "id": "hook",
+   "pages": [
+    10
+   ],
+   "start": 0,
+   "lines": [
+    {
+     "start": 0.12,
+     "end": 3.99,
+     "phrases": [
+      {
+       "cap": "Six different certificates for hazardous materials.",
+       "say": "Six different certificates for hazardous materials.",
+       "start": 0.12,
+       "end": 3.095125
+      },
+      {
+       "cap": "Or just one.",
+       "say": "Or just one.",
+       "start": 3.095125,
+       "end": 3.99
+      }
+     ]
+    }
+   ],
+   "end": 4.142
+  },
+  {
+   "id": "covers",
+   "pages": [
+    10
+   ],
+   "start": 4.142,
+   "lines": [
+    {
+     "start": 4.37,
+     "end": 7.91,
+     "phrases": [
+      {
+       "cap": "Inside a non-production lab,",
+       "say": "Inside a non-production lab,",
+       "start": 4.37,
+       "end": 6.201708333333333
+      },
+      {
+       "cap": "the C-14 covers them all.",
+       "say": "the C-14 covers them all.",
+       "start": 6.201708333333333,
+       "end": 7.91
+      }
+     ]
+    },
+    {
+     "start": 8.11,
+     "end": 11.254999999999999,
+     "phrases": [
+      {
+       "cap": "Liquids,",
+       "say": "Liquids,",
+       "start": 8.11,
+       "end": 8.778374999999999
+      },
+      {
+       "cap": "gases,",
+       "say": "gases,",
+       "start": 8.778374999999999,
+       "end": 9.568375
+      },
+      {
+       "cap": "and every other hazardous material.",
+       "say": "and every other hazardous material.",
+       "start": 9.568375,
+       "end": 11.254999999999999
+      }
+     ]
+    }
+   ],
+   "end": 11.407
+  },
+  {
+   "id": "when",
+   "pages": [
+    10
+   ],
+   "start": 11.407,
+   "lines": [
+    {
+     "start": 11.635,
+     "end": 12.905,
+     "phrases": [
+      {
+       "cap": "When does a lab need one?",
+       "say": "When does a lab need one?",
+       "start": 11.635,
+       "end": 12.905
+      }
+     ]
+    },
+    {
+     "start": 13.104999999999999,
+     "end": 16.369999999999997,
+     "phrases": [
+      {
+       "cap": "More than 1 gallon",
+       "say": "More than one gallon",
+       "start": 13.104999999999999,
+       "end": 14.165
+      },
+      {
+       "cap": "of flammable or combustible liquid.",
+       "say": "of flammable or combustible liquid.",
+       "start": 14.165,
+       "end": 16.369999999999997
+      }
+     ]
+    },
+    {
+     "start": 16.569999999999997,
+     "end": 20.414999999999996,
+     "phrases": [
+      {
+       "cap": "Or more than 75 standard cubic feet",
+       "say": "Or more than seventy-five standard cubic feet",
+       "start": 16.569999999999997,
+       "end": 19.27033333333333
+      },
+      {
+       "cap": "of flammable gas.",
+       "say": "of flammable gas.",
+       "start": 19.27033333333333,
+       "end": 20.414999999999996
+      }
+     ]
+    }
+   ],
+   "end": 20.566999999999993
+  },
+  {
+   "id": "either",
+   "pages": [
+    10
+   ],
+   "start": 20.566999999999993,
+   "lines": [
+    {
+     "start": 20.794999999999995,
+     "end": 22.269999999999996,
+     "phrases": [
+      {
+       "cap": "Passing one line is enough.",
+       "say": "Passing one line is enough.",
+       "start": 20.794999999999995,
+       "end": 22.269999999999996
+      }
+     ]
+    },
+    {
+     "start": 22.469999999999995,
+     "end": 26.589999999999996,
+     "phrases": [
+      {
+       "cap": "3 gallons of ethanol and no gas?",
+       "say": "Three gallons of ethanol and no gas?",
+       "start": 22.469999999999995,
+       "end": 24.845749999999995
+      },
+      {
+       "cap": "You still need a C-14 holder.",
+       "say": "You still need a C-14 holder.",
+       "start": 24.845749999999995,
+       "end": 26.589999999999996
+      }
+     ]
+    }
+   ],
+   "end": 26.741999999999994
+  },
+  {
+   "id": "below",
+   "pages": [
+    10
+   ],
+   "start": 26.741999999999994,
+   "lines": [
+    {
+     "start": 26.969999999999995,
+     "end": 32.209999999999994,
+     "phrases": [
+      {
+       "cap": "Below both lines, check again.",
+       "say": "Below both lines, check again.",
+       "start": 26.969999999999995,
+       "end": 29.256249999999994
+      },
+      {
+       "cap": "A C-91 holder is needed for some materials.",
+       "say": "A C-91 holder is needed for some materials.",
+       "start": 29.256249999999994,
+       "end": 32.209999999999994
+      }
+     ]
+    },
+    {
+     "start": 32.41,
+     "end": 39.425,
+     "phrases": [
+      {
+       "cap": "Any amount that's highly toxic,",
+       "say": "Any amount that's highly toxic,",
+       "start": 32.41,
+       "end": 34.75825
+      },
+      {
+       "cap": "over 1 pound of flammable solid,",
+       "say": "over one pound of flammable solid,",
+       "start": 34.75825,
+       "end": 36.92270833333333
+      },
+      {
+       "cap": "or over 10 pounds of Class 3 oxidizer.",
+       "say": "or over ten pounds of Class three oxidizer.",
+       "start": 36.92270833333333,
+       "end": 39.425
+      }
+     ]
+    }
+   ],
+   "end": 39.577
+  },
+  {
+   "id": "remember",
+   "pages": [
+    10
+   ],
+   "start": 39.577,
+   "lines": [
+    {
+     "start": 39.805,
+     "end": 41.06,
+     "phrases": [
+      {
+       "cap": "Remember the two lines.",
+       "say": "Remember the two lines.",
+       "start": 39.805,
+       "end": 41.06
+      }
+     ]
+    },
+    {
+     "start": 41.260000000000005,
+     "end": 45.52,
+     "phrases": [
+      {
+       "cap": "1 gallon of liquid.",
+       "say": "One gallon of liquid.",
+       "start": 41.260000000000005,
+       "end": 42.90554166666667
+      },
+      {
+       "cap": "75 SCF of flammable gas.",
+       "say": "Seventy-five S C F of flammable gas.",
+       "start": 42.90554166666667,
+       "end": 45.52
+      }
+     ]
+    }
+   ],
+   "end": 46.82
+  }
+ ]
+}

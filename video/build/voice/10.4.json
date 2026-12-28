@@ -1,0 +1,242 @@
+{
+ "id": "10.4",
+ "title": "Which one do you close first?",
+ "era": "all",
+ "duration": 39.25,
+ "scenes": [
+  {
+   "id": "hook",
+   "pages": [
+    75
+   ],
+   "start": 0,
+   "lines": [
+    {
+     "start": 0.12,
+     "end": 3.7800000000000002,
+     "phrases": [
+      {
+       "cap": "You're taking the regulator off a gas cylinder.",
+       "say": "You're taking the regulator off a gas cylinder.",
+       "start": 0.12,
+       "end": 2.616416666666667
+      },
+      {
+       "cap": "What do you close first?",
+       "say": "What do you close first?",
+       "start": 2.616416666666667,
+       "end": 3.7800000000000002
+      }
+     ]
+    }
+   ],
+   "end": 3.9320000000000004
+  },
+  {
+   "id": "order",
+   "pages": [
+    75
+   ],
+   "start": 3.9320000000000004,
+   "lines": [
+    {
+     "start": 4.16,
+     "end": 5.2700000000000005,
+     "phrases": [
+      {
+       "cap": "The container valve.",
+       "say": "The container valve.",
+       "start": 4.16,
+       "end": 5.2700000000000005
+      }
+     ]
+    },
+    {
+     "start": 5.470000000000001,
+     "end": 10.15,
+     "phrases": [
+      {
+       "cap": "Close the container valve.",
+       "say": "Close the container valve.",
+       "start": 5.470000000000001,
+       "end": 7.203541666666667
+      },
+      {
+       "cap": "Let all the pressure out of the regulator.",
+       "say": "Let all the pressure out of the regulator.",
+       "start": 7.203541666666667,
+       "end": 9.192833333333335
+      },
+      {
+       "cap": "Then take it off.",
+       "say": "Then take it off.",
+       "start": 9.192833333333335,
+       "end": 10.15
+      }
+     ]
+    }
+   ],
+   "end": 10.302000000000001
+  },
+  {
+   "id": "gauges",
+   "pages": [
+    75
+   ],
+   "start": 10.302000000000001,
+   "lines": [
+    {
+     "start": 10.530000000000001,
+     "end": 17.585,
+     "phrases": [
+      {
+       "cap": "A regulator system has two gauges.",
+       "say": "A regulator system has two gauges.",
+       "start": 10.530000000000001,
+       "end": 13.368833333333335
+      },
+      {
+       "cap": "One shows the pressure in the container.",
+       "say": "One shows the pressure in the container.",
+       "start": 13.368833333333335,
+       "end": 15.644458333333334
+      },
+      {
+       "cap": "The other shows the pressure in your system.",
+       "say": "The other shows the pressure in your system.",
+       "start": 15.644458333333334,
+       "end": 17.585
+      }
+     ]
+    }
+   ],
+   "end": 17.737
+  },
+  {
+   "id": "slow",
+   "pages": [
+    74,
+    75
+   ],
+   "start": 17.737,
+   "lines": [
+    {
+     "start": 17.965,
+     "end": 22.1,
+     "phrases": [
+      {
+       "cap": "Use a regulator made for that gas,",
+       "say": "Use a regulator made for that gas,",
+       "start": 17.965,
+       "end": 20.290875
+      },
+      {
+       "cap": "and always open the valve slowly.",
+       "say": "and always open the valve slowly.",
+       "start": 20.290875,
+       "end": 22.1
+      }
+     ]
+    }
+   ],
+   "end": 22.252
+  },
+  {
+   "id": "eyes",
+   "pages": [
+    76
+   ],
+   "start": 22.252,
+   "lines": [
+    {
+     "start": 22.48,
+     "end": 26.07,
+     "phrases": [
+      {
+       "cap": "Everyone in the area needs eye protection, including visitors.",
+       "say": "Everyone in the area needs eye protection, including visitors.",
+       "start": 22.48,
+       "end": 26.07
+      }
+     ]
+    }
+   ],
+   "end": 26.221999999999998
+  },
+  {
+   "id": "use",
+   "pages": [
+    76
+   ],
+   "start": 26.221999999999998,
+   "lines": [
+    {
+     "start": 26.45,
+     "end": 33.665,
+     "phrases": [
+      {
+       "cap": "It's in use if it's connected,",
+       "say": "It's in use if it's connected,",
+       "start": 26.45,
+       "end": 28.092333333333332
+      },
+      {
+       "cap": "or if it's the spare next to one that is.",
+       "say": "or if it's the spare next to one that is.",
+       "start": 28.092333333333332,
+       "end": 30.820708333333332
+      },
+      {
+       "cap": "If not, shut it off, cap it, and move it to storage.",
+       "say": "If not, shut it off, cap it, and move it to storage.",
+       "start": 30.820708333333332,
+       "end": 33.665
+      }
+     ]
+    }
+   ],
+   "end": 33.817
+  },
+  {
+   "id": "remember",
+   "pages": [
+    75,
+    76
+   ],
+   "start": 33.817,
+   "lines": [
+    {
+     "start": 34.045,
+     "end": 35.83,
+     "phrases": [
+      {
+       "cap": "Remember: close the valve first.",
+       "say": "Remember: close the valve first.",
+       "start": 34.045,
+       "end": 35.83
+      }
+     ]
+    },
+    {
+     "start": 36.03,
+     "end": 37.95,
+     "phrases": [
+      {
+       "cap": "2 gauges,",
+       "say": "Two gauges,",
+       "start": 36.03,
+       "end": 36.982875
+      },
+      {
+       "cap": "and open it slowly.",
+       "say": "and open it slowly.",
+       "start": 36.982875,
+       "end": 37.95
+      }
+     ]
+    }
+   ],
+   "end": 39.25
+  }
+ ]
+}

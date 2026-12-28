@@ -1,0 +1,234 @@
+{
+ "id": "2.5",
+ "title": "Small number, big problem",
+ "era": "all",
+ "duration": 39.89000000000001,
+ "scenes": [
+  {
+   "id": "hook",
+   "pages": [
+    16
+   ],
+   "start": 0,
+   "lines": [
+    {
+     "start": 0.12,
+     "end": 2.355,
+     "phrases": [
+      {
+       "cap": "Two bottles. Which one is more poisonous?",
+       "say": "Two bottles. Which one is more poisonous?",
+       "start": 0.12,
+       "end": 2.355
+      }
+     ]
+    },
+    {
+     "start": 2.555,
+     "end": 4.1,
+     "phrases": [
+      {
+       "cap": "The one with the smaller number.",
+       "say": "The one with the smaller number.",
+       "start": 2.555,
+       "end": 4.1
+      }
+     ]
+    }
+   ],
+   "end": 4.252
+  },
+  {
+   "id": "ld",
+   "pages": [
+    16
+   ],
+   "start": 4.252,
+   "lines": [
+    {
+     "start": 4.4799999999999995,
+     "end": 8.165,
+     "phrases": [
+      {
+       "cap": "These numbers show how much of a chemical",
+       "say": "These numbers show how much of a chemical",
+       "start": 4.4799999999999995,
+       "end": 6.43
+      },
+      {
+       "cap": "kills half of a test group.",
+       "say": "kills half of a test group.",
+       "start": 6.43,
+       "end": 8.165
+      }
+     ]
+    },
+    {
+     "start": 8.364999999999998,
+     "end": 14.149999999999999,
+     "phrases": [
+      {
+       "cap": "LD50 is a dose of solid or liquid.",
+       "say": "L D fifty is a dose of solid or liquid.",
+       "start": 8.364999999999998,
+       "end": 11.581583333333331
+      },
+      {
+       "cap": "LC50 is a concentration in air.",
+       "say": "L C fifty is a concentration in air.",
+       "start": 11.581583333333331,
+       "end": 14.149999999999999
+      }
+     ]
+    }
+   ],
+   "end": 14.302
+  },
+  {
+   "id": "less",
+   "pages": [
+    16
+   ],
+   "start": 14.302,
+   "lines": [
+    {
+     "start": 14.53,
+     "end": 17.5,
+     "phrases": [
+      {
+       "cap": "If it takes less to do the harm,",
+       "say": "If it takes less to do the harm,",
+       "start": 14.53,
+       "end": 16.35425
+      },
+      {
+       "cap": "then it's more poisonous.",
+       "say": "then it's more poisonous.",
+       "start": 16.35425,
+       "end": 17.5
+      }
+     ]
+    }
+   ],
+   "end": 17.651999999999997
+  },
+  {
+   "id": "words",
+   "pages": [
+    13,
+    17,
+    18
+   ],
+   "start": 17.651999999999997,
+   "lines": [
+    {
+     "start": 17.88,
+     "end": 19.055,
+     "phrases": [
+      {
+       "cap": "Three more words to know.",
+       "say": "Three more words to know.",
+       "start": 17.88,
+       "end": 19.055
+      }
+     ]
+    },
+    {
+     "start": 19.255,
+     "end": 23.39,
+     "phrases": [
+      {
+       "cap": "Pyrophoric can light by itself",
+       "say": "Pyrophoric can light by itself",
+       "start": 19.255,
+       "end": 21.573124999999997
+      },
+      {
+       "cap": "at 130 degrees or below.",
+       "say": "at one hundred thirty degrees or below.",
+       "start": 21.573124999999997,
+       "end": 23.39
+      }
+     ]
+    },
+    {
+     "start": 23.59,
+     "end": 27.12,
+     "phrases": [
+      {
+       "cap": "Water-reactive can explode,",
+       "say": "Water-reactive can explode,",
+       "start": 23.59,
+       "end": 25.264666666666667
+      },
+      {
+       "cap": "burn or give off gas when wet.",
+       "say": "burn or give off gas when wet.",
+       "start": 25.264666666666667,
+       "end": 27.12
+      }
+     ]
+    },
+    {
+     "start": 27.32,
+     "end": 32.06,
+     "phrases": [
+      {
+       "cap": "Corrosive permanently damages skin,",
+       "say": "Corrosive permanently damages skin,",
+       "start": 27.32,
+       "end": 29.822
+      },
+      {
+       "cap": "or eats through 1/4 inch of steel in a year.",
+       "say": "or eats through a quarter inch of steel in a year.",
+       "start": 29.822,
+       "end": 32.06
+      }
+     ]
+    }
+   ],
+   "end": 32.212
+  },
+  {
+   "id": "remember",
+   "pages": [
+    16
+   ],
+   "start": 32.212,
+   "lines": [
+    {
+     "start": 32.440000000000005,
+     "end": 34.89000000000001,
+     "phrases": [
+      {
+       "cap": "Remember: a lower number is more poisonous.",
+       "say": "Remember: a lower number is more poisonous.",
+       "start": 32.440000000000005,
+       "end": 34.89000000000001
+      }
+     ]
+    },
+    {
+     "start": 35.09000000000001,
+     "end": 38.59000000000001,
+     "phrases": [
+      {
+       "cap": "LD for solids and liquids.",
+       "say": "L D for solids and liquids.",
+       "start": 35.09000000000001,
+       "end": 37.21283333333334
+      },
+      {
+       "cap": "LC for what you breathe.",
+       "say": "L C for what you breathe.",
+       "start": 37.21283333333334,
+       "end": 38.59000000000001
+      }
+     ]
+    }
+   ],
+   "end": 39.89000000000001
+  }
+ ]
+}

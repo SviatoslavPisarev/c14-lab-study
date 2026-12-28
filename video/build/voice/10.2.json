@@ -1,0 +1,234 @@
+{
+ "id": "10.2",
+ "title": "What's in this cylinder?",
+ "era": "all",
+ "duration": 41.114999999999995,
+ "scenes": [
+  {
+   "id": "hook",
+   "pages": [
+    73
+   ],
+   "start": 0,
+   "lines": [
+    {
+     "start": 0.12,
+     "end": 4.46,
+     "phrases": [
+      {
+       "cap": "This cylinder is green, so it must be nitrogen.",
+       "say": "This cylinder is green, so it must be nitrogen.",
+       "start": 0.12,
+       "end": 3.2882083333333334
+      },
+      {
+       "cap": "Don't bet your life on it.",
+       "say": "Don't bet your life on it.",
+       "start": 3.2882083333333334,
+       "end": 4.46
+      }
+     ]
+    }
+   ],
+   "end": 4.612
+  },
+  {
+   "id": "color",
+   "pages": [
+    73
+   ],
+   "start": 4.612,
+   "lines": [
+    {
+     "start": 4.84,
+     "end": 10.82,
+     "phrases": [
+      {
+       "cap": "Never identify a gas by color alone.",
+       "say": "Never identify a gas by color alone.",
+       "start": 4.84,
+       "end": 7.805833333333333
+      },
+      {
+       "cap": "Read the name on the label, or the one stamped on the metal.",
+       "say": "Read the name on the label, or the one stamped on the metal.",
+       "start": 7.805833333333333,
+       "end": 10.82
+      }
+     ]
+    }
+   ],
+   "end": 10.972000000000001
+  },
+  {
+   "id": "reject",
+   "pages": [
+    73
+   ],
+   "start": 10.972000000000001,
+   "lines": [
+    {
+     "start": 11.200000000000001,
+     "end": 16.965,
+     "phrases": [
+      {
+       "cap": "No markings? Send it back.",
+       "say": "No markings? Send it back.",
+       "start": 11.200000000000001,
+       "end": 13.384125000000001
+      },
+      {
+       "cap": "The stamp says one thing, and the label says another?",
+       "say": "The stamp says one thing, and the label says another?",
+       "start": 13.384125000000001,
+       "end": 15.950541666666668
+      },
+      {
+       "cap": "Send it back too.",
+       "say": "Send it back too.",
+       "start": 15.950541666666668,
+       "end": 16.965
+      }
+     ]
+    }
+   ],
+   "end": 17.116999999999997
+  },
+  {
+   "id": "three",
+   "pages": [
+    72
+   ],
+   "start": 17.116999999999997,
+   "lines": [
+    {
+     "start": 17.345,
+     "end": 24.455,
+     "phrases": [
+      {
+       "cap": "Every cylinder is a hazard.",
+       "say": "Every cylinder is a hazard.",
+       "start": 17.345,
+       "end": 19.314041666666665
+      },
+      {
+       "cap": "The pressure alone is dangerous.",
+       "say": "The pressure alone is dangerous.",
+       "start": 19.314041666666665,
+       "end": 21.491875
+      },
+      {
+       "cap": "Some gases also burn,",
+       "say": "Some gases also burn,",
+       "start": 21.491875,
+       "end": 23.055
+      },
+      {
+       "cap": "and some of them are toxic.",
+       "say": "and some of them are toxic.",
+       "start": 23.055,
+       "end": 24.455
+      }
+     ]
+    }
+   ],
+   "end": 24.606999999999996
+  },
+  {
+   "id": "leak",
+   "pages": [
+    72
+   ],
+   "start": 24.606999999999996,
+   "lines": [
+    {
+     "start": 24.834999999999997,
+     "end": 28.529999999999998,
+     "phrases": [
+      {
+       "cap": "And if one leaks, the gas can contaminate a large area fast.",
+       "say": "And if one leaks, the gas can contaminate a large area fast.",
+       "start": 24.834999999999997,
+       "end": 28.529999999999998
+      }
+     ]
+    }
+   ],
+   "end": 28.681999999999995
+  },
+  {
+   "id": "fill",
+   "pages": [
+    73
+   ],
+   "start": 28.681999999999995,
+   "lines": [
+    {
+     "start": 28.909999999999997,
+     "end": 33.56999999999999,
+     "phrases": [
+      {
+       "cap": "One more rule:",
+       "say": "One more rule:",
+       "start": 28.909999999999997,
+       "end": 30.00533333333333
+      },
+      {
+       "cap": "never fill one commercial cylinder from another.",
+       "say": "never fill one commercial cylinder from another.",
+       "start": 30.00533333333333,
+       "end": 32.64125
+      },
+      {
+       "cap": "It's not permitted.",
+       "say": "It's not permitted.",
+       "start": 32.64125,
+       "end": 33.56999999999999
+      }
+     ]
+    }
+   ],
+   "end": 33.721999999999994
+  },
+  {
+   "id": "remember",
+   "pages": [
+    73
+   ],
+   "start": 33.721999999999994,
+   "lines": [
+    {
+     "start": 33.949999999999996,
+     "end": 35.425,
+     "phrases": [
+      {
+       "cap": "Remember: read the name.",
+       "say": "Remember: read the name.",
+       "start": 33.949999999999996,
+       "end": 35.425
+      }
+     ]
+    },
+    {
+     "start": 35.625,
+     "end": 39.815,
+     "phrases": [
+      {
+       "cap": "Don't trust the color,",
+       "say": "Don't trust the color,",
+       "start": 35.625,
+       "end": 36.958125
+      },
+      {
+       "cap": "and reject anything that's unmarked or mismatched.",
+       "say": "and reject anything that's unmarked or mismatched.",
+       "start": 36.958125,
+       "end": 39.815
+      }
+     ]
+    }
+   ],
+   "end": 41.114999999999995
+  }
+ ]
+}

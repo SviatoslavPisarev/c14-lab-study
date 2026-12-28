@@ -17,10 +17,11 @@ export async function copyText(text: string) {
 }
 
 // Sharing. The apps can hand over a picture or a text, but not both, so the text is copied for pasting.
-const linux = /Linux/.test(navigator.userAgent) && !/Android/.test(navigator.userAgent); // has no share menu
-export const canShare = (file: File) => { try { return isApp ? !linux : !!navigator.canShare?.({ files: [file] }); } catch { return false; } };
+const windows = /Windows/.test(navigator.userAgent), linux = /Linux/.test(navigator.userAgent) && !/Android/.test(navigator.userAgent); // Linux has no share menu
+const byPage = !isApp || windows; // on Windows, the page itself can open the share menu
+export const canShare = (file: File) => { try { return byPage ? !!navigator.canShare?.({ files: [file] }) : !linux; } catch { return false; } };
 export async function shareFile(file: File, text: string, title: string): Promise<string> {
-  if (!isApp) { try { await navigator.share({ files: [file], text, title }); } catch (e) { if ((e as Error).name !== 'AbortError') throw e; } return ''; }
+  if (byPage) { try { await navigator.share({ files: [file], text, title }); } catch (e) { if ((e as Error).name !== 'AbortError') throw e; } return ''; }
   const [{ invoke }, { writeFile, mkdir }, { appLocalDataDir, join }] = await Promise.all([import('@tauri-apps/api/core'), import('@tauri-apps/plugin-fs'), import('@tauri-apps/api/path')]);
   const at = await inFolder(); await mkdir('share', { ...at, recursive: true }); await writeFile(`share/${file.name}`, new Uint8Array(await file.arrayBuffer()), at);
   const copied = await copyText(text);

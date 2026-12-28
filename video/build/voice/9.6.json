@@ -1,0 +1,220 @@
+{
+ "id": "9.6",
+ "title": "Is the front row too close?",
+ "era": "all",
+ "duration": 39.64,
+ "scenes": [
+  {
+   "id": "hook",
+   "pages": [
+    70
+   ],
+   "start": 0,
+   "lines": [
+    {
+     "start": 0.12,
+     "end": 4.83,
+     "phrases": [
+      {
+       "cap": "The teacher lights the demonstration.",
+       "say": "The teacher lights the demonstration.",
+       "start": 0.12,
+       "end": 2.1710000000000003
+      },
+      {
+       "cap": "The front row is 6 feet away. Is that okay?",
+       "say": "The front row is six feet away. Is that okay?",
+       "start": 2.1710000000000003,
+       "end": 4.83
+      }
+     ]
+    }
+   ],
+   "end": 4.982
+  },
+  {
+   "id": "ten",
+   "pages": [
+    70
+   ],
+   "start": 4.982,
+   "lines": [
+    {
+     "start": 5.21,
+     "end": 8.8,
+     "phrases": [
+      {
+       "cap": "No. Outside a fume hood, students stay at least 10 feet back.",
+       "say": "No. Outside a fume hood, students stay at least ten feet back.",
+       "start": 5.21,
+       "end": 8.8
+      }
+     ]
+    }
+   ],
+   "end": 8.952000000000002
+  },
+  {
+   "id": "or",
+   "pages": [
+    70
+   ],
+   "start": 8.952000000000002,
+   "lines": [
+    {
+     "start": 9.180000000000001,
+     "end": 18.885,
+     "phrases": [
+      {
+       "cap": "Or they sit behind a safety shield.",
+       "say": "Or they sit behind a safety shield.",
+       "start": 9.180000000000001,
+       "end": 11.580875000000002
+      },
+      {
+       "cap": "It's at least 24 inches high,",
+       "say": "It's at least twenty-four inches high,",
+       "start": 11.580875000000002,
+       "end": 13.616291666666669
+      },
+      {
+       "cap": "goes around the hazard or 12 inches past each side,",
+       "say": "goes around the hazard or twelve inches past each side,",
+       "start": 13.616291666666669,
+       "end": 16.982166666666668
+      },
+      {
+       "cap": "and it's bolted or clamped down.",
+       "say": "and it's bolted or clamped down.",
+       "start": 16.982166666666668,
+       "end": 18.885
+      }
+     ]
+    }
+   ],
+   "end": 19.037
+  },
+  {
+   "id": "store",
+   "pages": [
+    69,
+    70
+   ],
+   "start": 19.037,
+   "lines": [
+    {
+     "start": 19.265,
+     "end": 21.065,
+     "phrases": [
+      {
+       "cap": "And what about the chemicals themselves?",
+       "say": "And what about the chemicals themselves?",
+       "start": 19.265,
+       "end": 21.065
+      }
+     ]
+    },
+    {
+     "start": 21.265,
+     "end": 28.385,
+     "phrases": [
+      {
+       "cap": "The big bottles stay in a locked room outside the classroom.",
+       "say": "The big bottles stay in a locked room outside the classroom.",
+       "start": 21.265,
+       "end": 24.673458333333333
+      },
+      {
+       "cap": "Bring in only what you need today,",
+       "say": "Bring in only what you need today,",
+       "start": 24.673458333333333,
+       "end": 26.593791666666668
+      },
+      {
+       "cap": "in small, labeled bottles.",
+       "say": "in small, labeled bottles.",
+       "start": 26.593791666666668,
+       "end": 28.385
+      }
+     ]
+    }
+   ],
+   "end": 28.537
+  },
+  {
+   "id": "exit",
+   "pages": [
+    70
+   ],
+   "start": 28.537,
+   "lines": [
+    {
+     "start": 28.765,
+     "end": 32.565,
+     "phrases": [
+      {
+       "cap": "And never set up a demonstration",
+       "say": "And never set up a demonstration",
+       "start": 28.765,
+       "end": 30.795
+      },
+      {
+       "cap": "where a fire could block the way out.",
+       "say": "where a fire could block the way out.",
+       "start": 30.795,
+       "end": 32.565
+      }
+     ]
+    }
+   ],
+   "end": 32.717
+  },
+  {
+   "id": "remember",
+   "pages": [
+    69,
+    70
+   ],
+   "start": 32.717,
+   "lines": [
+    {
+     "start": 32.945,
+     "end": 34.77,
+     "phrases": [
+      {
+       "cap": "Remember: distance, or a shield.",
+       "say": "Remember: distance, or a shield.",
+       "start": 32.945,
+       "end": 34.77
+      }
+     ]
+    },
+    {
+     "start": 34.970000000000006,
+     "end": 38.34,
+     "phrases": [
+      {
+       "cap": "10 feet away,",
+       "say": "Ten feet away,",
+       "start": 34.970000000000006,
+       "end": 35.92533333333334
+      },
+      {
+       "cap": "or a fixed shield,",
+       "say": "or a fixed shield,",
+       "start": 35.92533333333334,
+       "end": 37.071625000000004
+      },
+      {
+       "cap": "and small bottles only.",
+       "say": "and small bottles only.",
+       "start": 37.071625000000004,
+       "end": 38.34
+      }
+     ]
+    }
+   ],
+   "end": 39.64
+  }
+ ]
+}

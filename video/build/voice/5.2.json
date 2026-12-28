@@ -1,0 +1,284 @@
+{
+ "id": "5.2",
+ "title": "Know a hazard by its color",
+ "era": "all",
+ "duration": 44.345,
+ "scenes": [
+  {
+   "id": "hook",
+   "pages": [
+    37
+   ],
+   "start": 0,
+   "lines": [
+    {
+     "start": 0.12,
+     "end": 3.1550000000000002,
+     "phrases": [
+      {
+       "cap": "Red, green, blue.",
+       "say": "Red, green, blue.",
+       "start": 0.12,
+       "end": 1.6016666666666666
+      },
+      {
+       "cap": "Can you read these without the words?",
+       "say": "Can you read these without the words?",
+       "start": 1.6016666666666666,
+       "end": 3.1550000000000002
+      }
+     ]
+    }
+   ],
+   "end": 3.3070000000000004
+  },
+  {
+   "id": "red",
+   "pages": [
+    37
+   ],
+   "start": 3.3070000000000004,
+   "lines": [
+    {
+     "start": 3.535,
+     "end": 7.4,
+     "phrases": [
+      {
+       "cap": "Red is for things that burn:",
+       "say": "Red is for things that burn:",
+       "start": 3.535,
+       "end": 5.330416666666666
+      },
+      {
+       "cap": "flammable gas,",
+       "say": "flammable gas,",
+       "start": 5.330416666666666,
+       "end": 6.245
+      },
+      {
+       "cap": "and flammable liquid.",
+       "say": "and flammable liquid.",
+       "start": 6.245,
+       "end": 7.4
+      }
+     ]
+    }
+   ],
+   "end": 7.5520000000000005
+  },
+  {
+   "id": "green",
+   "pages": [
+    37,
+    38
+   ],
+   "start": 7.5520000000000005,
+   "lines": [
+    {
+     "start": 7.78,
+     "end": 9.475,
+     "phrases": [
+      {
+       "cap": "Green is a gas that won't burn.",
+       "say": "Green is a gas that won't burn.",
+       "start": 7.78,
+       "end": 9.475
+      }
+     ]
+    },
+    {
+     "start": 9.674999999999999,
+     "end": 12.559999999999999,
+     "phrases": [
+      {
+       "cap": "Blue means keep it dry. It's dangerous when wet.",
+       "say": "Blue means keep it dry. It's dangerous when wet.",
+       "start": 9.674999999999999,
+       "end": 12.559999999999999
+      }
+     ]
+    }
+   ],
+   "end": 12.712
+  },
+  {
+   "id": "solids",
+   "pages": [
+    37
+   ],
+   "start": 12.712,
+   "lines": [
+    {
+     "start": 12.94,
+     "end": 17.485,
+     "phrases": [
+      {
+       "cap": "Red stripes are a flammable solid.",
+       "say": "Red stripes are a flammable solid.",
+       "start": 12.94,
+       "end": 15.313333333333333
+      },
+      {
+       "cap": "White over red can ignite by itself.",
+       "say": "White over red can ignite by itself.",
+       "start": 15.313333333333333,
+       "end": 17.485
+      }
+     ]
+    }
+   ],
+   "end": 17.636999999999997
+  },
+  {
+   "id": "yellow",
+   "pages": [
+    37,
+    38
+   ],
+   "start": 17.636999999999997,
+   "lines": [
+    {
+     "start": 17.865,
+     "end": 21.805,
+     "phrases": [
+      {
+       "cap": "Yellow with a 5 is an oxidizer or an organic peroxide.",
+       "say": "Yellow with a five is an oxidizer or an organic peroxide.",
+       "start": 17.865,
+       "end": 21.805
+      }
+     ]
+    },
+    {
+     "start": 22.005,
+     "end": 23.474999999999998,
+     "phrases": [
+      {
+       "cap": "Orange is an explosive.",
+       "say": "Orange is an explosive.",
+       "start": 22.005,
+       "end": 23.474999999999998
+      }
+     ]
+    }
+   ],
+   "end": 23.626999999999995
+  },
+  {
+   "id": "last",
+   "pages": [
+    38
+   ],
+   "start": 23.626999999999995,
+   "lines": [
+    {
+     "start": 23.854999999999997,
+     "end": 29.654999999999998,
+     "phrases": [
+      {
+       "cap": "6 is toxic.",
+       "say": "Six is toxic.",
+       "start": 23.854999999999997,
+       "end": 25.296666666666663
+      },
+      {
+       "cap": "7 is radioactive.",
+       "say": "Seven is radioactive.",
+       "start": 25.296666666666663,
+       "end": 27.025
+      },
+      {
+       "cap": "And 8 is corrosive, acids and bases.",
+       "say": "And eight is corrosive, acids and bases.",
+       "start": 27.025,
+       "end": 29.654999999999998
+      }
+     ]
+    }
+   ],
+   "end": 29.806999999999995
+  },
+  {
+   "id": "trap",
+   "pages": [
+    20,
+    37
+   ],
+   "start": 29.806999999999995,
+   "lines": [
+    {
+     "start": 30.034999999999997,
+     "end": 37.114999999999995,
+     "phrases": [
+      {
+       "cap": "Careful. The number is a class, not a danger rating.",
+       "say": "Careful. The number is a class, not a danger rating.",
+       "start": 30.034999999999997,
+       "end": 33.48529166666666
+      },
+      {
+       "cap": "Class 3 means flammable liquid.",
+       "say": "Class three means flammable liquid.",
+       "start": 33.48529166666666,
+       "end": 35.879999999999995
+      },
+      {
+       "cap": "It doesn't mean level 3.",
+       "say": "It doesn't mean level three.",
+       "start": 35.879999999999995,
+       "end": 37.114999999999995
+      }
+     ]
+    }
+   ],
+   "end": 37.266999999999996
+  },
+  {
+   "id": "remember",
+   "pages": [
+    37,
+    38
+   ],
+   "start": 37.266999999999996,
+   "lines": [
+    {
+     "start": 37.495,
+     "end": 39.44,
+     "phrases": [
+      {
+       "cap": "Remember: color first, then the number.",
+       "say": "Remember: color first, then the number.",
+       "start": 37.495,
+       "end": 39.44
+      }
+     ]
+    },
+    {
+     "start": 39.64,
+     "end": 43.045,
+     "phrases": [
+      {
+       "cap": "Red burns,",
+       "say": "Red burns,",
+       "start": 39.64,
+       "end": 40.51891666666667
+      },
+      {
+       "cap": "blue has to stay dry,",
+       "say": "blue has to stay dry,",
+       "start": 40.51891666666667,
+       "end": 41.92183333333333
+      },
+      {
+       "cap": "yellow feeds a fire.",
+       "say": "yellow feeds a fire.",
+       "start": 41.92183333333333,
+       "end": 43.045
+      }
+     ]
+    }
+   ],
+   "end": 44.345
+  }
+ ]
+}

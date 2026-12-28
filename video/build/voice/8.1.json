@@ -1,0 +1,240 @@
+{
+ "id": "8.1",
+ "title": "Train them before day one",
+ "era": "all",
+ "duration": 37.815,
+ "scenes": [
+  {
+   "id": "hook",
+   "pages": [
+    65
+   ],
+   "start": 0,
+   "lines": [
+    {
+     "start": 0.12,
+     "end": 4.39,
+     "phrases": [
+      {
+       "cap": "It's a student's first day in the lab.",
+       "say": "It's a student's first day in the lab.",
+       "start": 0.12,
+       "end": 2.3327916666666666
+      },
+      {
+       "cap": "If there's a fire, do they know what to do?",
+       "say": "If there's a fire, do they know what to do?",
+       "start": 2.3327916666666666,
+       "end": 4.39
+      }
+     ]
+    }
+   ],
+   "end": 4.542
+  },
+  {
+   "id": "plan",
+   "pages": [
+    64
+   ],
+   "start": 4.542,
+   "lines": [
+    {
+     "start": 4.77,
+     "end": 8.945,
+     "phrases": [
+      {
+       "cap": "Every lab needs an emergency plan.",
+       "say": "Every lab needs an emergency plan.",
+       "start": 4.77,
+       "end": 7.327666666666666
+      },
+      {
+       "cap": "The owner has to have it prepared.",
+       "say": "The owner has to have it prepared.",
+       "start": 7.327666666666666,
+       "end": 8.945
+      }
+     ]
+    }
+   ],
+   "end": 9.097000000000001
+  },
+  {
+   "id": "parts",
+   "pages": [
+    64
+   ],
+   "start": 9.097000000000001,
+   "lines": [
+    {
+     "start": 9.325000000000001,
+     "end": 15.805000000000001,
+     "phrases": [
+      {
+       "cap": "It says how to",
+       "say": "It says how to",
+       "start": 9.325000000000001,
+       "end": 9.985
+      },
+      {
+       "cap": "sound the alarm,",
+       "say": "sound the alarm,",
+       "start": 9.985,
+       "end": 11.164166666666668
+      },
+      {
+       "cap": "get out by 2 different routes,",
+       "say": "get out by two different routes,",
+       "start": 11.164166666666668,
+       "end": 13.001708333333335
+      },
+      {
+       "cap": "shut down equipment,",
+       "say": "shut down equipment,",
+       "start": 13.001708333333335,
+       "end": 14.102083333333335
+      },
+      {
+       "cap": "and practice with regular drills.",
+       "say": "and practice with regular drills.",
+       "start": 14.102083333333335,
+       "end": 15.805000000000001
+      }
+     ]
+    }
+   ],
+   "end": 15.957000000000003
+  },
+  {
+   "id": "count",
+   "pages": [
+    64
+   ],
+   "start": 15.957000000000003,
+   "lines": [
+    {
+     "start": 16.185000000000002,
+     "end": 19.155,
+     "phrases": [
+      {
+       "cap": "And someone has to check that everybody really got out.",
+       "say": "And someone has to check that everybody really got out.",
+       "start": 16.185000000000002,
+       "end": 19.155
+      }
+     ]
+    }
+   ],
+   "end": 19.307
+  },
+  {
+   "id": "train",
+   "pages": [
+    65
+   ],
+   "start": 19.307,
+   "lines": [
+    {
+     "start": 19.535,
+     "end": 25.32,
+     "phrases": [
+      {
+       "cap": "Everybody who uses the lab has to be trained before they start.",
+       "say": "Everybody who uses the lab has to be trained before they start.",
+       "start": 19.535,
+       "end": 23.404375
+      },
+      {
+       "cap": "Not in the first month. Before.",
+       "say": "Not in the first month. Before.",
+       "start": 23.404375,
+       "end": 25.32
+      }
+     ]
+    },
+    {
+     "start": 25.52,
+     "end": 27.785,
+     "phrases": [
+      {
+       "cap": "Then train them again at least once a year.",
+       "say": "Then train them again at least once a year.",
+       "start": 25.52,
+       "end": 27.785
+      }
+     ]
+    }
+   ],
+   "end": 27.936999999999998
+  },
+  {
+   "id": "records",
+   "pages": [
+    65
+   ],
+   "start": 27.936999999999998,
+   "lines": [
+    {
+     "start": 28.165,
+     "end": 30.875,
+     "phrases": [
+      {
+       "cap": "Keep the training records on site for at least 3 years.",
+       "say": "Keep the training records on site for at least three years.",
+       "start": 28.165,
+       "end": 30.875
+      }
+     ]
+    }
+   ],
+   "end": 31.026999999999997
+  },
+  {
+   "id": "remember",
+   "pages": [
+    65
+   ],
+   "start": 31.026999999999997,
+   "lines": [
+    {
+     "start": 31.255,
+     "end": 32.64,
+     "phrases": [
+      {
+       "cap": "Remember: train first.",
+       "say": "Remember: train first.",
+       "start": 31.255,
+       "end": 32.64
+      }
+     ]
+    },
+    {
+     "start": 32.84,
+     "end": 36.515,
+     "phrases": [
+      {
+       "cap": "Before the first use,",
+       "say": "Before the first use,",
+       "start": 32.84,
+       "end": 34.134
+      },
+      {
+       "cap": "every year after,",
+       "say": "every year after,",
+       "start": 34.134,
+       "end": 35.08
+      },
+      {
+       "cap": "and 3 years of records.",
+       "say": "and three years of records.",
+       "start": 35.08,
+       "end": 36.515
+      }
+     ]
+    }
+   ],
+   "end": 37.815
+  }
+ ]
+}

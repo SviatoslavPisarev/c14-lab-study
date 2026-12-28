@@ -1,0 +1,214 @@
+{
+ "id": "10.6",
+ "title": "Don't rub it",
+ "era": "all",
+ "duration": 41.185,
+ "scenes": [
+  {
+   "id": "hook",
+   "pages": [
+    78
+   ],
+   "start": 0,
+   "lines": [
+    {
+     "start": 0.12,
+     "end": 4.28,
+     "phrases": [
+      {
+       "cap": "Liquid nitrogen just froze your finger.",
+       "say": "Liquid nitrogen just froze your finger.",
+       "start": 0.12,
+       "end": 2.70725
+      },
+      {
+       "cap": "Whatever you do, don't rub it.",
+       "say": "Whatever you do, don't rub it.",
+       "start": 2.70725,
+       "end": 4.28
+      }
+     ]
+    }
+   ],
+   "end": 4.432
+  },
+  {
+   "id": "aid",
+   "pages": [
+    77,
+    78
+   ],
+   "start": 4.432,
+   "lines": [
+    {
+     "start": 4.66,
+     "end": 12.335,
+     "phrases": [
+      {
+       "cap": "Take off anything tight.",
+       "say": "Take off anything tight.",
+       "start": 4.66,
+       "end": 6.43025
+      },
+      {
+       "cap": "Put it in warm water, between 105°F and 115°F.",
+       "say": "Put it in warm water, between one hundred five and one hundred fifteen degrees.",
+       "start": 6.43025,
+       "end": 10.963750000000001
+      },
+      {
+       "cap": "Then get medical help.",
+       "say": "Then get medical help.",
+       "start": 10.963750000000001,
+       "end": 12.335
+      }
+     ]
+    }
+   ],
+   "end": 12.487000000000002
+  },
+  {
+   "id": "dry",
+   "pages": [
+    78
+   ],
+   "start": 12.487000000000002,
+   "lines": [
+    {
+     "start": 12.715000000000002,
+     "end": 15.775000000000002,
+     "phrases": [
+      {
+       "cap": "Never use dry heat, like a heater or a hair dryer.",
+       "say": "Never use dry heat, like a heater or a hair dryer.",
+       "start": 12.715000000000002,
+       "end": 15.775000000000002
+      }
+     ]
+    }
+   ],
+   "end": 15.927000000000001
+  },
+  {
+   "id": "wear",
+   "pages": [
+    77
+   ],
+   "start": 15.927000000000001,
+   "lines": [
+    {
+     "start": 16.155,
+     "end": 18.84,
+     "phrases": [
+      {
+       "cap": "To avoid it, dress so that liquid can't get trapped.",
+       "say": "To avoid it, dress so that liquid can't get trapped.",
+       "start": 16.155,
+       "end": 18.84
+      }
+     ]
+    },
+    {
+     "start": 19.04,
+     "end": 25.89,
+     "phrases": [
+      {
+       "cap": "Wear loose, insulated gloves that come off fast.",
+       "say": "Wear loose, insulated gloves that come off fast.",
+       "start": 19.04,
+       "end": 22.11125
+      },
+      {
+       "cap": "Trousers outside your boots.",
+       "say": "Trousers outside your boots.",
+       "start": 22.11125,
+       "end": 23.943749999999998
+      },
+      {
+       "cap": "And a face shield if it might splash.",
+       "say": "And a face shield if it might splash.",
+       "start": 23.943749999999998,
+       "end": 25.89
+      }
+     ]
+    }
+   ],
+   "end": 26.041999999999998
+  },
+  {
+   "id": "air",
+   "pages": [
+    78
+   ],
+   "start": 26.041999999999998,
+   "lines": [
+    {
+     "start": 26.27,
+     "end": 32.68,
+     "phrases": [
+      {
+       "cap": "It also turns into gas that pushes the air out of a room.",
+       "say": "It also turns into gas that pushes the air out of a room.",
+       "start": 26.27,
+       "end": 29.8315
+      },
+      {
+       "cap": "Above 60 gallons, you need an oxygen sensor.",
+       "say": "Above sixty gallons, you need an oxygen sensor.",
+       "start": 29.8315,
+       "end": 32.68
+      }
+     ]
+    }
+   ],
+   "end": 32.832
+  },
+  {
+   "id": "remember",
+   "pages": [
+    77,
+    78
+   ],
+   "start": 32.832,
+   "lines": [
+    {
+     "start": 33.06,
+     "end": 35,
+     "phrases": [
+      {
+       "cap": "Remember: warm water, no rubbing.",
+       "say": "Remember: warm water, no rubbing.",
+       "start": 33.06,
+       "end": 35
+      }
+     ]
+    },
+    {
+     "start": 35.2,
+     "end": 39.885000000000005,
+     "phrases": [
+      {
+       "cap": "105°F to 115°F,",
+       "say": "One oh five to one fifteen,",
+       "start": 35.2,
+       "end": 37.045500000000004
+      },
+      {
+       "cap": "loose gloves,",
+       "say": "loose gloves,",
+       "start": 37.045500000000004,
+       "end": 38.05133333333334
+      },
+      {
+       "cap": "and a sensor above 60 gallons.",
+       "say": "and a sensor above sixty gallons.",
+       "start": 38.05133333333334,
+       "end": 39.885000000000005
+      }
+     ]
+    }
+   ],
+   "end": 41.185
+  }
+ ]
+}

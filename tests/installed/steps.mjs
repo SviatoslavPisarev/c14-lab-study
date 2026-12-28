@@ -14,7 +14,7 @@ export async function learn(page, videos) {
     const v = await page.locator('video').evaluate(v => ({ src: v.currentSrc.slice(0, 5), seconds: v.duration, width: v.videoWidth, error: v.error?.message })); console.log('saved video', v); expect(v.src).toBe('blob:'); await shot(page, 'video');
   }
   await go(page, '#progress'); await page.getByRole('button', { name: 'Copy as text' }).click(); await expect(page.getByText('Copied. Paste it')).toBeVisible();
-  await page.getByRole('button', { name: 'Share progress' }).click(); await expect(page.getByRole('button', { name: 'Share', exact: true })).toBeVisible(); await shot(page, 'share'); await page.keyboard.press('Escape');
+  await page.getByRole('button', { name: 'Share progress' }).click(); await expect(page.getByRole('button', { name: 'Save picture' })).toBeVisible(); console.log('share menu', await page.getByRole('button', { name: 'Share', exact: true }).isVisible()); await shot(page, 'share'); await page.keyboard.press('Escape');
   await go(page, '#exam'); await page.getByRole('button', { name: 'Start the exam' }).click(); await page.locator('.option').first().click(); await shot(page, 'exam');
 }
 export async function after(page, videos) {

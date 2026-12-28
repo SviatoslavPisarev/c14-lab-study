@@ -1,0 +1,258 @@
+{
+ "id": "9.1",
+ "title": "Nobody has ever tested this",
+ "era": "all",
+ "duration": 42.32000000000001,
+ "scenes": [
+  {
+   "id": "hook",
+   "pages": [
+    66
+   ],
+   "start": 0,
+   "lines": [
+    {
+     "start": 0.12,
+     "end": 3.06,
+     "phrases": [
+      {
+       "cap": "You just made something new.",
+       "say": "You just made something new.",
+       "start": 0.12,
+       "end": 1.6240833333333335
+      },
+      {
+       "cap": "Nobody knows if it's safe.",
+       "say": "Nobody knows if it's safe.",
+       "start": 1.6240833333333335,
+       "end": 3.06
+      }
+     ]
+    }
+   ],
+   "end": 3.2119999999999997
+  },
+  {
+   "id": "worst",
+   "pages": [
+    66
+   ],
+   "start": 3.2119999999999997,
+   "lines": [
+    {
+     "start": 3.44,
+     "end": 4.585,
+     "phrases": [
+      {
+       "cap": "So what do you assume?",
+       "say": "So what do you assume?",
+       "start": 3.44,
+       "end": 4.585
+      }
+     ]
+    },
+    {
+     "start": 4.785,
+     "end": 10.190000000000001,
+     "phrases": [
+      {
+       "cap": "Never assume that it's fine.",
+       "say": "Never assume that it's fine.",
+       "start": 4.785,
+       "end": 6.69775
+      },
+      {
+       "cap": "Plan for the worst hazard that a similar material is known to have.",
+       "say": "Plan for the worst hazard that a similar material is known to have.",
+       "start": 6.69775,
+       "end": 10.190000000000001
+      }
+     ]
+    }
+   ],
+   "end": 10.342000000000002
+  },
+  {
+   "id": "three",
+   "pages": [
+    66
+   ],
+   "start": 10.342000000000002,
+   "lines": [
+    {
+     "start": 10.570000000000002,
+     "end": 15.080000000000002,
+     "phrases": [
+      {
+       "cap": "Before any experiment, check",
+       "say": "Before any experiment, check",
+       "start": 10.570000000000002,
+       "end": 12.21
+      },
+      {
+       "cap": "the materials,",
+       "say": "the materials,",
+       "start": 12.21,
+       "end": 13.020000000000003
+      },
+      {
+       "cap": "the equipment,",
+       "say": "the equipment,",
+       "start": 13.020000000000003,
+       "end": 13.813750000000002
+      },
+      {
+       "cap": "and the reaction itself.",
+       "say": "and the reaction itself.",
+       "start": 13.813750000000002,
+       "end": 15.080000000000002
+      }
+     ]
+    }
+   ],
+   "end": 15.232000000000003
+  },
+  {
+   "id": "shield",
+   "pages": [
+    66
+   ],
+   "start": 15.232000000000003,
+   "lines": [
+    {
+     "start": 15.460000000000003,
+     "end": 19.690000000000005,
+     "phrases": [
+      {
+       "cap": "Could it explode?",
+       "say": "Could it explode?",
+       "start": 15.460000000000003,
+       "end": 16.717333333333336
+      },
+      {
+       "cap": "Then it needs an enclosure that protects people and property.",
+       "say": "Then it needs an enclosure that protects people and property.",
+       "start": 16.717333333333336,
+       "end": 19.690000000000005
+      }
+     ]
+    }
+   ],
+   "end": 19.842000000000002
+  },
+  {
+   "id": "when",
+   "pages": [
+    66
+   ],
+   "start": 19.842000000000002,
+   "lines": [
+    {
+     "start": 20.070000000000004,
+     "end": 27.840000000000003,
+     "phrases": [
+      {
+       "cap": "And if you need a shield, keep it in place the whole time:",
+       "say": "And if you need a shield, keep it in place the whole time:",
+       "start": 20.070000000000004,
+       "end": 23.389250000000004
+      },
+      {
+       "cap": "while you're adding materials,",
+       "say": "while you're adding materials,",
+       "start": 23.389250000000004,
+       "end": 24.889250000000004
+      },
+      {
+       "cap": "taking samples,",
+       "say": "taking samples,",
+       "start": 24.889250000000004,
+       "end": 25.900708333333338
+      },
+      {
+       "cap": "venting,",
+       "say": "venting,",
+       "start": 25.900708333333338,
+       "end": 26.52070833333334
+      },
+      {
+       "cap": "and taking the product out.",
+       "say": "and taking the product out.",
+       "start": 26.52070833333334,
+       "end": 27.840000000000003
+      }
+     ]
+    }
+   ],
+   "end": 27.992
+  },
+  {
+   "id": "night",
+   "pages": [
+    66
+   ],
+   "start": 27.992,
+   "lines": [
+    {
+     "start": 28.220000000000002,
+     "end": 32.835,
+     "phrases": [
+      {
+       "cap": "Running it overnight?",
+       "say": "Running it overnight?",
+       "start": 28.220000000000002,
+       "end": 29.78825
+      },
+      {
+       "cap": "Then it has to be checked regularly for anything abnormal.",
+       "say": "Then it has to be checked regularly for anything abnormal.",
+       "start": 29.78825,
+       "end": 32.835
+      }
+     ]
+    }
+   ],
+   "end": 32.987
+  },
+  {
+   "id": "remember",
+   "pages": [
+    66
+   ],
+   "start": 32.987,
+   "lines": [
+    {
+     "start": 33.215,
+     "end": 35.355000000000004,
+     "phrases": [
+      {
+       "cap": "Remember: unknown means dangerous.",
+       "say": "Remember: unknown means dangerous.",
+       "start": 33.215,
+       "end": 35.355000000000004
+      }
+     ]
+    },
+    {
+     "start": 35.55500000000001,
+     "end": 41.02000000000001,
+     "phrases": [
+      {
+       "cap": "Check materials, equipment and reaction before you start,",
+       "say": "Check materials, equipment and reaction before you start,",
+       "start": 35.55500000000001,
+       "end": 39.16975000000001
+      },
+      {
+       "cap": "and shield anything that could explode.",
+       "say": "and shield anything that could explode.",
+       "start": 39.16975000000001,
+       "end": 41.02000000000001
+      }
+     ]
+    }
+   ],
+   "end": 42.32000000000001
+  }
+ ]
+}

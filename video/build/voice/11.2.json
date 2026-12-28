@@ -1,0 +1,236 @@
+{
+ "id": "11.2",
+ "title": "The last check",
+ "era": "all",
+ "duration": 45.195,
+ "scenes": [
+  {
+   "id": "hook",
+   "pages": [
+    80
+   ],
+   "start": 0,
+   "lines": [
+    {
+     "start": 0.12,
+     "end": 4.57,
+     "phrases": [
+      {
+       "cap": "This list has 11 questions.",
+       "say": "This list has eleven questions.",
+       "start": 0.12,
+       "end": 2.2773333333333334
+      },
+      {
+       "cap": "For one of them, \"yes\" is the wrong answer.",
+       "say": "For one of them, yes is the wrong answer.",
+       "start": 2.2773333333333334,
+       "end": 4.57
+      }
+     ]
+    }
+   ],
+   "end": 4.722
+  },
+  {
+   "id": "signs",
+   "pages": [
+    80
+   ],
+   "start": 4.722,
+   "lines": [
+    {
+     "start": 4.95,
+     "end": 15.54,
+     "phrases": [
+      {
+       "cap": "First, the signs.",
+       "say": "First, the signs.",
+       "start": 4.95,
+       "end": 6.511916666666667
+      },
+      {
+       "cap": "Are the warning signs on the entrances?",
+       "say": "Are the warning signs on the entrances?",
+       "start": 6.511916666666667,
+       "end": 9.035166666666667
+      },
+      {
+       "cap": "Are there \"No Smoking\" signs, at the doors and inside?",
+       "say": "Are there No Smoking signs, at the doors and inside?",
+       "start": 9.035166666666667,
+       "end": 12.410833333333333
+      },
+      {
+       "cap": "Are the ordinary refrigerators and cold rooms labeled?",
+       "say": "Are the ordinary refrigerators and cold rooms labeled?",
+       "start": 12.410833333333333,
+       "end": 15.54
+      }
+     ]
+    }
+   ],
+   "end": 15.692
+  },
+  {
+   "id": "bad",
+   "pages": [
+    80
+   ],
+   "start": 15.692,
+   "lines": [
+    {
+     "start": 15.92,
+     "end": 18.835,
+     "phrases": [
+      {
+       "cap": "Then the chemicals. Is anything prohibited in the lab?",
+       "say": "Then the chemicals. Is anything prohibited in the lab?",
+       "start": 15.92,
+       "end": 18.835
+      }
+     ]
+    },
+    {
+     "start": 19.035,
+     "end": 21.46,
+     "phrases": [
+      {
+       "cap": "That's the one. If it's yes, it has to go.",
+       "say": "That's the one. If it's yes, it has to go.",
+       "start": 19.035,
+       "end": 21.46
+      }
+     ]
+    }
+   ],
+   "end": 21.612
+  },
+  {
+   "id": "store",
+   "pages": [
+    80
+   ],
+   "start": 21.612,
+   "lines": [
+    {
+     "start": 21.84,
+     "end": 30.305,
+     "phrases": [
+      {
+       "cap": "Next, storage.",
+       "say": "Next, storage.",
+       "start": 21.84,
+       "end": 23.287583333333334
+      },
+      {
+       "cap": "Is everything within the limits,",
+       "say": "Is everything within the limits,",
+       "start": 23.287583333333334,
+       "end": 24.82058333333333
+      },
+      {
+       "cap": "labeled and in good condition,",
+       "say": "labeled and in good condition,",
+       "start": 24.82058333333333,
+       "end": 26.698583333333332
+      },
+      {
+       "cap": "and kept apart if it's incompatible?",
+       "say": "and kept apart if it's incompatible?",
+       "start": 26.698583333333332,
+       "end": 29.036041666666666
+      },
+      {
+       "cap": "Are the cylinders secured?",
+       "say": "Are the cylinders secured?",
+       "start": 29.036041666666666,
+       "end": 30.305
+      }
+     ]
+    }
+   ],
+   "end": 30.456999999999997
+  },
+  {
+   "id": "two",
+   "pages": [
+    80
+   ],
+   "start": 30.456999999999997,
+   "lines": [
+    {
+     "start": 30.685,
+     "end": 38.425,
+     "phrases": [
+      {
+       "cap": "Finally, two special groups.",
+       "say": "Finally, two special groups.",
+       "start": 30.685,
+       "end": 32.797333333333334
+      },
+      {
+       "cap": "Peroxide formers can't be out of date, unless they've been tested.",
+       "say": "Peroxide formers can't be out of date, unless they've been tested.",
+       "start": 32.797333333333334,
+       "end": 36.63066666666666
+      },
+      {
+       "cap": "And water reactives stay dry.",
+       "say": "And water reactives stay dry.",
+       "start": 36.63066666666666,
+       "end": 38.425
+      }
+     ]
+    }
+   ],
+   "end": 38.577
+  },
+  {
+   "id": "remember",
+   "pages": [
+    80
+   ],
+   "start": 38.577,
+   "lines": [
+    {
+     "start": 38.805,
+     "end": 39.92,
+     "phrases": [
+      {
+       "cap": "That's the whole course.",
+       "say": "That's the whole course.",
+       "start": 38.805,
+       "end": 39.92
+      }
+     ]
+    },
+    {
+     "start": 40.120000000000005,
+     "end": 43.895,
+     "phrases": [
+      {
+       "cap": "Check the signs,",
+       "say": "Check the signs,",
+       "start": 40.120000000000005,
+       "end": 41.16629166666667
+      },
+      {
+       "cap": "check the storage,",
+       "say": "check the storage,",
+       "start": 41.16629166666667,
+       "end": 42.30491666666667
+      },
+      {
+       "cap": "and then take the practice exam.",
+       "say": "and then take the practice exam.",
+       "start": 42.30491666666667,
+       "end": 43.895
+      }
+     ]
+    }
+   ],
+   "end": 45.195
+  }
+ ]
+}

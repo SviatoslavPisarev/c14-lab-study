@@ -1,0 +1,303 @@
+{
+ "id": "1.4",
+ "title": "Same hallway, different rules",
+ "era": "all",
+ "duration": 48,
+ "scenes": [
+  {
+   "id": "hook",
+   "pages": [
+    9
+   ],
+   "start": 0,
+   "lines": [
+    {
+     "start": 0.12,
+     "end": 3.2800000000000002,
+     "phrases": [
+      {
+       "cap": "Two labs on the same hallway",
+       "say": "Two labs on the same hallway",
+       "start": 0.12,
+       "end": 1.9076666666666666
+      },
+      {
+       "cap": "can follow different rules.",
+       "say": "can follow different rules.",
+       "start": 1.9076666666666666,
+       "end": 3.2800000000000002
+      }
+     ]
+    }
+   ],
+   "end": 3.4320000000000004
+  },
+  {
+   "id": "date",
+   "pages": [
+    9
+   ],
+   "start": 3.4320000000000004,
+   "lines": [
+    {
+     "start": 3.66,
+     "end": 6.99,
+     "phrases": [
+      {
+       "cap": "One date decides it:",
+       "say": "One date decides it:",
+       "start": 3.66,
+       "end": 5.122
+      },
+      {
+       "cap": "July 1, 2008.",
+       "say": "July first, two thousand eight.",
+       "start": 5.122,
+       "end": 6.99
+      }
+     ]
+    },
+    {
+     "start": 7.19,
+     "end": 12.635000000000002,
+     "phrases": [
+      {
+       "cap": "Approved before that date,",
+       "say": "Approved before that date,",
+       "start": 7.19,
+       "end": 8.744833333333334
+      },
+      {
+       "cap": "a lab is pre-existing.",
+       "say": "a lab is pre-existing.",
+       "start": 8.744833333333334,
+       "end": 10.740041666666666
+      },
+      {
+       "cap": "It keeps its original design rules.",
+       "say": "It keeps its original design rules.",
+       "start": 10.740041666666666,
+       "end": 12.635000000000002
+      }
+     ]
+    },
+    {
+     "start": 12.835,
+     "end": 17.065,
+     "phrases": [
+      {
+       "cap": "Set up on that date or later,",
+       "say": "Set up on that date or later,",
+       "start": 12.835,
+       "end": 14.601750000000001
+      },
+      {
+       "cap": "it's a new lab,",
+       "say": "it's a new lab,",
+       "start": 14.601750000000001,
+       "end": 15.56775
+      },
+      {
+       "cap": "and meets the newer Fire Code.",
+       "say": "and meets the newer Fire Code.",
+       "start": 15.56775,
+       "end": 17.065
+      }
+     ]
+    }
+   ],
+   "end": 17.217
+  },
+  {
+   "id": "both",
+   "pages": [
+    6,
+    9
+   ],
+   "start": 17.217,
+   "lines": [
+    {
+     "start": 17.445,
+     "end": 23.33,
+     "phrases": [
+      {
+       "cap": "But the date only changes design and installation.",
+       "say": "But the date only changes design and installation.",
+       "start": 17.445,
+       "end": 20.885
+      },
+      {
+       "cap": "Daily operation is the same for everyone.",
+       "say": "Daily operation is the same for everyone.",
+       "start": 20.885,
+       "end": 23.33
+      }
+     ]
+    },
+    {
+     "start": 23.529999999999998,
+     "end": 26.915,
+     "phrases": [
+      {
+       "cap": "Permits and signs,",
+       "say": "Permits and signs,",
+       "start": 23.529999999999998,
+       "end": 24.845291666666665
+      },
+      {
+       "cap": "housekeeping,",
+       "say": "housekeeping,",
+       "start": 24.845291666666665,
+       "end": 25.530291666666663
+      },
+      {
+       "cap": "extinguishers and testing.",
+       "say": "extinguishers and testing.",
+       "start": 25.530291666666663,
+       "end": 26.915
+      }
+     ]
+    }
+   ],
+   "end": 27.066999999999997
+  },
+  {
+   "id": "permit",
+   "pages": [
+    25
+   ],
+   "start": 27.066999999999997,
+   "lines": [
+    {
+     "start": 27.294999999999998,
+     "end": 29.589999999999996,
+     "phrases": [
+      {
+       "cap": "Not sure which one you have?",
+       "say": "Not sure which one you have?",
+       "start": 27.294999999999998,
+       "end": 28.738791666666664
+      },
+      {
+       "cap": "Read the permit.",
+       "say": "Read the permit.",
+       "start": 28.738791666666664,
+       "end": 29.589999999999996
+      }
+     ]
+    },
+    {
+     "start": 29.789999999999996,
+     "end": 31.794999999999995,
+     "phrases": [
+      {
+       "cap": "A type usually means pre-existing.",
+       "say": "A type usually means pre-existing.",
+       "start": 29.789999999999996,
+       "end": 31.794999999999995
+      }
+     ]
+    },
+    {
+     "start": 31.994999999999994,
+     "end": 34.74499999999999,
+     "phrases": [
+      {
+       "cap": "A lab size or fire rating",
+       "say": "A lab size or fire rating",
+       "start": 31.994999999999994,
+       "end": 33.59499999999999
+      },
+      {
+       "cap": "normally means new.",
+       "say": "normally means new.",
+       "start": 33.59499999999999,
+       "end": 34.74499999999999
+      }
+     ]
+    }
+   ],
+   "end": 34.89699999999999
+  },
+  {
+   "id": "verify",
+   "pages": [
+    25
+   ],
+   "start": 34.89699999999999,
+   "lines": [
+    {
+     "start": 35.12499999999999,
+     "end": 37.864999999999995,
+     "phrases": [
+      {
+       "cap": "Then check",
+       "say": "Then check",
+       "start": 35.12499999999999,
+       "end": 35.64037499999999
+      },
+      {
+       "cap": "with the building's fire safety personnel.",
+       "say": "with the building's fire safety personnel.",
+       "start": 35.64037499999999,
+       "end": 37.864999999999995
+      }
+     ]
+    }
+   ],
+   "end": 38.016999999999996
+  },
+  {
+   "id": "remember",
+   "pages": [
+    9
+   ],
+   "start": 38.016999999999996,
+   "lines": [
+    {
+     "start": 38.245,
+     "end": 42.019999999999996,
+     "phrases": [
+      {
+       "cap": "Remember:",
+       "say": "Remember:",
+       "start": 38.245,
+       "end": 39.05
+      },
+      {
+       "cap": "the date changes the design rules,",
+       "say": "the date changes the design rules,",
+       "start": 39.05,
+       "end": 40.99408333333333
+      },
+      {
+       "cap": "not the daily ones.",
+       "say": "not the daily ones.",
+       "start": 40.99408333333333,
+       "end": 42.019999999999996
+      }
+     ]
+    },
+    {
+     "start": 42.22,
+     "end": 46.7,
+     "phrases": [
+      {
+       "cap": "Before July 1, 2008: pre-existing.",
+       "say": "Before July first, two thousand eight: pre-existing.",
+       "start": 42.22,
+       "end": 45.36579166666667
+      },
+      {
+       "cap": "On or after: new.",
+       "say": "On or after: new.",
+       "start": 45.36579166666667,
+       "end": 46.7
+      }
+     ]
+    }
+   ],
+   "end": 48
+  }
+ ]
+}

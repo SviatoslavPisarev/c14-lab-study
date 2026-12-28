@@ -1,0 +1,268 @@
+{
+ "id": "2.2",
+ "title": "The liquid isn't what burns",
+ "era": "all",
+ "duration": 45.775,
+ "scenes": [
+  {
+   "id": "hook",
+   "pages": [
+    14
+   ],
+   "start": 0,
+   "lines": [
+    {
+     "start": 0.12,
+     "end": 2.9,
+     "phrases": [
+      {
+       "cap": "A burning liquid isn't burning.",
+       "say": "A burning liquid isn't burning.",
+       "start": 0.12,
+       "end": 1.920375
+      },
+      {
+       "cap": "Its vapor is.",
+       "say": "Its vapor is.",
+       "start": 1.920375,
+       "end": 2.9
+      }
+     ]
+    }
+   ],
+   "end": 3.0519999999999996
+  },
+  {
+   "id": "flash",
+   "pages": [
+    14
+   ],
+   "start": 3.0519999999999996,
+   "lines": [
+    {
+     "start": 3.28,
+     "end": 8.015,
+     "phrases": [
+      {
+       "cap": "Flash point is the lowest temperature",
+       "say": "Flash point is the lowest temperature",
+       "start": 3.28,
+       "end": 5.694875
+      },
+      {
+       "cap": "where a liquid gives off enough vapor to ignite.",
+       "say": "where a liquid gives off enough vapor to ignite.",
+       "start": 5.694875,
+       "end": 8.015
+      }
+     ]
+    },
+    {
+     "start": 8.215,
+     "end": 10.275,
+     "phrases": [
+      {
+       "cap": "The lower it is,",
+       "say": "The lower it is,",
+       "start": 8.215,
+       "end": 9.232
+      },
+      {
+       "cap": "the easier it lights.",
+       "say": "the easier it lights.",
+       "start": 9.232,
+       "end": 10.275
+      }
+     ]
+    }
+   ],
+   "end": 10.427000000000001
+  },
+  {
+   "id": "line",
+   "pages": [
+    13,
+    14
+   ],
+   "start": 10.427000000000001,
+   "lines": [
+    {
+     "start": 10.655000000000001,
+     "end": 13.21,
+     "phrases": [
+      {
+       "cap": "One line matters most: 100 degrees.",
+       "say": "One line matters most: one hundred degrees.",
+       "start": 10.655000000000001,
+       "end": 13.21
+      }
+     ]
+    },
+    {
+     "start": 13.41,
+     "end": 17.42,
+     "phrases": [
+      {
+       "cap": "Below it, the liquid is flammable.",
+       "say": "Below it, the liquid is flammable.",
+       "start": 13.41,
+       "end": 15.544375
+      },
+      {
+       "cap": "At 100 or above, it's combustible.",
+       "say": "At one hundred or above, it's combustible.",
+       "start": 15.544375,
+       "end": 17.42
+      }
+     ]
+    }
+   ],
+   "end": 17.572
+  },
+  {
+   "id": "classes",
+   "pages": [
+    20
+   ],
+   "start": 17.572,
+   "lines": [
+    {
+     "start": 17.8,
+     "end": 19.630000000000003,
+     "phrases": [
+      {
+       "cap": "The new Fire Code splits them again.",
+       "say": "The new Fire Code splits them again.",
+       "start": 17.8,
+       "end": 19.630000000000003
+      }
+     ]
+    },
+    {
+     "start": 19.830000000000002,
+     "end": 24.455000000000002,
+     "phrases": [
+      {
+       "cap": "IA and IB are below 73.",
+       "say": "One eigh and one B start below seventy-three.",
+       "start": 19.830000000000002,
+       "end": 22.828583333333334
+      },
+      {
+       "cap": "IC goes up to 100.",
+       "say": "One C goes up to one hundred.",
+       "start": 22.828583333333334,
+       "end": 24.455000000000002
+      }
+     ]
+    },
+    {
+     "start": 24.655,
+     "end": 29.94,
+     "phrases": [
+      {
+       "cap": "Class II goes up to 140.",
+       "say": "Class two goes up to one forty.",
+       "start": 24.655,
+       "end": 26.75541666666667
+      },
+      {
+       "cap": "IIIA up to 200.",
+       "say": "Three eigh up to two hundred.",
+       "start": 26.75541666666667,
+       "end": 28.376625
+      },
+      {
+       "cap": "IIIB is everything above.",
+       "say": "Three B is everything above.",
+       "start": 28.376625,
+       "end": 29.94
+      }
+     ]
+    }
+   ],
+   "end": 30.092
+  },
+  {
+   "id": "boil",
+   "pages": [
+    20
+   ],
+   "start": 30.092,
+   "lines": [
+    {
+     "start": 30.32,
+     "end": 35.3,
+     "phrases": [
+      {
+       "cap": "IA and IB have the same flash points.",
+       "say": "One eigh and one B have the same flash points.",
+       "start": 30.32,
+       "end": 33.381875
+      },
+      {
+       "cap": "Only the boiling point separates them.",
+       "say": "Only the boiling point separates them.",
+       "start": 33.381875,
+       "end": 35.3
+      }
+     ]
+    },
+    {
+     "start": 35.5,
+     "end": 39.47,
+     "phrases": [
+      {
+       "cap": "IA boils below 100.",
+       "say": "One eigh boils below one hundred.",
+       "start": 35.5,
+       "end": 37.7
+      },
+      {
+       "cap": "IB at 100 or above.",
+       "say": "One B at one hundred or above.",
+       "start": 37.7,
+       "end": 39.47
+      }
+     ]
+    }
+   ],
+   "end": 39.622
+  },
+  {
+   "id": "remember",
+   "pages": [
+    13,
+    14
+   ],
+   "start": 39.622,
+   "lines": [
+    {
+     "start": 39.85,
+     "end": 44.475,
+     "phrases": [
+      {
+       "cap": "Remember 100 degrees.",
+       "say": "Remember one hundred degrees.",
+       "start": 39.85,
+       "end": 41.41695833333333
+      },
+      {
+       "cap": "Below is flammable.",
+       "say": "Below is flammable.",
+       "start": 41.41695833333333,
+       "end": 42.78820833333334
+      },
+      {
+       "cap": "At or above is combustible.",
+       "say": "At or above is combustible.",
+       "start": 42.78820833333334,
+       "end": 44.475
+      }
+     ]
+    }
+   ],
+   "end": 45.775
+  }
+ ]
+}

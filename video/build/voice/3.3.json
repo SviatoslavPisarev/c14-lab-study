@@ -1,0 +1,271 @@
+{
+ "id": "3.3",
+ "title": "These two can never meet",
+ "era": "all",
+ "duration": 44.715,
+ "scenes": [
+  {
+   "id": "hook",
+   "pages": [
+    15,
+    29
+   ],
+   "start": 0,
+   "lines": [
+    {
+     "start": 0.12,
+     "end": 4.14,
+     "phrases": [
+      {
+       "cap": "Cyanide on one side. Acid on the other.",
+       "say": "Cyanide on one side. Acid on the other.",
+       "start": 0.12,
+       "end": 2.9494166666666666
+      },
+      {
+       "cap": "These two can never meet.",
+       "say": "These two can never meet.",
+       "start": 2.9494166666666666,
+       "end": 4.14
+      }
+     ]
+    }
+   ],
+   "end": 4.292
+  },
+  {
+   "id": "what",
+   "pages": [
+    15
+   ],
+   "start": 4.292,
+   "lines": [
+    {
+     "start": 4.52,
+     "end": 8.875,
+     "phrases": [
+      {
+       "cap": "Incompatible materials",
+       "say": "Incompatible materials",
+       "start": 4.52,
+       "end": 5.82
+      },
+      {
+       "cap": "can explode,",
+       "say": "can explode,",
+       "start": 5.82,
+       "end": 6.52
+      },
+      {
+       "cap": "heat up,",
+       "say": "heat up,",
+       "start": 6.52,
+       "end": 7.31
+      },
+      {
+       "cap": "or make dangerous gas.",
+       "say": "or make dangerous gas.",
+       "start": 7.31,
+       "end": 8.875
+      }
+     ]
+    }
+   ],
+   "end": 9.027000000000001
+  },
+  {
+   "id": "ways",
+   "pages": [
+    27
+   ],
+   "start": 9.027000000000001,
+   "lines": [
+    {
+     "start": 9.255,
+     "end": 11.040000000000001,
+     "phrases": [
+      {
+       "cap": "There are 4 ways to separate them.",
+       "say": "There are four ways to separate them.",
+       "start": 9.255,
+       "end": 11.040000000000001
+      }
+     ]
+    },
+    {
+     "start": 11.24,
+     "end": 20.17,
+     "phrases": [
+      {
+       "cap": "At least 20 feet apart.",
+       "say": "At least twenty feet apart.",
+       "start": 11.24,
+       "end": 13.10775
+      },
+      {
+       "cap": "In separate storage cabinets.",
+       "say": "In separate storage cabinets.",
+       "start": 13.10775,
+       "end": 15.145625
+      },
+      {
+       "cap": "For gases, in separate gas cabinets.",
+       "say": "For gases, in separate gas cabinets.",
+       "start": 15.145625,
+       "end": 17.778
+      },
+      {
+       "cap": "Or behind a noncombustible partition.",
+       "say": "Or behind a noncombustible partition.",
+       "start": 17.778,
+       "end": 20.17
+      }
+     ]
+    }
+   ],
+   "end": 20.322
+  },
+  {
+   "id": "wall",
+   "pages": [
+    27
+   ],
+   "start": 20.322,
+   "lines": [
+    {
+     "start": 20.55,
+     "end": 25.580000000000002,
+     "phrases": [
+      {
+       "cap": "That partition has to go 18 inches past the material,",
+       "say": "That partition has to go eighteen inches past the material,",
+       "start": 20.55,
+       "end": 23.942291666666666
+      },
+      {
+       "cap": "above it,",
+       "say": "above it,",
+       "start": 23.942291666666666,
+       "end": 24.69504166666667
+      },
+      {
+       "cap": "and to the sides.",
+       "say": "and to the sides.",
+       "start": 24.69504166666667,
+       "end": 25.580000000000002
+      }
+     ]
+    }
+   ],
+   "end": 25.732
+  },
+  {
+   "id": "small",
+   "pages": [
+    27
+   ],
+   "start": 25.732,
+   "lines": [
+    {
+     "start": 25.96,
+     "end": 30.475,
+     "phrases": [
+      {
+       "cap": "Small containers are the exception:",
+       "say": "Small containers are the exception:",
+       "start": 25.96,
+       "end": 28.242458333333335
+      },
+      {
+       "cap": "5 pounds,",
+       "say": "five pounds,",
+       "start": 28.242458333333335,
+       "end": 29.074708333333334
+      },
+      {
+       "cap": "or 0.5 gallon, or less.",
+       "say": "or half a gallon, or less.",
+       "start": 29.074708333333334,
+       "end": 30.475
+      }
+     ]
+    }
+   ],
+   "end": 30.627
+  },
+  {
+   "id": "dilute",
+   "pages": [
+    27
+   ],
+   "start": 30.627,
+   "lines": [
+    {
+     "start": 30.855,
+     "end": 36.125,
+     "phrases": [
+      {
+       "cap": "And when you dilute a corrosive,",
+       "say": "And when you dilute a corrosive,",
+       "start": 30.855,
+       "end": 32.61108333333333
+      },
+      {
+       "cap": "pour it slowly into the water.",
+       "say": "pour it slowly into the water.",
+       "start": 32.61108333333333,
+       "end": 34.667208333333335
+      },
+      {
+       "cap": "Never water into acid.",
+       "say": "Never water into acid.",
+       "start": 34.667208333333335,
+       "end": 36.125
+      }
+     ]
+    }
+   ],
+   "end": 36.277
+  },
+  {
+   "id": "remember",
+   "pages": [
+    27
+   ],
+   "start": 36.277,
+   "lines": [
+    {
+     "start": 36.505,
+     "end": 38.545,
+     "phrases": [
+      {
+       "cap": "Remember: never in the same cabinet.",
+       "say": "Remember: never in the same cabinet.",
+       "start": 36.505,
+       "end": 38.545
+      }
+     ]
+    },
+    {
+     "start": 38.745000000000005,
+     "end": 43.415000000000006,
+     "phrases": [
+      {
+       "cap": "Keep them 20 feet apart,",
+       "say": "Keep them twenty feet apart,",
+       "start": 38.745000000000005,
+       "end": 40.589041666666674
+      },
+      {
+       "cap": "or use a partition that goes 18 inches past.",
+       "say": "or use a partition that goes eighteen inches past.",
+       "start": 40.589041666666674,
+       "end": 43.415000000000006
+      }
+     ]
+    }
+   ],
+   "end": 44.715
+  }
+ ]
+}

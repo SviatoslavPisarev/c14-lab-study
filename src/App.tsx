@@ -13,7 +13,7 @@ const lessonFrom = (s: string) => lessons.find(l => slug(l.id) === s);
 
 export default function App() {
   const [r, setR] = useState(route), [panel, setPanel] = useState<string | null>(null), p = useProgress();
-  useEffect(() => { const on = () => { setR(route()); setPanel(null); scrollTo(0, 0); }; addEventListener('hashchange', on); return () => removeEventListener('hashchange', on); }, []);
+  useEffect(() => { const on = () => { setR(route()); setPanel(null); scrollTo(0, 0); }; addEventListener('hashchange', on); setR(route()); return () => removeEventListener('hashchange', on); }, []); // the address may have changed before this ran
   const [kind, ...rest] = r.split('-'), arg = rest.join('-'), lesson = lessonFrom(arg), chapter = chapters.find(c => c.id === (arg || r));
   const filmed = lessons.filter(hasVideo), nextVideo = (filmed.find(l => !p.lessons[l.id]?.watched) ?? filmed[0]).id;
   const page = () => {

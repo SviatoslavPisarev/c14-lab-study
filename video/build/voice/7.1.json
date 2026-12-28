@@ -1,0 +1,249 @@
+{
+ "id": "7.1",
+ "title": "Sprinklers don't put out the fire",
+ "era": "all",
+ "duration": 40.525,
+ "scenes": [
+  {
+   "id": "hook",
+   "pages": [
+    56
+   ],
+   "start": 0,
+   "lines": [
+    {
+     "start": 0.12,
+     "end": 2.94,
+     "phrases": [
+      {
+       "cap": "Sprinklers put out the fire, right?",
+       "say": "Sprinklers put out the fire, right?",
+       "start": 0.12,
+       "end": 2.0922083333333332
+      },
+      {
+       "cap": "Not exactly.",
+       "say": "Not exactly.",
+       "start": 2.0922083333333332,
+       "end": 2.94
+      }
+     ]
+    }
+   ],
+   "end": 3.0919999999999996
+  },
+  {
+   "id": "what",
+   "pages": [
+    56
+   ],
+   "start": 3.0919999999999996,
+   "lines": [
+    {
+     "start": 3.32,
+     "end": 8.504999999999999,
+     "phrases": [
+      {
+       "cap": "They hold it back.",
+       "say": "They hold it back.",
+       "start": 3.32,
+       "end": 4.5969999999999995
+      },
+      {
+       "cap": "They limit the heat,",
+       "say": "They limit the heat,",
+       "start": 4.5969999999999995,
+       "end": 5.745833333333334
+      },
+      {
+       "cap": "and they wet everything nearby so the fire can't spread.",
+       "say": "and they wet everything nearby so the fire can't spread.",
+       "start": 5.745833333333334,
+       "end": 8.504999999999999
+      }
+     ]
+    },
+    {
+     "start": 8.704999999999998,
+     "end": 10.259999999999998,
+     "phrases": [
+      {
+       "cap": "Firefighters finish the job.",
+       "say": "Firefighters finish the job.",
+       "start": 8.704999999999998,
+       "end": 10.259999999999998
+      }
+     ]
+    }
+   ],
+   "end": 10.411999999999999
+  },
+  {
+   "id": "stand",
+   "pages": [
+    56
+   ],
+   "start": 10.411999999999999,
+   "lines": [
+    {
+     "start": 10.639999999999999,
+     "end": 13.764999999999999,
+     "phrases": [
+      {
+       "cap": "A standpipe is like a fire hydrant inside the building.",
+       "say": "A standpipe is like a fire hydrant inside the building.",
+       "start": 10.639999999999999,
+       "end": 13.764999999999999
+      }
+     ]
+    },
+    {
+     "start": 13.964999999999998,
+     "end": 18.185,
+     "phrases": [
+      {
+       "cap": "A dry one is empty until it's needed.",
+       "say": "A dry one is empty until it's needed.",
+       "start": 13.964999999999998,
+       "end": 16.55625
+      },
+      {
+       "cap": "A wet one is always full of water.",
+       "say": "A wet one is always full of water.",
+       "start": 16.55625,
+       "end": 18.185
+      }
+     ]
+    }
+   ],
+   "end": 18.336999999999996
+  },
+  {
+   "id": "alarm",
+   "pages": [
+    55
+   ],
+   "start": 18.336999999999996,
+   "lines": [
+    {
+     "start": 18.564999999999998,
+     "end": 24.474999999999998,
+     "phrases": [
+      {
+       "cap": "The alarm system has two jobs.",
+       "say": "The alarm system has two jobs.",
+       "start": 18.564999999999998,
+       "end": 20.957916666666666
+      },
+      {
+       "cap": "It warns everyone inside,",
+       "say": "It warns everyone inside,",
+       "start": 20.957916666666666,
+       "end": 22.705541666666665
+      },
+      {
+       "cap": "and it signals the Fire Department.",
+       "say": "and it signals the Fire Department.",
+       "start": 22.705541666666665,
+       "end": 24.474999999999998
+      }
+     ]
+    }
+   ],
+   "end": 24.626999999999995
+  },
+  {
+   "id": "you",
+   "pages": [
+    55
+   ],
+   "start": 24.626999999999995,
+   "lines": [
+    {
+     "start": 24.854999999999997,
+     "end": 27.559999999999995,
+     "phrases": [
+      {
+       "cap": "So what's your part?",
+       "say": "So what's your part?",
+       "start": 24.854999999999997,
+       "end": 26.051
+      },
+      {
+       "cap": "You don't maintain any of these.",
+       "say": "You don't maintain any of these.",
+       "start": 26.051,
+       "end": 27.559999999999995
+      }
+     ]
+    },
+    {
+     "start": 27.759999999999994,
+     "end": 33.37499999999999,
+     "phrases": [
+      {
+       "cap": "But if you see that one is broken,",
+       "say": "But if you see that one is broken,",
+       "start": 27.759999999999994,
+       "end": 29.590749999999993
+      },
+      {
+       "cap": "tell the building's impairment coordinator.",
+       "say": "tell the building's impairment coordinator.",
+       "start": 29.590749999999993,
+       "end": 32.15779166666666
+      },
+      {
+       "cap": "Find out who that is.",
+       "say": "Find out who that is.",
+       "start": 32.15779166666666,
+       "end": 33.37499999999999
+      }
+     ]
+    }
+   ],
+   "end": 33.526999999999994
+  },
+  {
+   "id": "remember",
+   "pages": [
+    55,
+    56
+   ],
+   "start": 33.526999999999994,
+   "lines": [
+    {
+     "start": 33.754999999999995,
+     "end": 35.37,
+     "phrases": [
+      {
+       "cap": "Remember: see it, report it.",
+       "say": "Remember: see it, report it.",
+       "start": 33.754999999999995,
+       "end": 35.37
+      }
+     ]
+    },
+    {
+     "start": 35.57,
+     "end": 39.225,
+     "phrases": [
+      {
+       "cap": "Sprinklers control a fire,",
+       "say": "Sprinklers control a fire,",
+       "start": 35.57,
+       "end": 37.45675
+      },
+      {
+       "cap": "and you tell the impairment coordinator.",
+       "say": "and you tell the impairment coordinator.",
+       "start": 37.45675,
+       "end": 39.225
+      }
+     ]
+    }
+   ],
+   "end": 40.525
+  }
+ ]
+}

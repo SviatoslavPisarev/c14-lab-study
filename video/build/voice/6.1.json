@@ -1,0 +1,242 @@
+{
+ "id": "6.1",
+ "title": "One shelf destroyed a lab",
+ "era": "all",
+ "duration": 44.45,
+ "scenes": [
+  {
+   "id": "hook",
+   "pages": [
+    47
+   ],
+   "start": 0,
+   "lines": [
+    {
+     "start": 0.12,
+     "end": 5.11,
+     "phrases": [
+      {
+       "cap": "A shelf collapsed in a solvent cabinet.",
+       "say": "A shelf collapsed in a solvent cabinet.",
+       "start": 0.12,
+       "end": 2.7397916666666666
+      },
+      {
+       "cap": "The fire that followed destroyed the whole lab.",
+       "say": "The fire that followed destroyed the whole lab.",
+       "start": 2.7397916666666666,
+       "end": 5.11
+      }
+     ]
+    }
+   ],
+   "end": 5.2620000000000005
+  },
+  {
+   "id": "order",
+   "pages": [
+    47
+   ],
+   "start": 5.2620000000000005,
+   "lines": [
+    {
+     "start": 5.49,
+     "end": 11.335,
+     "phrases": [
+      {
+       "cap": "Don't arrange chemicals by alphabet.",
+       "say": "Don't arrange chemicals by alphabet.",
+       "start": 5.49,
+       "end": 7.928958333333334
+      },
+      {
+       "cap": "Sort them by compatibility first, so the wrong two never meet.",
+       "say": "Sort them by compatibility first, so the wrong two never meet.",
+       "start": 7.928958333333334,
+       "end": 11.335
+      }
+     ]
+    }
+   ],
+   "end": 11.487000000000002
+  },
+  {
+   "id": "eye",
+   "pages": [
+    48
+   ],
+   "start": 11.487000000000002,
+   "lines": [
+    {
+     "start": 11.715000000000002,
+     "end": 15.105000000000002,
+     "phrases": [
+      {
+       "cap": "Keep everything below eye level,",
+       "say": "Keep everything below eye level,",
+       "start": 11.715000000000002,
+       "end": 13.727708333333336
+      },
+      {
+       "cap": "and keep glass off the floor.",
+       "say": "and keep glass off the floor.",
+       "start": 13.727708333333336,
+       "end": 15.105000000000002
+      }
+     ]
+    }
+   ],
+   "end": 15.257000000000003
+  },
+  {
+   "id": "gap",
+   "pages": [
+    48
+   ],
+   "start": 15.257000000000003,
+   "lines": [
+    {
+     "start": 15.485000000000003,
+     "end": 17.970000000000002,
+     "phrases": [
+      {
+       "cap": "Then look up. Sprinklers need room to spray.",
+       "say": "Then look up. Sprinklers need room to spray.",
+       "start": 15.485000000000003,
+       "end": 17.970000000000002
+      }
+     ]
+    },
+    {
+     "start": 18.17,
+     "end": 24.015,
+     "phrases": [
+      {
+       "cap": "Stay 18 inches below the sprinkler heads.",
+       "say": "Stay eighteen inches below the sprinkler heads.",
+       "start": 18.17,
+       "end": 20.92716666666667
+      },
+      {
+       "cap": "If there are no sprinklers, stay 2 feet below the ceiling.",
+       "say": "If there are no sprinklers, stay two feet below the ceiling.",
+       "start": 20.92716666666667,
+       "end": 24.015
+      }
+     ]
+    }
+   ],
+   "end": 24.166999999999998
+  },
+  {
+   "id": "below",
+   "pages": [
+    47,
+    48
+   ],
+   "start": 24.166999999999998,
+   "lines": [
+    {
+     "start": 24.395,
+     "end": 31.32,
+     "phrases": [
+      {
+       "cap": "Never keep flammable gas below ground level.",
+       "say": "Never keep flammable gas below ground level.",
+       "start": 24.395,
+       "end": 27.36
+      },
+      {
+       "cap": "In a new Fire Code lab, Class I liquids can't go down there either.",
+       "say": "In a new Fire Code lab, Class one liquids can't go down there either.",
+       "start": 27.36,
+       "end": 31.32
+      }
+     ]
+    }
+   ],
+   "end": 31.471999999999998
+  },
+  {
+   "id": "check",
+   "pages": [
+    49
+   ],
+   "start": 31.471999999999998,
+   "lines": [
+    {
+     "start": 31.7,
+     "end": 35.565,
+     "phrases": [
+      {
+       "cap": "And check your shelves regularly for",
+       "say": "And check your shelves regularly for",
+       "start": 31.7,
+       "end": 33.14
+      },
+      {
+       "cap": "leaks,",
+       "say": "leaks,",
+       "start": 33.14,
+       "end": 33.9
+      },
+      {
+       "cap": "rust,",
+       "say": "rust,",
+       "start": 33.9,
+       "end": 34.47
+      },
+      {
+       "cap": "and faded labels.",
+       "say": "and faded labels.",
+       "start": 34.47,
+       "end": 35.565
+      }
+     ]
+    }
+   ],
+   "end": 35.717
+  },
+  {
+   "id": "remember",
+   "pages": [
+    47,
+    48
+   ],
+   "start": 35.717,
+   "lines": [
+    {
+     "start": 35.945,
+     "end": 38.555,
+     "phrases": [
+      {
+       "cap": "Remember: compatible first, alphabet never.",
+       "say": "Remember: compatible first, alphabet never.",
+       "start": 35.945,
+       "end": 38.555
+      }
+     ]
+    },
+    {
+     "start": 38.755,
+     "end": 43.150000000000006,
+     "phrases": [
+      {
+       "cap": "Stay 18 inches below sprinklers,",
+       "say": "Stay eighteen inches below sprinklers,",
+       "start": 38.755,
+       "end": 41.11616666666667
+      },
+      {
+       "cap": "and 2 feet below a ceiling without them.",
+       "say": "and two feet below a ceiling without them.",
+       "start": 41.11616666666667,
+       "end": 43.150000000000006
+      }
+     ]
+    }
+   ],
+   "end": 44.45
+  }
+ ]
+}

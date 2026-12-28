@@ -1,0 +1,214 @@
+{
+ "id": "6.6",
+ "title": "Your waste still counts",
+ "era": "all",
+ "duration": 39.855000000000004,
+ "scenes": [
+  {
+   "id": "hook",
+   "pages": [
+    55
+   ],
+   "start": 0,
+   "lines": [
+    {
+     "start": 0.12,
+     "end": 4.675,
+     "phrases": [
+      {
+       "cap": "It's only waste, so it doesn't count.",
+       "say": "It's only waste, so it doesn't count.",
+       "start": 0.12,
+       "end": 2.2639583333333335
+      },
+      {
+       "cap": "Wrong. It counts just like a full bottle.",
+       "say": "Wrong. It counts just like a full bottle.",
+       "start": 2.2639583333333335,
+       "end": 4.675
+      }
+     ]
+    }
+   ],
+   "end": 4.827
+  },
+  {
+   "id": "sum",
+   "pages": [
+    55
+   ],
+   "start": 4.827,
+   "lines": [
+    {
+     "start": 5.055,
+     "end": 12.17,
+     "phrases": [
+      {
+       "cap": "Say you have 22 gallons in bottles,",
+       "say": "Say you have twenty-two gallons in bottles,",
+       "start": 5.055,
+       "end": 7.392583333333333
+      },
+      {
+       "cap": "and 5 gallons of waste.",
+       "say": "and five gallons of waste.",
+       "start": 7.392583333333333,
+       "end": 9.394791666666666
+      },
+      {
+       "cap": "For your limit, that's 27 gallons in total.",
+       "say": "For your limit, that's twenty-seven gallons in total.",
+       "start": 9.394791666666666,
+       "end": 12.17
+      }
+     ]
+    }
+   ],
+   "end": 12.322000000000001
+  },
+  {
+   "id": "plan",
+   "pages": [
+    54
+   ],
+   "start": 12.322000000000001,
+   "lines": [
+    {
+     "start": 12.55,
+     "end": 17.315,
+     "phrases": [
+      {
+       "cap": "So planning for waste starts early.",
+       "say": "So planning for waste starts early.",
+       "start": 12.55,
+       "end": 14.9685
+      },
+      {
+       "cap": "Find out how to dispose of a chemical safely.",
+       "say": "Find out how to dispose of a chemical safely.",
+       "start": 14.9685,
+       "end": 17.315
+      }
+     ]
+    },
+    {
+     "start": 17.515,
+     "end": 20.21,
+     "phrases": [
+      {
+       "cap": "Do that before you use it, not when the bottle is full.",
+       "say": "Do that before you use it, not when the bottle is full.",
+       "start": 17.515,
+       "end": 20.21
+      }
+     ]
+    }
+   ],
+   "end": 20.362
+  },
+  {
+   "id": "mix",
+   "pages": [
+    54
+   ],
+   "start": 20.362,
+   "lines": [
+    {
+     "start": 20.59,
+     "end": 26.06,
+     "phrases": [
+      {
+       "cap": "Don't mix waste chemicals together,",
+       "say": "Don't mix waste chemicals together,",
+       "start": 20.59,
+       "end": 22.957166666666666
+      },
+      {
+       "cap": "unless a qualified person has checked that they're compatible.",
+       "say": "unless a qualified person has checked that they're compatible.",
+       "start": 22.957166666666666,
+       "end": 26.06
+      }
+     ]
+    }
+   ],
+   "end": 26.211999999999996
+  },
+  {
+   "id": "size",
+   "pages": [
+    54,
+    55
+   ],
+   "start": 26.211999999999996,
+   "lines": [
+    {
+     "start": 26.439999999999998,
+     "end": 32.25,
+     "phrases": [
+      {
+       "cap": "The container size limits still apply to waste,",
+       "say": "The container size limits still apply to waste,",
+       "start": 26.439999999999998,
+       "end": 29.418416666666666
+      },
+      {
+       "cap": "and every waste container needs a proper label too.",
+       "say": "and every waste container needs a proper label too.",
+       "start": 29.418416666666666,
+       "end": 32.25
+      }
+     ]
+    }
+   ],
+   "end": 32.402
+  },
+  {
+   "id": "remember",
+   "pages": [
+    54,
+    55
+   ],
+   "start": 32.402,
+   "lines": [
+    {
+     "start": 32.63,
+     "end": 34.06,
+     "phrases": [
+      {
+       "cap": "Remember: waste counts.",
+       "say": "Remember: waste counts.",
+       "start": 32.63,
+       "end": 34.06
+      }
+     ]
+    },
+    {
+     "start": 34.260000000000005,
+     "end": 38.55500000000001,
+     "phrases": [
+      {
+       "cap": "Plan for it before you start,",
+       "say": "Plan for it before you start,",
+       "start": 34.260000000000005,
+       "end": 35.96233333333334
+      },
+      {
+       "cap": "don't mix it without a check,",
+       "say": "don't mix it without a check,",
+       "start": 35.96233333333334,
+       "end": 37.42429166666667
+      },
+      {
+       "cap": "and add it to your total.",
+       "say": "and add it to your total.",
+       "start": 37.42429166666667,
+       "end": 38.55500000000001
+      }
+     ]
+    }
+   ],
+   "end": 39.855000000000004
+  }
+ ]
+}

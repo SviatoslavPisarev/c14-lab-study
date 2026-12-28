@@ -1,0 +1,228 @@
+{
+ "id": "6.5",
+ "title": "Pour without a spark",
+ "era": "all",
+ "duration": 42.010000000000005,
+ "scenes": [
+  {
+   "id": "hook",
+   "pages": [
+    54
+   ],
+   "start": 0,
+   "lines": [
+    {
+     "start": 0.12,
+     "end": 3.9450000000000003,
+     "phrases": [
+      {
+       "cap": "You're pouring a flammable liquid.",
+       "say": "You're pouring a flammable liquid.",
+       "start": 0.12,
+       "end": 1.81
+      },
+      {
+       "cap": "The pouring itself can make a spark.",
+       "say": "The pouring itself can make a spark.",
+       "start": 1.81,
+       "end": 3.9450000000000003
+      }
+     ]
+    }
+   ],
+   "end": 4.097
+  },
+  {
+   "id": "bond",
+   "pages": [
+    54
+   ],
+   "start": 4.097,
+   "lines": [
+    {
+     "start": 4.325,
+     "end": 6.755000000000001,
+     "phrases": [
+      {
+       "cap": "Moving liquid builds up static electricity.",
+       "say": "Moving liquid builds up static electricity.",
+       "start": 4.325,
+       "end": 6.755000000000001
+      }
+     ]
+    },
+    {
+     "start": 6.955000000000001,
+     "end": 12.295000000000002,
+     "phrases": [
+      {
+       "cap": "So if both metal containers hold more than 1 gallon,",
+       "say": "So if both metal containers hold more than one gallon,",
+       "start": 6.955000000000001,
+       "end": 10.218458333333334
+      },
+      {
+       "cap": "connect them with a bonding wire first.",
+       "say": "connect them with a bonding wire first.",
+       "start": 10.218458333333334,
+       "end": 12.295000000000002
+      }
+     ]
+    }
+   ],
+   "end": 12.447000000000003
+  },
+  {
+   "id": "where",
+   "pages": [
+    54
+   ],
+   "start": 12.447000000000003,
+   "lines": [
+    {
+     "start": 12.675000000000002,
+     "end": 19.015,
+     "phrases": [
+      {
+       "cap": "Up to 5 gallons, you can pour in a fume hood.",
+       "say": "Up to five gallons, you can pour in a fume hood.",
+       "start": 12.675000000000002,
+       "end": 15.918666666666669
+      },
+      {
+       "cap": "More than that needs an outdoor area or a room built for it.",
+       "say": "More than that needs an outdoor area or a room built for it.",
+       "start": 15.918666666666669,
+       "end": 19.015
+      }
+     ]
+    }
+   ],
+   "end": 19.166999999999998
+  },
+  {
+   "id": "never",
+   "pages": [
+    49
+   ],
+   "start": 19.166999999999998,
+   "lines": [
+    {
+     "start": 19.395,
+     "end": 22.45,
+     "phrases": [
+      {
+       "cap": "And never pour a Class I liquid in an exit corridor.",
+       "say": "And never pour a Class one liquid in an exit corridor.",
+       "start": 19.395,
+       "end": 22.45
+      }
+     ]
+    }
+   ],
+   "end": 22.601999999999997
+  },
+  {
+   "id": "push",
+   "pages": [
+    54
+   ],
+   "start": 22.601999999999997,
+   "lines": [
+    {
+     "start": 22.83,
+     "end": 28.369999999999997,
+     "phrases": [
+      {
+       "cap": "Using pressure to push the liquid out?",
+       "say": "Using pressure to push the liquid out?",
+       "start": 22.83,
+       "end": 24.891
+      },
+      {
+       "cap": "Use nitrogen or another inert gas.",
+       "say": "Use nitrogen or another inert gas.",
+       "start": 24.891,
+       "end": 27.503166666666665
+      },
+      {
+       "cap": "Never use air.",
+       "say": "Never use air.",
+       "start": 27.503166666666665,
+       "end": 28.369999999999997
+      }
+     ]
+    }
+   ],
+   "end": 28.521999999999995
+  },
+  {
+   "id": "move",
+   "pages": [
+    49
+   ],
+   "start": 28.521999999999995,
+   "lines": [
+    {
+     "start": 28.749999999999996,
+     "end": 33.675,
+     "phrases": [
+      {
+       "cap": "To change floors, take the elevator with as few people as possible,",
+       "say": "To change floors, take the elevator with as few people as possible,",
+       "start": 28.749999999999996,
+       "end": 32.78991666666666
+      },
+      {
+       "cap": "not the stairs.",
+       "say": "not the stairs.",
+       "start": 32.78991666666666,
+       "end": 33.675
+      }
+     ]
+    }
+   ],
+   "end": 33.827
+  },
+  {
+   "id": "remember",
+   "pages": [
+    54
+   ],
+   "start": 33.827,
+   "lines": [
+    {
+     "start": 34.055,
+     "end": 35.85,
+     "phrases": [
+      {
+       "cap": "Remember: bond before you pour.",
+       "say": "Remember: bond before you pour.",
+       "start": 34.055,
+       "end": 35.85
+      }
+     ]
+    },
+    {
+     "start": 36.050000000000004,
+     "end": 40.71000000000001,
+     "phrases": [
+      {
+       "cap": "Above 1 gallon, connect the containers.",
+       "say": "Above one gallon, connect the containers.",
+       "start": 36.050000000000004,
+       "end": 38.72445833333334
+      },
+      {
+       "cap": "And push with nitrogen, never air.",
+       "say": "And push with nitrogen, never air.",
+       "start": 38.72445833333334,
+       "end": 40.71000000000001
+      }
+     ]
+    }
+   ],
+   "end": 42.010000000000005
+  }
+ ]
+}

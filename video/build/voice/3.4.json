@@ -1,0 +1,266 @@
+{
+ "id": "3.4",
+ "title": "Don't guess. Look it up.",
+ "era": "all",
+ "duration": 39.644999999999996,
+ "scenes": [
+  {
+   "id": "hook",
+   "pages": [
+    30
+   ],
+   "start": 0,
+   "lines": [
+    {
+     "start": 0.12,
+     "end": 2.995,
+     "phrases": [
+      {
+       "cap": "A new chemical just arrived.",
+       "say": "A new chemical just arrived.",
+       "start": 0.12,
+       "end": 1.9431666666666665
+      },
+      {
+       "cap": "Do you know where it goes?",
+       "say": "Do you know where it goes?",
+       "start": 1.9431666666666665,
+       "end": 2.995
+      }
+     ]
+    }
+   ],
+   "end": 3.1470000000000002
+  },
+  {
+   "id": "sds",
+   "pages": [
+    30
+   ],
+   "start": 3.1470000000000002,
+   "lines": [
+    {
+     "start": 3.375,
+     "end": 5.14,
+     "phrases": [
+      {
+       "cap": "Don't guess, and don't ask around.",
+       "say": "Don't guess, and don't ask around.",
+       "start": 3.375,
+       "end": 5.14
+      }
+     ]
+    },
+    {
+     "start": 5.34,
+     "end": 10.719999999999999,
+     "phrases": [
+      {
+       "cap": "Open its Safety Data Sheet.",
+       "say": "Open its Safety Data Sheet.",
+       "start": 5.34,
+       "end": 7.427791666666666
+      },
+      {
+       "cap": "The C-14 holder has to use it when questions come up.",
+       "say": "The C-14 holder has to use it when questions come up.",
+       "start": 7.427791666666666,
+       "end": 10.719999999999999
+      }
+     ]
+    }
+   ],
+   "end": 10.872
+  },
+  {
+   "id": "inside",
+   "pages": [
+    30
+   ],
+   "start": 10.872,
+   "lines": [
+    {
+     "start": 11.1,
+     "end": 17.11,
+     "phrases": [
+      {
+       "cap": "It tells you",
+       "say": "It tells you",
+       "start": 11.1,
+       "end": 11.64
+      },
+      {
+       "cap": "the health and fire hazards,",
+       "say": "the health and fire hazards,",
+       "start": 11.64,
+       "end": 13.55075
+      },
+      {
+       "cap": "the protective equipment,",
+       "say": "the protective equipment,",
+       "start": 13.55075,
+       "end": 15.004333333333333
+      },
+      {
+       "cap": "and often what to do in an emergency.",
+       "say": "and often what to do in an emergency.",
+       "start": 15.004333333333333,
+       "end": 17.11
+      }
+     ]
+    }
+   ],
+   "end": 17.261999999999997
+  },
+  {
+   "id": "fire",
+   "pages": [
+    30
+   ],
+   "start": 17.261999999999997,
+   "lines": [
+    {
+     "start": 17.49,
+     "end": 21.33,
+     "phrases": [
+      {
+       "cap": "It may even list",
+       "say": "It may even list",
+       "start": 17.49,
+       "end": 18.482791666666664
+      },
+      {
+       "cap": "which extinguishing agents work,",
+       "say": "which extinguishing agents work,",
+       "start": 18.482791666666664,
+       "end": 20.459625
+      },
+      {
+       "cap": "and which ones don't.",
+       "say": "and which ones don't.",
+       "start": 20.459625,
+       "end": 21.33
+      }
+     ]
+    }
+   ],
+   "end": 21.481999999999996
+  },
+  {
+   "id": "examples",
+   "pages": [
+    23,
+    27
+   ],
+   "start": 21.481999999999996,
+   "lines": [
+    {
+     "start": 21.709999999999997,
+     "end": 26.659999999999997,
+     "phrases": [
+      {
+       "cap": "Not in the incompatible chemicals table?",
+       "say": "Not in the incompatible chemicals table?",
+       "start": 21.709999999999997,
+       "end": 24.394999999999996
+      },
+      {
+       "cap": "That doesn't mean it's safe. Check the sheet.",
+       "say": "That doesn't mean it's safe. Check the sheet.",
+       "start": 24.394999999999996,
+       "end": 26.659999999999997
+      }
+     ]
+    },
+    {
+     "start": 26.859999999999996,
+     "end": 30.364999999999995,
+     "phrases": [
+      {
+       "cap": "No diamond on the bottle?",
+       "say": "No diamond on the bottle?",
+       "start": 26.859999999999996,
+       "end": 28.688749999999995
+      },
+      {
+       "cap": "The ratings come from the sheet too.",
+       "say": "The ratings come from the sheet too.",
+       "start": 28.688749999999995,
+       "end": 30.364999999999995
+      }
+     ]
+    }
+   ],
+   "end": 30.516999999999992
+  },
+  {
+   "id": "hospital",
+   "pages": [
+    30
+   ],
+   "start": 30.516999999999992,
+   "lines": [
+    {
+     "start": 30.744999999999994,
+     "end": 33.599999999999994,
+     "phrases": [
+      {
+       "cap": "And if someone is exposed,",
+       "say": "And if someone is exposed,",
+       "start": 30.744999999999994,
+       "end": 32.125
+      },
+      {
+       "cap": "the hospital may ask for it.",
+       "say": "the hospital may ask for it.",
+       "start": 32.125,
+       "end": 33.599999999999994
+      }
+     ]
+    }
+   ],
+   "end": 33.751999999999995
+  },
+  {
+   "id": "remember",
+   "pages": [
+    25,
+    30
+   ],
+   "start": 33.751999999999995,
+   "lines": [
+    {
+     "start": 33.98,
+     "end": 36.449999999999996,
+     "phrases": [
+      {
+       "cap": "Remember: when in doubt, check the SDS.",
+       "say": "Remember: when in doubt, check the S D S.",
+       "start": 33.98,
+       "end": 36.449999999999996
+      }
+     ]
+    },
+    {
+     "start": 36.65,
+     "end": 38.345,
+     "phrases": [
+      {
+       "cap": "Keep it available,",
+       "say": "Keep it available,",
+       "start": 36.65,
+       "end": 37.692
+      },
+      {
+       "cap": "and use it.",
+       "say": "and use it.",
+       "start": 37.692,
+       "end": 38.345
+      }
+     ]
+    }
+   ],
+   "end": 39.644999999999996
+  }
+ ]
+}

@@ -1,0 +1,315 @@
+{
+ "id": "1.5",
+ "title": "Somebody has to be here",
+ "era": "all",
+ "duration": 39.98,
+ "scenes": [
+  {
+   "id": "hook",
+   "pages": [
+    11
+   ],
+   "start": 0,
+   "lines": [
+    {
+     "start": 0.12,
+     "end": 3.52,
+     "phrases": [
+      {
+       "cap": "It's 11 o'clock on a Sunday night,",
+       "say": "It's eleven o'clock on a Sunday night,",
+       "start": 0.12,
+       "end": 2.1864166666666667
+      },
+      {
+       "cap": "and the lab is still running.",
+       "say": "and the lab is still running.",
+       "start": 2.1864166666666667,
+       "end": 3.52
+      }
+     ]
+    },
+    {
+     "start": 3.72,
+     "end": 4.755,
+     "phrases": [
+      {
+       "cap": "Who has to be there?",
+       "say": "Who has to be there?",
+       "start": 3.72,
+       "end": 4.755
+      }
+     ]
+    }
+   ],
+   "end": 4.907
+  },
+  {
+   "id": "rule",
+   "pages": [
+    10,
+    11
+   ],
+   "start": 4.907,
+   "lines": [
+    {
+     "start": 5.135,
+     "end": 7.545,
+     "phrases": [
+      {
+       "cap": "A C-14 holder,",
+       "say": "A C-14 holder,",
+       "start": 5.135,
+       "end": 6.542958333333333
+      },
+      {
+       "cap": "on that same floor.",
+       "say": "on that same floor.",
+       "start": 6.542958333333333,
+       "end": 7.545
+      }
+     ]
+    },
+    {
+     "start": 7.745,
+     "end": 9.905000000000001,
+     "phrases": [
+      {
+       "cap": "A phone number on the door",
+       "say": "A phone number on the door",
+       "start": 7.745,
+       "end": 9.119541666666667
+      },
+      {
+       "cap": "is not enough.",
+       "say": "is not enough.",
+       "start": 9.119541666666667,
+       "end": 9.905000000000001
+      }
+     ]
+    }
+   ],
+   "end": 10.057000000000002
+  },
+  {
+   "id": "one",
+   "pages": [
+    10,
+    11
+   ],
+   "start": 10.057000000000002,
+   "lines": [
+    {
+     "start": 10.285000000000002,
+     "end": 12.375000000000002,
+     "phrases": [
+      {
+       "cap": "Can one person cover the whole floor?",
+       "say": "Can one person cover the whole floor?",
+       "start": 10.285000000000002,
+       "end": 12.375000000000002
+      }
+     ]
+    },
+    {
+     "start": 12.575000000000001,
+     "end": 15.21,
+     "phrases": [
+      {
+       "cap": "Yes, if they're designated",
+       "say": "Yes, if they're designated",
+       "start": 12.575000000000001,
+       "end": 14.015
+      },
+      {
+       "cap": "for every lab on it.",
+       "say": "for every lab on it.",
+       "start": 14.015,
+       "end": 15.21
+      }
+     ]
+    },
+    {
+     "start": 15.41,
+     "end": 17.04,
+     "phrases": [
+      {
+       "cap": "If not,",
+       "say": "If not,",
+       "start": 15.41,
+       "end": 15.98
+      },
+      {
+       "cap": "you need more holders.",
+       "say": "you need more holders.",
+       "start": 15.98,
+       "end": 17.04
+      }
+     ]
+    }
+   ],
+   "end": 17.191999999999997
+  },
+  {
+   "id": "hours",
+   "pages": [
+    11
+   ],
+   "start": 17.191999999999997,
+   "lines": [
+    {
+     "start": 17.419999999999998,
+     "end": 19.674999999999997,
+     "phrases": [
+      {
+       "cap": "Business hours are typically 8 to 6.",
+       "say": "Business hours are typically eight to six.",
+       "start": 17.419999999999998,
+       "end": 19.674999999999997
+      }
+     ]
+    },
+    {
+     "start": 19.874999999999996,
+     "end": 22.554999999999996,
+     "phrases": [
+      {
+       "cap": "Nights, weekends and holidays",
+       "say": "Nights, weekends and holidays",
+       "start": 19.874999999999996,
+       "end": 21.662124999999996
+      },
+      {
+       "cap": "need a holder too.",
+       "say": "need a holder too.",
+       "start": 21.662124999999996,
+       "end": 22.554999999999996
+      }
+     ]
+    }
+   ],
+   "end": 22.706999999999994
+  },
+  {
+   "id": "day",
+   "pages": [
+    11
+   ],
+   "start": 22.706999999999994,
+   "lines": [
+    {
+     "start": 22.934999999999995,
+     "end": 27.144999999999996,
+     "phrases": [
+      {
+       "cap": "A lab that runs 24 hours",
+       "say": "A lab that runs twenty-four hours",
+       "start": 22.934999999999995,
+       "end": 25.241249999999994
+      },
+      {
+       "cap": "may need at least 3 holders for the floor.",
+       "say": "may need at least three holders for the floor.",
+       "start": 25.241249999999994,
+       "end": 27.144999999999996
+      }
+     ]
+    }
+   ],
+   "end": 27.296999999999993
+  },
+  {
+   "id": "papers",
+   "pages": [
+    11
+   ],
+   "start": 27.296999999999993,
+   "lines": [
+    {
+     "start": 27.524999999999995,
+     "end": 32.519999999999996,
+     "phrases": [
+      {
+       "cap": "Keep the permits,",
+       "say": "Keep the permits,",
+       "start": 27.524999999999995,
+       "end": 28.398999999999994
+      },
+      {
+       "cap": "and the certificates,",
+       "say": "and the certificates,",
+       "start": 28.398999999999994,
+       "end": 29.665541666666662
+      },
+      {
+       "cap": "on site and ready for a Fire Department inspection.",
+       "say": "on site and ready for a Fire Department inspection.",
+       "start": 29.665541666666662,
+       "end": 32.519999999999996
+      }
+     ]
+    }
+   ],
+   "end": 32.672
+  },
+  {
+   "id": "remember",
+   "pages": [
+    10,
+    11
+   ],
+   "start": 32.672,
+   "lines": [
+    {
+     "start": 32.9,
+     "end": 37.15,
+     "phrases": [
+      {
+       "cap": "Remember:",
+       "say": "Remember:",
+       "start": 32.9,
+       "end": 33.67
+      },
+      {
+       "cap": "if a lab is operating,",
+       "say": "if a lab is operating,",
+       "start": 33.67,
+       "end": 35.109541666666665
+      },
+      {
+       "cap": "a C-14 holder is on that floor.",
+       "say": "a C-14 holder is on that floor.",
+       "start": 35.109541666666665,
+       "end": 37.15
+      }
+     ]
+    },
+    {
+     "start": 37.35,
+     "end": 38.68,
+     "phrases": [
+      {
+       "cap": "Day,",
+       "say": "Day,",
+       "start": 37.35,
+       "end": 37.62
+      },
+      {
+       "cap": "night,",
+       "say": "night,",
+       "start": 37.62,
+       "end": 37.98
+      },
+      {
+       "cap": "or weekend.",
+       "say": "or weekend.",
+       "start": 37.98,
+       "end": 38.68
+      }
+     ]
+    }
+   ],
+   "end": 39.98
+  }
+ ]
+}

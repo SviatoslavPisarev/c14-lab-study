@@ -1,0 +1,289 @@
+{
+ "id": "2.1",
+ "title": "Present, or just responsible?",
+ "era": "all",
+ "duration": 47.14,
+ "scenes": [
+  {
+   "id": "hook",
+   "pages": [
+    15,
+    17
+   ],
+   "start": 0,
+   "lines": [
+    {
+     "start": 0.12,
+     "end": 3.8400000000000003,
+     "phrases": [
+      {
+       "cap": "One supervisor is in the lab.",
+       "say": "One supervisor is in the lab.",
+       "start": 0.12,
+       "end": 2.090291666666667
+      },
+      {
+       "cap": "One isn't. Both can be legal.",
+       "say": "One isn't. Both can be legal.",
+       "start": 2.090291666666667,
+       "end": 3.8400000000000003
+      }
+     ]
+    }
+   ],
+   "end": 3.992000000000001
+  },
+  {
+   "id": "two",
+   "pages": [
+    15,
+    17
+   ],
+   "start": 3.992000000000001,
+   "lines": [
+    {
+     "start": 4.220000000000001,
+     "end": 7.995000000000001,
+     "phrases": [
+      {
+       "cap": "Personal supervision",
+       "say": "Personal supervision",
+       "start": 4.220000000000001,
+       "end": 5.594375
+      },
+      {
+       "cap": "means the holder is there while the work is done.",
+       "say": "means the holder is there while the work is done.",
+       "start": 5.594375,
+       "end": 7.995000000000001
+      }
+     ]
+    },
+    {
+     "start": 8.195,
+     "end": 12.175,
+     "phrases": [
+      {
+       "cap": "General supervision means they're responsible,",
+       "say": "General supervision means they're responsible,",
+       "start": 8.195,
+       "end": 10.953583333333334
+      },
+      {
+       "cap": "but not always present.",
+       "say": "but not always present.",
+       "start": 10.953583333333334,
+       "end": 12.175
+      }
+     ]
+    }
+   ],
+   "end": 12.327000000000002
+  },
+  {
+   "id": "unit",
+   "pages": [
+    16
+   ],
+   "start": 12.327000000000002,
+   "lines": [
+    {
+     "start": 12.555000000000001,
+     "end": 21.695,
+     "phrases": [
+      {
+       "cap": "What do they supervise?",
+       "say": "What do they supervise?",
+       "start": 12.555000000000001,
+       "end": 13.968333333333335
+      },
+      {
+       "cap": "A laboratory unit: a space with at least 1-hour fire-rated walls,",
+       "say": "A laboratory unit: a space with at least one-hour fire-rated walls,",
+       "start": 13.968333333333335,
+       "end": 18.546208333333336
+      },
+      {
+       "cap": "including its work areas, storage rooms and offices.",
+       "say": "including its work areas, storage rooms and offices.",
+       "start": 18.546208333333336,
+       "end": 21.695
+      }
+     ]
+    },
+    {
+     "start": 21.895,
+     "end": 24.044999999999998,
+     "phrases": [
+      {
+       "cap": "Quantity limits",
+       "say": "Quantity limits",
+       "start": 21.895,
+       "end": 22.821041666666666
+      },
+      {
+       "cap": "are set for each unit.",
+       "say": "are set for each unit.",
+       "start": 22.821041666666666,
+       "end": 24.044999999999998
+      }
+     ]
+    }
+   ],
+   "end": 24.196999999999996
+  },
+  {
+   "id": "teach",
+   "pages": [
+    14,
+    15
+   ],
+   "start": 24.196999999999996,
+   "lines": [
+    {
+     "start": 24.424999999999997,
+     "end": 27.529999999999998,
+     "phrases": [
+      {
+       "cap": "Educational units teach students",
+       "say": "Educational units teach students",
+       "start": 24.424999999999997,
+       "end": 26.58183333333333
+      },
+      {
+       "cap": "through 12th grade.",
+       "say": "through twelfth grade.",
+       "start": 26.58183333333333,
+       "end": 27.529999999999998
+      }
+     ]
+    },
+    {
+     "start": 27.729999999999997,
+     "end": 30.184999999999995,
+     "phrases": [
+      {
+       "cap": "Instructional units",
+       "say": "Instructional units",
+       "start": 27.729999999999997,
+       "end": 28.97108333333333
+      },
+      {
+       "cap": "teach students after that.",
+       "say": "teach students after that.",
+       "start": 28.97108333333333,
+       "end": 30.184999999999995
+      }
+     ]
+    },
+    {
+     "start": 30.384999999999994,
+     "end": 32.51499999999999,
+     "phrases": [
+      {
+       "cap": "Graduate research",
+       "say": "Graduate research",
+       "start": 30.384999999999994,
+       "end": 31.257374999999996
+      },
+      {
+       "cap": "doesn't count as either.",
+       "say": "doesn't count as either.",
+       "start": 31.257374999999996,
+       "end": 32.51499999999999
+      }
+     ]
+    }
+   ],
+   "end": 32.666999999999994
+  },
+  {
+   "id": "sizes",
+   "pages": [
+    13,
+    17
+   ],
+   "start": 32.666999999999994,
+   "lines": [
+    {
+     "start": 32.894999999999996,
+     "end": 37.495,
+     "phrases": [
+      {
+       "cap": "A container holds up to 60 gallons.",
+       "say": "A container holds up to sixty gallons.",
+       "start": 32.894999999999996,
+       "end": 35.434999999999995
+      },
+      {
+       "cap": "A safety can, no more than 5.",
+       "say": "A safety can, no more than five.",
+       "start": 35.434999999999995,
+       "end": 37.495
+      }
+     ]
+    },
+    {
+     "start": 37.695,
+     "end": 40.86,
+     "phrases": [
+      {
+       "cap": "Its lid springs shut,",
+       "say": "Its lid springs shut,",
+       "start": 37.695,
+       "end": 39.223333333333336
+      },
+      {
+       "cap": "and it lets pressure out in a fire.",
+       "say": "and it lets pressure out in a fire.",
+       "start": 39.223333333333336,
+       "end": 40.86
+      }
+     ]
+    }
+   ],
+   "end": 41.012
+  },
+  {
+   "id": "remember",
+   "pages": [
+    15,
+    17
+   ],
+   "start": 41.012,
+   "lines": [
+    {
+     "start": 41.24,
+     "end": 42.535000000000004,
+     "phrases": [
+      {
+       "cap": "Remember the two words.",
+       "say": "Remember the two words.",
+       "start": 41.24,
+       "end": 42.535000000000004
+      }
+     ]
+    },
+    {
+     "start": 42.73500000000001,
+     "end": 45.84,
+     "phrases": [
+      {
+       "cap": "Personal means present.",
+       "say": "Personal means present.",
+       "start": 42.73500000000001,
+       "end": 44.28091666666667
+      },
+      {
+       "cap": "General means responsible.",
+       "say": "General means responsible.",
+       "start": 44.28091666666667,
+       "end": 45.84
+      }
+     ]
+    }
+   ],
+   "end": 47.14
+  }
+ ]
+}

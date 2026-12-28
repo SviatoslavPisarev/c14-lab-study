@@ -1,0 +1,275 @@
+{
+ "id": "3.2",
+ "title": "The empty bottle isn't empty",
+ "era": "all",
+ "duration": 43.985,
+ "scenes": [
+  {
+   "id": "hook",
+   "pages": [
+    26
+   ],
+   "start": 0,
+   "lines": [
+    {
+     "start": 0.12,
+     "end": 3.845,
+     "phrases": [
+      {
+       "cap": "This bottle looks empty.",
+       "say": "This bottle looks empty.",
+       "start": 0.12,
+       "end": 1.900125
+      },
+      {
+       "cap": "It can be more dangerous than a full one.",
+       "say": "It can be more dangerous than a full one.",
+       "start": 1.900125,
+       "end": 3.845
+      }
+     ]
+    }
+   ],
+   "end": 3.9970000000000008
+  },
+  {
+   "id": "vapor",
+   "pages": [
+    26
+   ],
+   "start": 3.9970000000000008,
+   "lines": [
+    {
+     "start": 4.2250000000000005,
+     "end": 6.4750000000000005,
+     "phrases": [
+      {
+       "cap": "The liquid is gone,",
+       "say": "The liquid is gone,",
+       "start": 4.2250000000000005,
+       "end": 5.432708333333334
+      },
+      {
+       "cap": "but the vapor isn't.",
+       "say": "but the vapor isn't.",
+       "start": 5.432708333333334,
+       "end": 6.4750000000000005
+      }
+     ]
+    },
+    {
+     "start": 6.675000000000001,
+     "end": 10.58,
+     "phrases": [
+      {
+       "cap": "Gasoline vapor, for example,",
+       "say": "Gasoline vapor, for example,",
+       "start": 6.675000000000001,
+       "end": 8.815000000000001
+      },
+      {
+       "cap": "burns more easily than the liquid.",
+       "say": "burns more easily than the liquid.",
+       "start": 8.815000000000001,
+       "end": 10.58
+      }
+     ]
+    },
+    {
+     "start": 10.78,
+     "end": 13.309999999999999,
+     "phrases": [
+      {
+       "cap": "So treat an uncleaned container",
+       "say": "So treat an uncleaned container",
+       "start": 10.78,
+       "end": 12.516499999999999
+      },
+      {
+       "cap": "as if it's full.",
+       "say": "as if it's full.",
+       "start": 12.516499999999999,
+       "end": 13.309999999999999
+      }
+     ]
+    }
+   ],
+   "end": 13.462
+  },
+  {
+   "id": "habits",
+   "pages": [
+    25,
+    26
+   ],
+   "start": 13.462,
+   "lines": [
+    {
+     "start": 13.69,
+     "end": 16.055,
+     "phrases": [
+      {
+       "cap": "Good housekeeping stops most problems early.",
+       "say": "Good housekeeping stops most problems early.",
+       "start": 13.69,
+       "end": 16.055
+      }
+     ]
+    },
+    {
+     "start": 16.255,
+     "end": 21.875,
+     "phrases": [
+      {
+       "cap": "Keep aisles and exits clear.",
+       "say": "Keep aisles and exits clear.",
+       "start": 16.255,
+       "end": 18.328125
+      },
+      {
+       "cap": "Keep only the amount you need.",
+       "say": "Keep only the amount you need.",
+       "start": 18.328125,
+       "end": 20.176541666666665
+      },
+      {
+       "cap": "And clean up spills immediately.",
+       "say": "And clean up spills immediately.",
+       "start": 20.176541666666665,
+       "end": 21.875
+      }
+     ]
+    }
+   ],
+   "end": 22.026999999999997
+  },
+  {
+   "id": "not",
+   "pages": [
+    25,
+    26
+   ],
+   "start": 22.026999999999997,
+   "lines": [
+    {
+     "start": 22.255,
+     "end": 27.604999999999997,
+     "phrases": [
+      {
+       "cap": "No storage in hallways or stairwells.",
+       "say": "No storage in hallways or stairwells.",
+       "start": 22.255,
+       "end": 24.68133333333333
+      },
+      {
+       "cap": "No liquids near outlets.",
+       "say": "No liquids near outlets.",
+       "start": 24.68133333333333,
+       "end": 26.3375
+      },
+      {
+       "cap": "No dust building up.",
+       "say": "No dust building up.",
+       "start": 26.3375,
+       "end": 27.604999999999997
+      }
+     ]
+    }
+   ],
+   "end": 27.756999999999994
+  },
+  {
+   "id": "report",
+   "pages": [
+    26,
+    27
+   ],
+   "start": 27.756999999999994,
+   "lines": [
+    {
+     "start": 27.984999999999996,
+     "end": 32.66499999999999,
+     "phrases": [
+      {
+       "cap": "Broken alarm, fire door or exit sign?",
+       "say": "Broken alarm, fire door or exit sign?",
+       "start": 27.984999999999996,
+       "end": 30.847416666666664
+      },
+      {
+       "cap": "The building owner maintains those.",
+       "say": "The building owner maintains those.",
+       "start": 30.847416666666664,
+       "end": 32.66499999999999
+      }
+     ]
+    },
+    {
+     "start": 32.864999999999995,
+     "end": 35.879999999999995,
+     "phrases": [
+      {
+       "cap": "Your job, once you know, is to report it",
+       "say": "Your job, once you know, is to report it",
+       "start": 32.864999999999995,
+       "end": 35.16920833333333
+      },
+      {
+       "cap": "immediately.",
+       "say": "immediately.",
+       "start": 35.16920833333333,
+       "end": 35.879999999999995
+      }
+     ]
+    }
+   ],
+   "end": 36.032
+  },
+  {
+   "id": "remember",
+   "pages": [
+    26
+   ],
+   "start": 36.032,
+   "lines": [
+    {
+     "start": 36.26,
+     "end": 38.019999999999996,
+     "phrases": [
+      {
+       "cap": "Remember: empty isn't clean.",
+       "say": "Remember: empty isn't clean.",
+       "start": 36.26,
+       "end": 38.019999999999996
+      }
+     ]
+    },
+    {
+     "start": 38.22,
+     "end": 42.685,
+     "phrases": [
+      {
+       "cap": "Keep the exits clear,",
+       "say": "Keep the exits clear,",
+       "start": 38.22,
+       "end": 39.647958333333335
+      },
+      {
+       "cap": "clean surfaces and spills,",
+       "say": "clean surfaces and spills,",
+       "start": 39.647958333333335,
+       "end": 41.506541666666664
+      },
+      {
+       "cap": "and report what's broken.",
+       "say": "and report what's broken.",
+       "start": 41.506541666666664,
+       "end": 42.685
+      }
+     ]
+    }
+   ],
+   "end": 43.985
+  }
+ ]
+}

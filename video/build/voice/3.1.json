@@ -1,0 +1,283 @@
+{
+ "id": "3.1",
+ "title": "The paper on the wall",
+ "era": "all",
+ "duration": 43.43,
+ "scenes": [
+  {
+   "id": "hook",
+   "pages": [
+    24,
+    25
+   ],
+   "start": 0,
+   "lines": [
+    {
+     "start": 0.12,
+     "end": 3.0900000000000003,
+     "phrases": [
+      {
+       "cap": "One missing piece of paper",
+       "say": "One missing piece of paper",
+       "start": 0.12,
+       "end": 1.7297916666666668
+      },
+      {
+       "cap": "can cost you your certificate.",
+       "say": "can cost you your certificate.",
+       "start": 1.7297916666666668,
+       "end": 3.0900000000000003
+      }
+     ]
+    }
+   ],
+   "end": 3.242
+  },
+  {
+   "id": "when",
+   "pages": [
+    24
+   ],
+   "start": 3.242,
+   "lines": [
+    {
+     "start": 3.47,
+     "end": 5.140000000000001,
+     "phrases": [
+      {
+       "cap": "It's the Fire Department permit.",
+       "say": "It's the Fire Department permit.",
+       "start": 3.47,
+       "end": 5.140000000000001
+      }
+     ]
+    },
+    {
+     "start": 5.340000000000001,
+     "end": 13.780000000000001,
+     "phrases": [
+      {
+       "cap": "A lab needs one above 1 gallon of flammable or combustible liquid,",
+       "say": "A lab needs one above one gallon of flammable or combustible liquid,",
+       "start": 5.340000000000001,
+       "end": 9.995583333333334
+      },
+      {
+       "cap": "or above 75 standard cubic feet of flammable gas.",
+       "say": "or above seventy-five standard cubic feet of flammable gas.",
+       "start": 9.995583333333334,
+       "end": 13.780000000000001
+      }
+     ]
+    }
+   ],
+   "end": 13.932000000000002
+  },
+  {
+   "id": "year",
+   "pages": [
+    24
+   ],
+   "start": 13.932000000000002,
+   "lines": [
+    {
+     "start": 14.160000000000002,
+     "end": 16.03,
+     "phrases": [
+      {
+       "cap": "A permit lasts only 12 months.",
+       "say": "A permit lasts only twelve months.",
+       "start": 14.160000000000002,
+       "end": 16.03
+      }
+     ]
+    },
+    {
+     "start": 16.23,
+     "end": 18.605,
+     "phrases": [
+      {
+       "cap": "And every renewal",
+       "say": "And every renewal",
+       "start": 16.23,
+       "end": 17.456166666666668
+      },
+      {
+       "cap": "needs a new inspection.",
+       "say": "needs a new inspection.",
+       "start": 17.456166666666668,
+       "end": 18.605
+      }
+     ]
+    }
+   ],
+   "end": 18.756999999999998
+  },
+  {
+   "id": "transfer",
+   "pages": [
+    24
+   ],
+   "start": 18.756999999999998,
+   "lines": [
+    {
+     "start": 18.985,
+     "end": 20.294999999999998,
+     "phrases": [
+      {
+       "cap": "And it can't be transferred.",
+       "say": "And it can't be transferred.",
+       "start": 18.985,
+       "end": 20.294999999999998
+      }
+     ]
+    },
+    {
+     "start": 20.494999999999997,
+     "end": 25.485,
+     "phrases": [
+      {
+       "cap": "New owner or tenant,",
+       "say": "New owner or tenant,",
+       "start": 20.494999999999997,
+       "end": 22.025666666666663
+      },
+      {
+       "cap": "new occupancy,",
+       "say": "new occupancy,",
+       "start": 22.025666666666663,
+       "end": 23.028666666666663
+      },
+      {
+       "cap": "or new operation: you need a new permit.",
+       "say": "or new operation: you need a new permit.",
+       "start": 23.028666666666663,
+       "end": 25.485
+      }
+     ]
+    }
+   ],
+   "end": 25.636999999999997
+  },
+  {
+   "id": "show",
+   "pages": [
+    24
+   ],
+   "start": 25.636999999999997,
+   "lines": [
+    {
+     "start": 25.865,
+     "end": 31.589999999999996,
+     "phrases": [
+      {
+       "cap": "Post it where people can see it.",
+       "say": "Post it where people can see it.",
+       "start": 25.865,
+       "end": 27.88283333333333
+      },
+      {
+       "cap": "A legible copy is fine,",
+       "say": "A legible copy is fine,",
+       "start": 27.88283333333333,
+       "end": 29.585
+      },
+      {
+       "cap": "and making sure it's there is your job.",
+       "say": "and making sure it's there is your job.",
+       "start": 29.585,
+       "end": 31.589999999999996
+      }
+     ]
+    }
+   ],
+   "end": 31.741999999999994
+  },
+  {
+   "id": "who",
+   "pages": [
+    25
+   ],
+   "start": 31.741999999999994,
+   "lines": [
+    {
+     "start": 31.969999999999995,
+     "end": 37.105,
+     "phrases": [
+      {
+       "cap": "If it's missing,",
+       "say": "If it's missing,",
+       "start": 31.969999999999995,
+       "end": 33.080749999999995
+      },
+      {
+       "cap": "the owner,",
+       "say": "the owner,",
+       "start": 33.080749999999995,
+       "end": 33.735749999999996
+      },
+      {
+       "cap": "the tenant,",
+       "say": "the tenant,",
+       "start": 33.735749999999996,
+       "end": 34.57075
+      },
+      {
+       "cap": "and the C-14 holder can all be penalized.",
+       "say": "and the C-14 holder can all be penalized.",
+       "start": 34.57075,
+       "end": 37.105
+      }
+     ]
+    }
+   ],
+   "end": 37.257
+  },
+  {
+   "id": "remember",
+   "pages": [
+    24
+   ],
+   "start": 37.257,
+   "lines": [
+    {
+     "start": 37.485,
+     "end": 38.88,
+     "phrases": [
+      {
+       "cap": "Remember the permit rules.",
+       "say": "Remember the permit rules.",
+       "start": 37.485,
+       "end": 38.88
+      }
+     ]
+    },
+    {
+     "start": 39.080000000000005,
+     "end": 42.13,
+     "phrases": [
+      {
+       "cap": "Twelve months,",
+       "say": "Twelve months,",
+       "start": 39.080000000000005,
+       "end": 39.92250000000001
+      },
+      {
+       "cap": "never transferable,",
+       "say": "never transferable,",
+       "start": 39.92250000000001,
+       "end": 41.160833333333336
+      },
+      {
+       "cap": "always on display.",
+       "say": "always on display.",
+       "start": 41.160833333333336,
+       "end": 42.13
+      }
+     ]
+    }
+   ],
+   "end": 43.43
+  }
+ ]
+}

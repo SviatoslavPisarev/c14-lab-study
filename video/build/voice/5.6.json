@@ -1,0 +1,215 @@
+{
+ "id": "5.6",
+ "title": "The alarm you must never ignore",
+ "era": "all",
+ "duration": 40.06000000000001,
+ "scenes": [
+  {
+   "id": "hook",
+   "pages": [
+    45,
+    46
+   ],
+   "start": 0,
+   "lines": [
+    {
+     "start": 0.12,
+     "end": 3.145,
+     "phrases": [
+      {
+       "cap": "The oxygen in this room is dropping.",
+       "say": "The oxygen in this room is dropping.",
+       "start": 0.12,
+       "end": 2.296666666666667
+      },
+      {
+       "cap": "You can't feel it.",
+       "say": "You can't feel it.",
+       "start": 2.296666666666667,
+       "end": 3.145
+      }
+     ]
+    }
+   ],
+   "end": 3.2969999999999997
+  },
+  {
+   "id": "sensor",
+   "pages": [
+    45,
+    46
+   ],
+   "start": 3.2969999999999997,
+   "lines": [
+    {
+     "start": 3.525,
+     "end": 9.13,
+     "phrases": [
+      {
+       "cap": "With more than 60 gallons of cryogenic liquid in a fire area,",
+       "say": "With more than sixty gallons of cryogenic liquid in a fire area,",
+       "start": 3.525,
+       "end": 7.6537083333333324
+      },
+      {
+       "cap": "you need an oxygen sensor.",
+       "say": "you need an oxygen sensor.",
+       "start": 7.6537083333333324,
+       "end": 9.13
+      }
+     ]
+    },
+    {
+     "start": 9.33,
+     "end": 13.635,
+     "phrases": [
+      {
+       "cap": "Below 19.5%, it sounds an alarm. Leave right away.",
+       "say": "Below nineteen point five percent, it sounds an alarm. Leave right away.",
+       "start": 9.33,
+       "end": 13.635
+      }
+     ]
+    }
+   ],
+   "end": 13.787
+  },
+  {
+   "id": "changes",
+   "pages": [
+    45
+   ],
+   "start": 13.787,
+   "lines": [
+    {
+     "start": 14.015,
+     "end": 22.615000000000002,
+     "phrases": [
+      {
+       "cap": "The air in a lab is replaced all day long.",
+       "say": "The air in a lab is replaced all day long.",
+       "start": 14.015,
+       "end": 17.021125
+      },
+      {
+       "cap": "8 times an hour when it's occupied.",
+       "say": "Eight times an hour when it's occupied.",
+       "start": 17.021125,
+       "end": 19.304791666666667
+      },
+      {
+       "cap": "4 when it's empty.",
+       "say": "Four when it's empty.",
+       "start": 19.304791666666667,
+       "end": 20.901833333333336
+      },
+      {
+       "cap": "At least 6 in a storage room.",
+       "say": "At least six in a storage room.",
+       "start": 20.901833333333336,
+       "end": 22.615000000000002
+      }
+     ]
+    }
+   ],
+   "end": 22.767
+  },
+  {
+   "id": "stop",
+   "pages": [
+    45
+   ],
+   "start": 22.767,
+   "lines": [
+    {
+     "start": 22.995,
+     "end": 26.92,
+     "phrases": [
+      {
+       "cap": "If the exhaust stops,",
+       "say": "If the exhaust stops,",
+       "start": 22.995,
+       "end": 24.207958333333334
+      },
+      {
+       "cap": "the work stops too. Then secure the materials.",
+       "say": "the work stops too. Then secure the materials.",
+       "start": 24.207958333333334,
+       "end": 26.92
+      }
+     ]
+    }
+   ],
+   "end": 27.072
+  },
+  {
+   "id": "box",
+   "pages": [
+    41,
+    46
+   ],
+   "start": 27.072,
+   "lines": [
+    {
+     "start": 27.3,
+     "end": 33.215,
+     "phrases": [
+      {
+       "cap": "A glove box pushes gas out, to keep air away.",
+       "say": "A glove box pushes gas out, to keep air away.",
+       "start": 27.3,
+       "end": 30.500458333333334
+      },
+      {
+       "cap": "A fume hood does the opposite. It pulls air in.",
+       "say": "A fume hood does the opposite. It pulls air in.",
+       "start": 30.500458333333334,
+       "end": 33.215
+      }
+     ]
+    }
+   ],
+   "end": 33.367000000000004
+  },
+  {
+   "id": "remember",
+   "pages": [
+    45
+   ],
+   "start": 33.367000000000004,
+   "lines": [
+    {
+     "start": 33.595000000000006,
+     "end": 35.55500000000001,
+     "phrases": [
+      {
+       "cap": "Remember: no air means no work.",
+       "say": "Remember: no air means no work.",
+       "start": 33.595000000000006,
+       "end": 35.55500000000001
+      }
+     ]
+    },
+    {
+     "start": 35.75500000000001,
+     "end": 38.76000000000001,
+     "phrases": [
+      {
+       "cap": "8, 6, 4.",
+       "say": "Eight, six, four.",
+       "start": 35.75500000000001,
+       "end": 36.98175000000001
+      },
+      {
+       "cap": "And leave below 19.5%.",
+       "say": "And leave below nineteen point five.",
+       "start": 36.98175000000001,
+       "end": 38.76000000000001
+      }
+     ]
+    }
+   ],
+   "end": 40.06000000000001
+  }
+ ]
+}

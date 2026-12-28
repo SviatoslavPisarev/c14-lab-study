@@ -1,0 +1,256 @@
+{
+ "id": "2.3",
+ "title": "Class 1 or Class I?",
+ "era": "all",
+ "duration": 45.00000000000001,
+ "scenes": [
+  {
+   "id": "hook",
+   "pages": [
+    20
+   ],
+   "start": 0,
+   "lines": [
+    {
+     "start": 0.12,
+     "end": 4.45,
+     "phrases": [
+      {
+       "cap": "Class 1. And Class I.",
+       "say": "Class one. And Class one.",
+       "start": 0.12,
+       "end": 2.0738333333333334
+      },
+      {
+       "cap": "They sound the same, and they mean opposite things.",
+       "say": "They sound the same, and they mean opposite things.",
+       "start": 2.0738333333333334,
+       "end": 4.45
+      }
+     ]
+    }
+   ],
+   "end": 4.602
+  },
+  {
+   "id": "arabic",
+   "pages": [
+    20
+   ],
+   "start": 4.602,
+   "lines": [
+    {
+     "start": 4.83,
+     "end": 6.745,
+     "phrases": [
+      {
+       "cap": "It depends how the number is written.",
+       "say": "It depends how the number is written.",
+       "start": 4.83,
+       "end": 6.745
+      }
+     ]
+    },
+    {
+     "start": 6.945,
+     "end": 11.42,
+     "phrases": [
+      {
+       "cap": "With ordinary numbers, 4 is the highest hazard,",
+       "say": "With ordinary numbers, four is the highest hazard,",
+       "start": 6.945,
+       "end": 10.085541666666668
+      },
+      {
+       "cap": "and 0 is the lowest.",
+       "say": "and zero is the lowest.",
+       "start": 10.085541666666668,
+       "end": 11.42
+      }
+     ]
+    }
+   ],
+   "end": 11.572000000000001
+  },
+  {
+   "id": "who",
+   "pages": [
+    20
+   ],
+   "start": 11.572000000000001,
+   "lines": [
+    {
+     "start": 11.8,
+     "end": 15.760000000000002,
+     "phrases": [
+      {
+       "cap": "That covers oxidizers,",
+       "say": "That covers oxidizers,",
+       "start": 11.8,
+       "end": 13.495833333333334
+      },
+      {
+       "cap": "unstable materials,",
+       "say": "unstable materials,",
+       "start": 13.495833333333334,
+       "end": 14.712
+      },
+      {
+       "cap": "and water-reactives.",
+       "say": "and water-reactives.",
+       "start": 14.712,
+       "end": 15.760000000000002
+      }
+     ]
+    }
+   ],
+   "end": 15.912
+  },
+  {
+   "id": "roman",
+   "pages": [
+    17,
+    20
+   ],
+   "start": 15.912,
+   "lines": [
+    {
+     "start": 16.14,
+     "end": 21.315,
+     "phrases": [
+      {
+       "cap": "Roman numerals run the other way.",
+       "say": "Roman numerals run the other way.",
+       "start": 16.14,
+       "end": 18.315
+      },
+      {
+       "cap": "I is the highest hazard,",
+       "say": "One is the highest hazard,",
+       "start": 18.315,
+       "end": 19.71
+      },
+      {
+       "cap": "and V is the lowest.",
+       "say": "and five is the lowest.",
+       "start": 19.71,
+       "end": 21.315
+      }
+     ]
+    },
+    {
+     "start": 21.515,
+     "end": 26.925,
+     "phrases": [
+      {
+       "cap": "Organic peroxides use these,",
+       "say": "Organic peroxides use these,",
+       "start": 21.515,
+       "end": 23.82829166666667
+      },
+      {
+       "cap": "and so do the classes of flammable and combustible liquids.",
+       "say": "and so do the classes of flammable and combustible liquids.",
+       "start": 23.82829166666667,
+       "end": 26.925
+      }
+     ]
+    }
+   ],
+   "end": 27.076999999999998
+  },
+  {
+   "id": "top",
+   "pages": [
+    17,
+    23
+   ],
+   "start": 27.076999999999998,
+   "lines": [
+    {
+     "start": 27.305,
+     "end": 33.305,
+     "phrases": [
+      {
+       "cap": "And one group is worse than Class I.",
+       "say": "And one group is worse than Class one.",
+       "start": 27.305,
+       "end": 29.855
+      },
+      {
+       "cap": "Unclassified detonable: peroxides that can detonate.",
+       "say": "Unclassified detonable: peroxides that can detonate.",
+       "start": 29.855,
+       "end": 33.305
+      }
+     ]
+    }
+   ],
+   "end": 33.457
+  },
+  {
+   "id": "remember",
+   "pages": [
+    20
+   ],
+   "start": 33.457,
+   "lines": [
+    {
+     "start": 33.685,
+     "end": 36.88,
+     "phrases": [
+      {
+       "cap": "So a Class 3 oxidizer",
+       "say": "So a Class three oxidizer",
+       "start": 33.685,
+       "end": 35.44225
+      },
+      {
+       "cap": "is worse than a Class 1.",
+       "say": "is worse than a Class one.",
+       "start": 35.44225,
+       "end": 36.88
+      }
+     ]
+    },
+    {
+     "start": 37.080000000000005,
+     "end": 39.50000000000001,
+     "phrases": [
+      {
+       "cap": "Remember:",
+       "say": "Remember:",
+       "start": 37.080000000000005,
+       "end": 37.82000000000001
+      },
+      {
+       "cap": "look at the style of the number first.",
+       "say": "look at the style of the number first.",
+       "start": 37.82000000000001,
+       "end": 39.50000000000001
+      }
+     ]
+    },
+    {
+     "start": 39.70000000000001,
+     "end": 43.70000000000001,
+     "phrases": [
+      {
+       "cap": "Ordinary numbers: 4 is worst.",
+       "say": "Ordinary numbers: four is worst.",
+       "start": 39.70000000000001,
+       "end": 41.895541666666674
+      },
+      {
+       "cap": "Roman numerals: I is worst.",
+       "say": "Roman numerals: one is worst.",
+       "start": 41.895541666666674,
+       "end": 43.70000000000001
+      }
+     ]
+    }
+   ],
+   "end": 45.00000000000001
+  }
+ ]
+}

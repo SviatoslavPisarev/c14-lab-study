@@ -1,0 +1,231 @@
+{
+ "id": "9.2",
+ "title": "One scratch in the glass",
+ "era": "all",
+ "duration": 43.464999999999996,
+ "scenes": [
+  {
+   "id": "hook",
+   "pages": [
+    66
+   ],
+   "start": 0,
+   "lines": [
+    {
+     "start": 0.12,
+     "end": 3.785,
+     "phrases": [
+      {
+       "cap": "One tiny scratch on a flask.",
+       "say": "One tiny scratch on a flask.",
+       "start": 0.12,
+       "end": 2.180041666666667
+      },
+      {
+       "cap": "Then you heat it, full of solvent.",
+       "say": "Then you heat it, full of solvent.",
+       "start": 2.180041666666667,
+       "end": 3.785
+      }
+     ]
+    }
+   ],
+   "end": 3.9370000000000003
+  },
+  {
+   "id": "glass",
+   "pages": [
+    66
+   ],
+   "start": 3.9370000000000003,
+   "lines": [
+    {
+     "start": 4.165,
+     "end": 11.190000000000001,
+     "phrases": [
+      {
+       "cap": "Before every distillation, check the glass for cracks and scratches.",
+       "say": "Before every distillation, check the glass for cracks and scratches.",
+       "start": 4.165,
+       "end": 8.379041666666666
+      },
+      {
+       "cap": "If you find one, repair the glass or throw it away.",
+       "say": "If you find one, repair the glass or throw it away.",
+       "start": 8.379041666666666,
+       "end": 11.190000000000001
+      }
+     ]
+    }
+   ],
+   "end": 11.342000000000002
+  },
+  {
+   "id": "heat",
+   "pages": [
+    66
+   ],
+   "start": 11.342000000000002,
+   "lines": [
+    {
+     "start": 11.570000000000002,
+     "end": 17.26,
+     "phrases": [
+      {
+       "cap": "Next, choose how to heat it.",
+       "say": "Next, choose how to heat it.",
+       "start": 11.570000000000002,
+       "end": 13.482958333333336
+      },
+      {
+       "cap": "Strong oxidizers, like perchloric acid,",
+       "say": "Strong oxidizers, like perchloric acid,",
+       "start": 13.482958333333336,
+       "end": 16.240708333333338
+      },
+      {
+       "cap": "have a special rule.",
+       "say": "have a special rule.",
+       "start": 16.240708333333338,
+       "end": 17.26
+      }
+     ]
+    },
+    {
+     "start": 17.46,
+     "end": 20.240000000000002,
+     "phrases": [
+      {
+       "cap": "Never use a gas flame.",
+       "say": "Never use a gas flame.",
+       "start": 17.46,
+       "end": 18.981208333333335
+      },
+      {
+       "cap": "Never use an oil bath.",
+       "say": "Never use an oil bath.",
+       "start": 18.981208333333335,
+       "end": 20.240000000000002
+      }
+     ]
+    }
+   ],
+   "end": 20.392
+  },
+  {
+   "id": "still",
+   "pages": [
+    50,
+    66
+   ],
+   "start": 20.392,
+   "lines": [
+    {
+     "start": 20.62,
+     "end": 26.72,
+     "phrases": [
+      {
+       "cap": "With a solvent still, there are two things to avoid:",
+       "say": "With a solvent still, there are two things to avoid:",
+       "start": 20.62,
+       "end": 23.697125
+      },
+      {
+       "cap": "peroxides, which form in old ether,",
+       "say": "peroxides, which form in old ether,",
+       "start": 23.697125,
+       "end": 25.934625
+      },
+      {
+       "cap": "and overheating.",
+       "say": "and overheating.",
+       "start": 25.934625,
+       "end": 26.72
+      }
+     ]
+    }
+   ],
+   "end": 26.871999999999996
+  },
+  {
+   "id": "vapor",
+   "pages": [
+    66
+   ],
+   "start": 26.871999999999996,
+   "lines": [
+    {
+     "start": 27.099999999999998,
+     "end": 34.955,
+     "phrases": [
+      {
+       "cap": "Filtering, evaporating",
+       "say": "Filtering, evaporating",
+       "start": 27.099999999999998,
+       "end": 28.51
+      },
+      {
+       "cap": "and spinning in a centrifuge also release vapor.",
+       "say": "and spinning in a centrifuge also release vapor.",
+       "start": 28.51,
+       "end": 31.75433333333333
+      },
+      {
+       "cap": "So keep ignition sources away,",
+       "say": "So keep ignition sources away,",
+       "start": 31.75433333333333,
+       "end": 33.796791666666664
+      },
+      {
+       "cap": "and keep the air moving.",
+       "say": "and keep the air moving.",
+       "start": 33.796791666666664,
+       "end": 34.955
+      }
+     ]
+    }
+   ],
+   "end": 35.107
+  },
+  {
+   "id": "remember",
+   "pages": [
+    66
+   ],
+   "start": 35.107,
+   "lines": [
+    {
+     "start": 35.335,
+     "end": 37.205,
+     "phrases": [
+      {
+       "cap": "Remember: glass, heat, vapor.",
+       "say": "Remember: glass, heat, vapor.",
+       "start": 35.335,
+       "end": 37.205
+      }
+     ]
+    },
+    {
+     "start": 37.405,
+     "end": 42.165,
+     "phrases": [
+      {
+       "cap": "Check the glass every time,",
+       "say": "Check the glass every time,",
+       "start": 37.405,
+       "end": 39.143
+      },
+      {
+       "cap": "and no flame or oil bath for strong oxidizers.",
+       "say": "and no flame or oil bath for strong oxidizers.",
+       "start": 39.143,
+       "end": 42.165
+      }
+     ]
+    }
+   ],
+   "end": 43.464999999999996
+  }
+ ]
+}

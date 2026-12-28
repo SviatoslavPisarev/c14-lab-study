@@ -1,0 +1,222 @@
+{
+ "id": "7.2",
+ "title": "The wrong extinguisher makes it worse",
+ "era": "all",
+ "duration": 42.93,
+ "scenes": [
+  {
+   "id": "hook",
+   "pages": [
+    57
+   ],
+   "start": 0,
+   "lines": [
+    {
+     "start": 0.12,
+     "end": 5.525,
+     "phrases": [
+      {
+       "cap": "Sodium is on fire. You grab the nearest extinguisher.",
+       "say": "Sodium is on fire. You grab the nearest extinguisher.",
+       "start": 0.12,
+       "end": 3.8108333333333335
+      },
+      {
+       "cap": "You might have just caused an explosion.",
+       "say": "You might have just caused an explosion.",
+       "start": 3.8108333333333335,
+       "end": 5.525
+      }
+     ]
+    }
+   ],
+   "end": 5.6770000000000005
+  },
+  {
+   "id": "ab",
+   "pages": [
+    57
+   ],
+   "start": 5.6770000000000005,
+   "lines": [
+    {
+     "start": 5.905,
+     "end": 7.37,
+     "phrases": [
+      {
+       "cap": "First, ask what's burning.",
+       "say": "First, ask what's burning.",
+       "start": 5.905,
+       "end": 7.37
+      }
+     ]
+    },
+    {
+     "start": 7.57,
+     "end": 16.585,
+     "phrases": [
+      {
+       "cap": "A is ordinary stuff, like wood and cardboard. Water works.",
+       "say": "eigh is ordinary stuff, like wood and cardboard. Water works.",
+       "start": 7.57,
+       "end": 11.581083333333334
+      },
+      {
+       "cap": "B is flammable liquid. Smother it with CO₂, dry chemical or foam.",
+       "say": "B is flammable liquid. Smother it with C O two, dry chemical or foam.",
+       "start": 11.581083333333334,
+       "end": 16.585
+      }
+     ]
+    }
+   ],
+   "end": 16.737
+  },
+  {
+   "id": "c",
+   "pages": [
+    57
+   ],
+   "start": 16.737,
+   "lines": [
+    {
+     "start": 16.965,
+     "end": 19.815,
+     "phrases": [
+      {
+       "cap": "C is electrical. Never use water or foam.",
+       "say": "C is electrical. Never use water or foam.",
+       "start": 16.965,
+       "end": 19.815
+      }
+     ]
+    }
+   ],
+   "end": 19.967
+  },
+  {
+   "id": "dk",
+   "pages": [
+    57
+   ],
+   "start": 19.967,
+   "lines": [
+    {
+     "start": 20.195,
+     "end": 27.435000000000002,
+     "phrases": [
+      {
+       "cap": "D is metal, like sodium or magnesium.",
+       "say": "D is metal, like sodium or magnesium.",
+       "start": 20.195,
+       "end": 23.403708333333334
+      },
+      {
+       "cap": "Only a Class D extinguisher is safe.",
+       "say": "Only a Class D extinguisher is safe.",
+       "start": 23.403708333333334,
+       "end": 25.938375
+      },
+      {
+       "cap": "And K is for kitchens.",
+       "say": "And K is for kitchens.",
+       "start": 25.938375,
+       "end": 27.435000000000002
+      }
+     ]
+    }
+   ],
+   "end": 27.587
+  },
+  {
+   "id": "lab",
+   "pages": [
+    57
+   ],
+   "start": 27.587,
+   "lines": [
+    {
+     "start": 27.815,
+     "end": 30.525000000000002,
+     "phrases": [
+      {
+       "cap": "Every lab needs at least a 20-B extinguisher.",
+       "say": "Every lab needs at least a twenty B extinguisher.",
+       "start": 27.815,
+       "end": 30.525000000000002
+      }
+     ]
+    }
+   ],
+   "end": 30.677
+  },
+  {
+   "id": "slash",
+   "pages": [
+    58
+   ],
+   "start": 30.677,
+   "lines": [
+    {
+     "start": 30.905,
+     "end": 35.255,
+     "phrases": [
+      {
+       "cap": "Check the pictures on the label.",
+       "say": "Check the pictures on the label.",
+       "start": 30.905,
+       "end": 32.86179166666667
+      },
+      {
+       "cap": "A slash means don't use it on that kind of fire.",
+       "say": "A slash means don't use it on that kind of fire.",
+       "start": 32.86179166666667,
+       "end": 35.255
+      }
+     ]
+    }
+   ],
+   "end": 35.407000000000004
+  },
+  {
+   "id": "remember",
+   "pages": [
+    57
+   ],
+   "start": 35.407000000000004,
+   "lines": [
+    {
+     "start": 35.635000000000005,
+     "end": 37.365,
+     "phrases": [
+      {
+       "cap": "Remember to ask: what's burning?",
+       "say": "Remember to ask: what's burning?",
+       "start": 35.635000000000005,
+       "end": 37.365
+      }
+     ]
+    },
+    {
+     "start": 37.565000000000005,
+     "end": 41.63,
+     "phrases": [
+      {
+       "cap": "No water on B, C or D,",
+       "say": "No water on B, C or D,",
+       "start": 37.565000000000005,
+       "end": 39.86325000000001
+      },
+      {
+       "cap": "and metals need their own extinguisher.",
+       "say": "and metals need their own extinguisher.",
+       "start": 39.86325000000001,
+       "end": 41.63
+      }
+     ]
+    }
+   ],
+   "end": 42.93
+  }
+ ]
+}

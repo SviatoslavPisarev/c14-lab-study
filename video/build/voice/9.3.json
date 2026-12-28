@@ -1,0 +1,248 @@
+{
+ "id": "9.3",
+ "title": "Match first, then gas",
+ "era": "all",
+ "duration": 39.574999999999996,
+ "scenes": [
+  {
+   "id": "hook",
+   "pages": [
+    67
+   ],
+   "start": 0,
+   "lines": [
+    {
+     "start": 0.12,
+     "end": 2.6950000000000003,
+     "phrases": [
+      {
+       "cap": "Lighting a burner: gas first,",
+       "say": "Lighting a burner: gas first,",
+       "start": 0.12,
+       "end": 1.83
+      },
+      {
+       "cap": "or match first?",
+       "say": "or match first?",
+       "start": 1.83,
+       "end": 2.6950000000000003
+      }
+     ]
+    }
+   ],
+   "end": 2.8470000000000004
+  },
+  {
+   "id": "order",
+   "pages": [
+    67
+   ],
+   "start": 2.8470000000000004,
+   "lines": [
+    {
+     "start": 3.075,
+     "end": 6.390000000000001,
+     "phrases": [
+      {
+       "cap": "Match first. Otherwise, gas builds up before you light it.",
+       "say": "Match first. Otherwise, gas builds up before you light it.",
+       "start": 3.075,
+       "end": 6.390000000000001
+      }
+     ]
+    },
+    {
+     "start": 6.590000000000001,
+     "end": 10.255,
+     "phrases": [
+      {
+       "cap": "Strike the match,",
+       "say": "Strike the match,",
+       "start": 6.590000000000001,
+       "end": 7.7186666666666675
+      },
+      {
+       "cap": "hold it near the barrel,",
+       "say": "hold it near the barrel,",
+       "start": 7.7186666666666675,
+       "end": 8.709000000000001
+      },
+      {
+       "cap": "and slowly turn on the gas.",
+       "say": "and slowly turn on the gas.",
+       "start": 8.709000000000001,
+       "end": 10.255
+      }
+     ]
+    }
+   ],
+   "end": 10.407000000000002
+  },
+  {
+   "id": "space",
+   "pages": [
+    67
+   ],
+   "start": 10.407000000000002,
+   "lines": [
+    {
+     "start": 10.635000000000002,
+     "end": 14.830000000000002,
+     "phrases": [
+      {
+       "cap": "Keep anything that burns at least 2 feet away.",
+       "say": "Keep anything that burns at least two feet away.",
+       "start": 10.635000000000002,
+       "end": 13.384041666666668
+      },
+      {
+       "cap": "And never work under a shelf.",
+       "say": "And never work under a shelf.",
+       "start": 13.384041666666668,
+       "end": 14.830000000000002
+      }
+     ]
+    }
+   ],
+   "end": 14.982000000000003
+  },
+  {
+   "id": "tube",
+   "pages": [
+    67
+   ],
+   "start": 14.982000000000003,
+   "lines": [
+    {
+     "start": 15.210000000000003,
+     "end": 19.770000000000003,
+     "phrases": [
+      {
+       "cap": "Heating a test tube? Tilt it at 45 degrees,",
+       "say": "Heating a test tube? Tilt it at forty-five degrees,",
+       "start": 15.210000000000003,
+       "end": 18.453000000000003
+      },
+      {
+       "cap": "and never point it at anyone.",
+       "say": "and never point it at anyone.",
+       "start": 18.453000000000003,
+       "end": 19.770000000000003
+      }
+     ]
+    }
+   ],
+   "end": 19.922
+  },
+  {
+   "id": "school",
+   "pages": [
+    67,
+    68
+   ],
+   "start": 19.922,
+   "lines": [
+    {
+     "start": 20.150000000000002,
+     "end": 22.28,
+     "phrases": [
+      {
+       "cap": "In a teaching lab, the choice is simple.",
+       "say": "In a teaching lab, the choice is simple.",
+       "start": 20.150000000000002,
+       "end": 22.28
+      }
+     ]
+    },
+    {
+     "start": 22.48,
+     "end": 26.83,
+     "phrases": [
+      {
+       "cap": "Hot plates are better than burners.",
+       "say": "Hot plates are better than burners.",
+       "start": 22.48,
+       "end": 24.6485
+      },
+      {
+       "cap": "And alcohol burners aren't permitted at all.",
+       "say": "And alcohol burners aren't permitted at all.",
+       "start": 24.6485,
+       "end": 26.83
+      }
+     ]
+    }
+   ],
+   "end": 26.981999999999996
+  },
+  {
+   "id": "better",
+   "pages": [
+    67
+   ],
+   "start": 26.981999999999996,
+   "lines": [
+    {
+     "start": 27.209999999999997,
+     "end": 32.574999999999996,
+     "phrases": [
+      {
+       "cap": "In any lab, ask if you need a flame.",
+       "say": "In any lab, ask if you need a flame.",
+       "start": 27.209999999999997,
+       "end": 29.634499999999996
+      },
+      {
+       "cap": "A hot plate or heating mantle often does the job.",
+       "say": "A hot plate or heating mantle often does the job.",
+       "start": 29.634499999999996,
+       "end": 32.574999999999996
+      }
+     ]
+    }
+   ],
+   "end": 32.727
+  },
+  {
+   "id": "remember",
+   "pages": [
+    67,
+    68
+   ],
+   "start": 32.727,
+   "lines": [
+    {
+     "start": 32.955,
+     "end": 34.589999999999996,
+     "phrases": [
+      {
+       "cap": "Remember: match, then gas.",
+       "say": "Remember: match, then gas.",
+       "start": 32.955,
+       "end": 34.589999999999996
+      }
+     ]
+    },
+    {
+     "start": 34.79,
+     "end": 38.275,
+     "phrases": [
+      {
+       "cap": "2 feet from anything that burns,",
+       "say": "Two feet from anything that burns,",
+       "start": 34.79,
+       "end": 36.812041666666666
+      },
+      {
+       "cap": "and never an alcohol burner.",
+       "say": "and never an alcohol burner.",
+       "start": 36.812041666666666,
+       "end": 38.275
+      }
+     ]
+    }
+   ],
+   "end": 39.574999999999996
+  }
+ ]
+}

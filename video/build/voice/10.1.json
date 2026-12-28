@@ -1,0 +1,224 @@
+{
+ "id": "10.1",
+ "title": "15 minutes for your eyes",
+ "era": "all",
+ "duration": 43.435,
+ "scenes": [
+  {
+   "id": "hook",
+   "pages": [
+    71
+   ],
+   "start": 0,
+   "lines": [
+    {
+     "start": 0.12,
+     "end": 3.4,
+     "phrases": [
+      {
+       "cap": "Acid splashes into your eye.",
+       "say": "Acid splashes into your eye.",
+       "start": 0.12,
+       "end": 2.005875
+      },
+      {
+       "cap": "How long do you have to rinse it?",
+       "say": "How long do you have to rinse it?",
+       "start": 2.005875,
+       "end": 3.4
+      }
+     ]
+    }
+   ],
+   "end": 3.5519999999999996
+  },
+  {
+   "id": "fifteen",
+   "pages": [
+    71
+   ],
+   "start": 3.5519999999999996,
+   "lines": [
+    {
+     "start": 3.78,
+     "end": 6.57,
+     "phrases": [
+      {
+       "cap": "15 minutes. Then get medical help right away.",
+       "say": "Fifteen minutes. Then get medical help right away.",
+       "start": 3.78,
+       "end": 6.57
+      }
+     ]
+    }
+   ],
+   "end": 6.722
+  },
+  {
+   "id": "glasses",
+   "pages": [
+    71
+   ],
+   "start": 6.722,
+   "lines": [
+    {
+     "start": 6.95,
+     "end": 12.82,
+     "phrases": [
+      {
+       "cap": "Better yet, wear proper safety glasses every time.",
+       "say": "Better yet, wear proper safety glasses every time.",
+       "start": 6.95,
+       "end": 10.342916666666667
+      },
+      {
+       "cap": "Ordinary glasses don't protect you well enough.",
+       "say": "Ordinary glasses don't protect you well enough.",
+       "start": 10.342916666666667,
+       "end": 12.82
+      }
+     ]
+    }
+   ],
+   "end": 12.972000000000001
+  },
+  {
+   "id": "apart",
+   "pages": [
+    71
+   ],
+   "start": 12.972000000000001,
+   "lines": [
+    {
+     "start": 13.200000000000001,
+     "end": 20.325000000000003,
+     "phrases": [
+      {
+       "cap": "Never store or use acids and bases near each other.",
+       "say": "Never store or use acids and bases near each other.",
+       "start": 13.200000000000001,
+       "end": 16.778000000000002
+      },
+      {
+       "cap": "If they mix, they can release enough heat to cause an explosion.",
+       "say": "If they mix, they can release enough heat to cause an explosion.",
+       "start": 16.778000000000002,
+       "end": 20.325000000000003
+      }
+     ]
+    }
+   ],
+   "end": 20.477
+  },
+  {
+   "id": "store",
+   "pages": [
+    71,
+    72
+   ],
+   "start": 20.477,
+   "lines": [
+    {
+     "start": 20.705000000000002,
+     "end": 28.19,
+     "phrases": [
+      {
+       "cap": "The best place for acids is a polyethylene cabinet.",
+       "say": "The best place for acids is a polyethylene cabinet.",
+       "start": 20.705000000000002,
+       "end": 24.362000000000002
+      },
+      {
+       "cap": "Ordinary metal corrodes quickly.",
+       "say": "Ordinary metal corrodes quickly.",
+       "start": 24.362000000000002,
+       "end": 26.577375000000004
+      },
+      {
+       "cap": "And keep them below eye level.",
+       "say": "And keep them below eye level.",
+       "start": 26.577375000000004,
+       "end": 28.19
+      }
+     ]
+    }
+   ],
+   "end": 28.342
+  },
+  {
+   "id": "five",
+   "pages": [
+    71,
+    72
+   ],
+   "start": 28.342,
+   "lines": [
+    {
+     "start": 28.57,
+     "end": 35.64,
+     "phrases": [
+      {
+       "cap": "With more than 5 gallons,",
+       "say": "With more than five gallons,",
+       "start": 28.57,
+       "end": 30.393250000000002
+      },
+      {
+       "cap": "you also need an emergency shower within 25 feet,",
+       "say": "you also need an emergency shower within twenty-five feet,",
+       "start": 30.393250000000002,
+       "end": 33.93825
+      },
+      {
+       "cap": "and something to neutralize a spill.",
+       "say": "and something to neutralize a spill.",
+       "start": 33.93825,
+       "end": 35.64
+      }
+     ]
+    }
+   ],
+   "end": 35.792
+  },
+  {
+   "id": "remember",
+   "pages": [
+    71
+   ],
+   "start": 35.792,
+   "lines": [
+    {
+     "start": 36.02,
+     "end": 38.46,
+     "phrases": [
+      {
+       "cap": "Remember: keep acids and bases apart.",
+       "say": "Remember: keep acids and bases apart.",
+       "start": 36.02,
+       "end": 38.46
+      }
+     ]
+    },
+    {
+     "start": 38.660000000000004,
+     "end": 42.135000000000005,
+     "phrases": [
+      {
+       "cap": "15 minutes for your eyes,",
+       "say": "Fifteen minutes for your eyes,",
+       "start": 38.660000000000004,
+       "end": 40.26983333333334
+      },
+      {
+       "cap": "and a shower above 5 gallons.",
+       "say": "and a shower above five gallons.",
+       "start": 40.26983333333334,
+       "end": 42.135000000000005
+      }
+     ]
+    }
+   ],
+   "end": 43.435
+  }
+ ]
+}
