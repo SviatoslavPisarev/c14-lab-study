@@ -2,7 +2,7 @@
  "id": "6.4",
  "title": "The fridge that blew its door off",
  "era": "all",
- "duration": 47.824999999999996,
+ "duration": 47.949999999999996,
  "scenes": [
   {
    "id": "hook",
@@ -109,98 +109,98 @@
     },
     {
      "start": 19.2,
-     "end": 26.23,
+     "end": 26.355,
      "phrases": [
       {
        "cap": "It has a red label,",
        "say": "It has a red label,",
        "start": 19.2,
-       "end": 20.725708333333333
+       "end": 20.677291666666665
       },
       {
        "cap": "doors that close by themselves with a three-point latch,",
-       "say": "doors that close by themselves with a three-point latch,",
-       "start": 20.725708333333333,
-       "end": 23.998541666666668
+       "say": "doors that cloze by themselves with a three-point latch,",
+       "start": 20.677291666666665,
+       "end": 24.07875
       },
       {
        "cap": "and at most 120 gallons inside.",
        "say": "and at most one hundred twenty gallons inside.",
-       "start": 23.998541666666668,
-       "end": 26.23
+       "start": 24.07875,
+       "end": 26.355
       }
      ]
     }
    ],
-   "end": 26.381999999999998
+   "end": 26.506999999999998
   },
   {
    "id": "bottom",
    "pages": [
     51
    ],
-   "start": 26.381999999999998,
+   "start": 26.506999999999998,
    "lines": [
     {
-     "start": 26.61,
-     "end": 30.744999999999997,
+     "start": 26.735,
+     "end": 30.869999999999997,
      "phrases": [
       {
        "cap": "The bottom is liquid-tight, at least 2 inches up,",
        "say": "The bottom is liquid-tight, at least two inches up,",
-       "start": 26.61,
-       "end": 29.347416666666668
+       "start": 26.735,
+       "end": 29.472416666666668
       },
       {
        "cap": "so a leak stays inside.",
        "say": "so a leak stays inside.",
-       "start": 29.347416666666668,
-       "end": 30.744999999999997
+       "start": 29.472416666666668,
+       "end": 30.869999999999997
       }
      ]
     },
     {
-     "start": 30.944999999999997,
-     "end": 34.01,
+     "start": 31.069999999999997,
+     "end": 34.135,
      "phrases": [
       {
        "cap": "And never prop the doors open. Then it's just a shelf.",
        "say": "And never prop the doors open. Then it's just a shelf.",
-       "start": 30.944999999999997,
-       "end": 34.01
+       "start": 31.069999999999997,
+       "end": 34.135
       }
      ]
     }
    ],
-   "end": 34.162
+   "end": 34.287
   },
   {
    "id": "three",
    "pages": [
     51
    ],
-   "start": 34.162,
+   "start": 34.287,
    "lines": [
     {
-     "start": 34.39,
-     "end": 39.535,
+     "start": 34.515,
+     "end": 39.66,
      "phrases": [
       {
        "cap": "You can group up to 3 cabinets in a fire area.",
        "say": "You can group up to three cabinets in a fire area.",
-       "start": 34.39,
-       "end": 37.383583333333334
+       "start": 34.515,
+       "end": 37.508583333333334
       },
       {
        "cap": "Any others have to be 100 feet away.",
        "say": "Any others have to be a hundred feet away.",
-       "start": 37.383583333333334,
-       "end": 39.535
+       "start": 37.508583333333334,
+       "end": 39.66
       }
      ]
     }
    ],
-   "end": 39.687
+   "end": 39.812
   },
   {
    "id": "remember",
@@ -208,40 +208,40 @@
     51,
     52
    ],
-   "start": 39.687,
+   "start": 39.812,
    "lines": [
     {
-     "start": 39.915,
-     "end": 42.745,
+     "start": 40.04,
+     "end": 42.87,
      "phrases": [
       {
        "cap": "Remember: no flammables in an ordinary fridge.",
        "say": "Remember: no flammables in an ordinary fridge.",
-       "start": 39.915,
-       "end": 42.745
+       "start": 40.04,
+       "end": 42.87
       }
      ]
     },
     {
-     "start": 42.945,
-     "end": 46.525,
+     "start": 43.07,
+     "end": 46.65,
      "phrases": [
       {
        "cap": "120 gallons per cabinet,",
        "say": "One hundred twenty gallons per cabinet,",
-       "start": 42.945,
-       "end": 45.137791666666665
+       "start": 43.07,
+       "end": 45.262791666666665
       },
       {
        "cap": "and 3 cabinets together.",
        "say": "and three cabinets together.",
-       "start": 45.137791666666665,
-       "end": 46.525
+       "start": 45.262791666666665,
+       "end": 46.65
       }
      ]
     }
    ],
-   "end": 47.824999999999996
+   "end": 47.949999999999996
   }
  ]
 }

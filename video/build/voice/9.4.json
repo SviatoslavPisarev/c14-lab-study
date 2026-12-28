@@ -2,7 +2,7 @@
  "id": "9.4",
  "title": "Alcohol beside a flame",
  "era": "all",
- "duration": 50.320000000000014,
+ "duration": 50.36000000000001,
  "scenes": [
   {
    "id": "hook",
@@ -85,206 +85,206 @@
    "lines": [
     {
      "start": 11.8,
-     "end": 18.995,
+     "end": 18.985,
      "phrases": [
       {
        "cap": "Use a glass or metal container with a lid that slips on.",
-       "say": "Use a glass or metal container with a lid that slips on.",
+       "say": "Yooz a glass or metal container with a lid that slips on.",
        "start": 11.8,
-       "end": 15.505041666666667
+       "end": 15.470208333333334
       },
       {
        "cap": "If the alcohol catches fire, put the lid on and it goes out.",
        "say": "If the alcohol catches fire, put the lid on and it goes out.",
-       "start": 15.505041666666667,
-       "end": 18.995
+       "start": 15.470208333333334,
+       "end": 18.985
       }
      ]
     },
     {
-     "start": 19.195,
-     "end": 21.885,
+     "start": 19.185,
+     "end": 21.875,
      "phrases": [
       {
        "cap": "No absorbent paper underneath. It burns.",
        "say": "No absorbent paper underneath. It burns.",
-       "start": 19.195,
-       "end": 21.885
+       "start": 19.185,
+       "end": 21.875
       }
      ]
     }
    ],
-   "end": 22.037
+   "end": 22.026999999999997
   },
   {
    "id": "refill",
    "pages": [
     68
    ],
-   "start": 22.037,
+   "start": 22.026999999999997,
    "lines": [
     {
-     "start": 22.265,
-     "end": 28.685000000000002,
+     "start": 22.255,
+     "end": 28.674999999999997,
      "phrases": [
       {
        "cap": "And put the refill bottle back in storage.",
        "say": "And put the refill bottle back in storage.",
-       "start": 22.265,
-       "end": 24.903791666666667
+       "start": 22.255,
+       "end": 24.893791666666665
       },
       {
        "cap": "If it stands beside the flame,",
        "say": "If it stands beside the flame,",
-       "start": 24.903791666666667,
-       "end": 26.365
+       "start": 24.893791666666665,
+       "end": 26.355
       },
       {
        "cap": "the small dish doesn't protect you anymore.",
        "say": "the small dish doesn't protect you anymore.",
-       "start": 26.365,
-       "end": 28.685000000000002
+       "start": 26.355,
+       "end": 28.674999999999997
       }
      ]
     }
    ],
-   "end": 28.837
+   "end": 28.826999999999995
   },
   {
    "id": "two",
    "pages": [
     68
    ],
-   "start": 28.837,
+   "start": 28.826999999999995,
    "lines": [
     {
-     "start": 29.065,
-     "end": 32.06,
+     "start": 29.054999999999996,
+     "end": 32.05,
      "phrases": [
       {
        "cap": "Everything else that can burn stays at least 2 feet away.",
        "say": "Everything else that can burn stays at least two feet away.",
-       "start": 29.065,
-       "end": 32.06
+       "start": 29.054999999999996,
+       "end": 32.05
       }
      ]
     }
    ],
-   "end": 32.212
+   "end": 32.202
   },
   {
    "id": "vigorous",
    "pages": [
     68
    ],
-   "start": 32.212,
+   "start": 32.202,
    "lines": [
     {
-     "start": 32.440000000000005,
-     "end": 37.52,
+     "start": 32.43,
+     "end": 37.56,
      "phrases": [
       {
        "cap": "What about a reaction that could get strong?",
        "say": "What about a reaction that could get strong?",
-       "start": 32.440000000000005,
-       "end": 34.720375000000004
+       "start": 32.43,
+       "end": 34.685833333333335
       },
       {
        "cap": "Use small amounts,",
-       "say": "Use small amounts,",
-       "start": 34.720375000000004,
-       "end": 35.908125000000005
+       "say": "Yooz small amounts,",
+       "start": 34.685833333333335,
+       "end": 35.94954166666667
       },
       {
        "cap": "and have a plan to control the heat.",
        "say": "and have a plan to control the heat.",
-       "start": 35.908125000000005,
-       "end": 37.52
+       "start": 35.94954166666667,
+       "end": 37.56
       }
      ]
     }
    ],
-   "end": 37.672000000000004
+   "end": 37.712
   },
   {
    "id": "glass",
    "pages": [
     69
    ],
-   "start": 37.672000000000004,
+   "start": 37.712,
    "lines": [
     {
-     "start": 37.900000000000006,
-     "end": 43.290000000000006,
+     "start": 37.940000000000005,
+     "end": 43.330000000000005,
      "phrases": [
       {
        "cap": "One more: glass can shatter",
        "say": "One more: glass can shatter",
-       "start": 37.900000000000006,
-       "end": 39.45
+       "start": 37.940000000000005,
+       "end": 39.49
       },
       {
        "cap": "under pressure,",
        "say": "under pressure,",
-       "start": 39.45,
-       "end": 40.149416666666674
+       "start": 39.49,
+       "end": 40.18941666666667
       },
       {
        "cap": "and under vacuum. So shield it, or wrap it with tape.",
        "say": "and under vacuum. So shield it, or wrap it with tape.",
-       "start": 40.149416666666674,
-       "end": 43.290000000000006
+       "start": 40.18941666666667,
+       "end": 43.330000000000005
       }
      ]
     }
    ],
-   "end": 43.44200000000001
+   "end": 43.482000000000006
   },
   {
    "id": "remember",
    "pages": [
     68
    ],
-   "start": 43.44200000000001,
+   "start": 43.482000000000006,
    "lines": [
     {
-     "start": 43.67000000000001,
-     "end": 45.95500000000001,
+     "start": 43.71000000000001,
+     "end": 45.995000000000005,
      "phrases": [
       {
        "cap": "Remember: small, covered, and far away.",
        "say": "Remember: small, covered, and far away.",
-       "start": 43.67000000000001,
-       "end": 45.95500000000001
+       "start": 43.71000000000001,
+       "end": 45.995000000000005
       }
      ]
     },
     {
-     "start": 46.155000000000015,
-     "end": 49.02000000000002,
+     "start": 46.19500000000001,
+     "end": 49.06000000000001,
      "phrases": [
       {
        "cap": "0.1 pint,",
        "say": "A tenth of a pint,",
-       "start": 46.155000000000015,
-       "end": 47.28525000000001
+       "start": 46.19500000000001,
+       "end": 47.325250000000004
       },
       {
        "cap": "12 inches,",
        "say": "twelve inches,",
-       "start": 47.28525000000001,
-       "end": 48.099458333333345
+       "start": 47.325250000000004,
+       "end": 48.13945833333334
       },
       {
        "cap": "and a slip-on lid.",
        "say": "and a slip-on lid.",
-       "start": 48.099458333333345,
-       "end": 49.02000000000002
+       "start": 48.13945833333334,
+       "end": 49.06000000000001
       }
      ]
     }
    ],
-   "end": 50.320000000000014
+   "end": 50.36000000000001
   }
  ]
 }

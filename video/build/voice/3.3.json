@@ -2,7 +2,7 @@
  "id": "3.3",
  "title": "These two can never meet",
  "era": "all",
- "duration": 48.11,
+ "duration": 48.084999999999994,
  "scenes": [
   {
    "id": "hook",
@@ -277,24 +277,24 @@
     },
     {
      "start": 42.14,
-     "end": 46.81,
+     "end": 46.785,
      "phrases": [
       {
        "cap": "Keep them 20 feet apart,",
        "say": "Keep them twenty feet apart,",
        "start": 42.14,
-       "end": 43.98404166666667
+       "end": 43.984458333333336
       },
       {
        "cap": "or use a partition that goes 18 inches past.",
-       "say": "or use a partition that goes eighteen inches past.",
-       "start": 43.98404166666667,
-       "end": 46.81
+       "say": "or yooz a partition that goes eighteen inches past.",
+       "start": 43.984458333333336,
+       "end": 46.785
       }
      ]
     }
    ],
-   "end": 48.11
+   "end": 48.084999999999994
   }
  ]
 }

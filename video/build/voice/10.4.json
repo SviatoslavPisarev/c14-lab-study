@@ -2,7 +2,7 @@
  "id": "10.4",
  "title": "Which one do you close first?",
  "era": "all",
- "duration": 45.87499999999999,
+ "duration": 45.79,
  "scenes": [
   {
    "id": "hook",
@@ -122,120 +122,120 @@
    "lines": [
     {
      "start": 17.965,
-     "end": 22.1,
+     "end": 22.015,
      "phrases": [
       {
        "cap": "Use a regulator made for that gas,",
-       "say": "Use a regulator made for that gas,",
+       "say": "Yooz a regulator made for that gas,",
        "start": 17.965,
-       "end": 20.290875
+       "end": 20.22625
       },
       {
        "cap": "and always open the valve slowly.",
        "say": "and always open the valve slowly.",
-       "start": 20.290875,
-       "end": 22.1
+       "start": 20.22625,
+       "end": 22.015
       }
      ]
     }
    ],
-   "end": 22.252
+   "end": 22.166999999999998
   },
   {
    "id": "handle",
    "pages": [
     75
    ],
-   "start": 22.252,
+   "start": 22.166999999999998,
    "lines": [
     {
-     "start": 22.48,
-     "end": 25.84,
+     "start": 22.395,
+     "end": 25.755,
      "phrases": [
       {
        "cap": "Keep the valve where you can reach it,",
        "say": "Keep the valve where you can reach it,",
-       "start": 22.48,
-       "end": 24.4
+       "start": 22.395,
+       "end": 24.314999999999998
       },
       {
        "cap": "and never take off its handle.",
        "say": "and never take off its handle.",
-       "start": 24.4,
-       "end": 25.84
+       "start": 24.314999999999998,
+       "end": 25.755
       }
      ]
     },
     {
-     "start": 26.04,
-     "end": 28.724999999999998,
+     "start": 25.955,
+     "end": 28.639999999999997,
      "phrases": [
       {
        "cap": "If there's a leak, somebody has to close it fast.",
        "say": "If there's a leak, somebody has to close it fast.",
-       "start": 26.04,
-       "end": 28.724999999999998
+       "start": 25.955,
+       "end": 28.639999999999997
       }
      ]
     }
    ],
-   "end": 28.876999999999995
+   "end": 28.791999999999994
   },
   {
    "id": "eyes",
    "pages": [
     76
    ],
-   "start": 28.876999999999995,
+   "start": 28.791999999999994,
    "lines": [
     {
-     "start": 29.104999999999997,
-     "end": 32.69499999999999,
+     "start": 29.019999999999996,
+     "end": 32.61,
      "phrases": [
       {
        "cap": "Everyone in the area needs eye protection, including visitors.",
        "say": "Everyone in the area needs eye protection, including visitors.",
-       "start": 29.104999999999997,
-       "end": 32.69499999999999
+       "start": 29.019999999999996,
+       "end": 32.61
       }
      ]
     }
    ],
-   "end": 32.846999999999994
+   "end": 32.762
   },
   {
    "id": "use",
    "pages": [
     76
    ],
-   "start": 32.846999999999994,
+   "start": 32.762,
    "lines": [
     {
-     "start": 33.074999999999996,
-     "end": 40.28999999999999,
+     "start": 32.99,
+     "end": 40.205,
      "phrases": [
       {
        "cap": "It's in use if it's connected,",
        "say": "It's in use if it's connected,",
-       "start": 33.074999999999996,
-       "end": 34.71733333333333
+       "start": 32.99,
+       "end": 34.632333333333335
       },
       {
        "cap": "or if it's the spare next to one that is.",
        "say": "or if it's the spare next to one that is.",
-       "start": 34.71733333333333,
-       "end": 37.44570833333333
+       "start": 34.632333333333335,
+       "end": 37.360708333333335
       },
       {
        "cap": "If not, shut it off, cap it, and move it to storage.",
        "say": "If not, shut it off, cap it, and move it to storage.",
-       "start": 37.44570833333333,
-       "end": 40.28999999999999
+       "start": 37.360708333333335,
+       "end": 40.205
       }
      ]
     }
    ],
-   "end": 40.44199999999999
+   "end": 40.357
   },
   {
    "id": "remember",
@@ -243,40 +243,40 @@
     75,
     76
    ],
-   "start": 40.44199999999999,
+   "start": 40.357,
    "lines": [
     {
-     "start": 40.669999999999995,
-     "end": 42.45499999999999,
+     "start": 40.585,
+     "end": 42.37,
      "phrases": [
       {
        "cap": "Remember: close the valve first.",
        "say": "Remember: close the valve first.",
-       "start": 40.669999999999995,
-       "end": 42.45499999999999
+       "start": 40.585,
+       "end": 42.37
       }
      ]
     },
     {
-     "start": 42.654999999999994,
-     "end": 44.574999999999996,
+     "start": 42.57,
+     "end": 44.49,
      "phrases": [
       {
        "cap": "2 gauges,",
        "say": "Two gauges,",
-       "start": 42.654999999999994,
-       "end": 43.60787499999999
+       "start": 42.57,
+       "end": 43.522875
       },
       {
        "cap": "and open it slowly.",
        "say": "and open it slowly.",
-       "start": 43.60787499999999,
-       "end": 44.574999999999996
+       "start": 43.522875,
+       "end": 44.49
       }
      ]
     }
    ],
-   "end": 45.87499999999999
+   "end": 45.79
   }
  ]
 }

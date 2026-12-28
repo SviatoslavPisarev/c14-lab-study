@@ -36,9 +36,10 @@ final class Finger: XCTestCase {
     case "tree": return app.debugDescription
     case "shot":
       do { try XCUIScreen.main.screenshot().pngRepresentation.write(to: URL(fileURLWithPath: ask["file"] as! String)) } catch { return "\(error)" }
-    case "press": // the first thing on screen with one of these names
+    case "press": // the first button, menu item or icon with one of these names, not the same words in a page's text
       let names = ask["names"] as? [String] ?? [], until = Date().addingTimeInterval(ask["wait"] as? Double ?? 5)
-      let named = app.descendants(matching: .any).matching(NSPredicate(format: "label IN %@ OR identifier IN %@", names, names))
+      let kinds = [XCUIElement.ElementType.button, .cell, .icon, .menuItem].map { NSNumber(value: $0.rawValue) }
+      let named = app.descendants(matching: .any).matching(NSPredicate(format: "elementType IN %@ AND (label IN %@ OR identifier IN %@)", kinds, names, names))
       repeat {
         for i in 0..<min(named.count, 6) where named.element(boundBy: i).isHittable { named.element(boundBy: i).tap(); return true }
         Thread.sleep(forTimeInterval: 0.3)

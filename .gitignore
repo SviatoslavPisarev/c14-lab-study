@@ -21,3 +21,5 @@ src-tauri/gen/schemas/
 src-tauri/gen/android/keystore.properties
 # About 4 MB each. video/voice.mjs makes them again
 video/build/voice/*.wav
+tests/iphone/finger/Finger.xcodeproj/
+shots/

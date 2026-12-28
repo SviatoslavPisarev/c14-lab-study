@@ -3,7 +3,7 @@
 Source: FDNY C-14 study material, cover date "Revised January 2026", 108 PDF pages.
 Page numbers here are the numbers printed in the footer. PDF page = printed page + 5.
 
-Status: whole booklet read once. Chapter 4 checked against the page images. Entries are added as each chapter is written.
+Status: all chapters, optional lessons and exam questions are written from the booklet, and every number was looked up on its cited page.
 
 ## Affects exam answers
 

@@ -2,7 +2,7 @@
  "id": "5.3",
  "title": "Your fume hood isn't a cabinet",
  "era": "all",
- "duration": 45.81500000000001,
+ "duration": 45.86500000000001,
  "scenes": [
   {
    "id": "hook",
@@ -122,98 +122,98 @@
     },
     {
      "start": 20.26,
-     "end": 22.365000000000002,
+     "end": 22.415000000000003,
      "phrases": [
       {
        "cap": "And if you walk away, close it completely.",
-       "say": "And if you walk away, close it completely.",
+       "say": "And if you walk away, cloze it completely.",
        "start": 20.26,
-       "end": 22.365000000000002
+       "end": 22.415000000000003
       }
      ]
     }
    ],
-   "end": 22.517
+   "end": 22.567
   },
   {
    "id": "store",
    "pages": [
     40
    ],
-   "start": 22.517,
+   "start": 22.567,
    "lines": [
     {
-     "start": 22.745,
-     "end": 25.75,
+     "start": 22.795,
+     "end": 25.8,
      "phrases": [
       {
        "cap": "And storing chemicals here has only 3 exceptions:",
        "say": "And storing chemicals here has only three exceptions:",
-       "start": 22.745,
-       "end": 25.75
+       "start": 22.795,
+       "end": 25.8
       }
      ]
     },
     {
-     "start": 25.95,
-     "end": 31.725,
+     "start": 26,
+     "end": 31.775,
      "phrases": [
       {
        "cap": "a long-term experiment,",
        "say": "a long-term experiment,",
-       "start": 25.95,
-       "end": 27.765
+       "start": 26,
+       "end": 27.815
       },
       {
        "cap": "a chemical that needs special ventilation,",
        "say": "a chemical that needs special ventilation,",
-       "start": 27.765,
-       "end": 30.23
+       "start": 27.815,
+       "end": 30.28
       },
       {
        "cap": "or Fire Department approval.",
        "say": "or Fire Department approval.",
-       "start": 30.23,
-       "end": 31.725
+       "start": 30.28,
+       "end": 31.775
       }
      ]
     }
    ],
-   "end": 31.877000000000002
+   "end": 31.927
   },
   {
    "id": "noroom",
    "pages": [
     40
    ],
-   "start": 31.877000000000002,
+   "start": 31.927,
    "lines": [
     {
-     "start": 32.105000000000004,
-     "end": 39.065000000000005,
+     "start": 32.155,
+     "end": 39.115,
      "phrases": [
       {
        "cap": "No room left in the cabinet? That's not a reason.",
        "say": "No room left in the cabinet? That's not a reason.",
-       "start": 32.105000000000004,
-       "end": 35.411166666666674
+       "start": 32.155,
+       "end": 35.46116666666667
       },
       {
        "cap": "Extra bottles take up your work space,",
        "say": "Extra bottles take up your work space,",
-       "start": 35.411166666666674,
-       "end": 37.586083333333335
+       "start": 35.46116666666667,
+       "end": 37.63608333333333
       },
       {
        "cap": "and they give a fire more fuel.",
        "say": "and they give a fire more fuel.",
-       "start": 37.586083333333335,
-       "end": 39.065000000000005
+       "start": 37.63608333333333,
+       "end": 39.115
       }
      ]
     }
    ],
-   "end": 39.217000000000006
+   "end": 39.267
   },
   {
    "id": "remember",
@@ -221,40 +221,40 @@
     40,
     41
    ],
-   "start": 39.217000000000006,
+   "start": 39.267,
    "lines": [
     {
-     "start": 39.44500000000001,
-     "end": 41.20000000000001,
+     "start": 39.495000000000005,
+     "end": 41.25000000000001,
      "phrases": [
       {
        "cap": "Remember: a hood is for working.",
        "say": "Remember: a hood is for working.",
-       "start": 39.44500000000001,
-       "end": 41.20000000000001
+       "start": 39.495000000000005,
+       "end": 41.25000000000001
       }
      ]
     },
     {
-     "start": 41.40000000000001,
-     "end": 44.515000000000015,
+     "start": 41.45000000000001,
+     "end": 44.56500000000001,
      "phrases": [
       {
        "cap": "Don't store things in it,",
        "say": "Don't store things in it,",
-       "start": 41.40000000000001,
-       "end": 42.78029166666668
+       "start": 41.45000000000001,
+       "end": 42.830291666666675
       },
       {
        "cap": "and close the sash when you walk away.",
        "say": "and close the sash when you walk away.",
-       "start": 42.78029166666668,
-       "end": 44.515000000000015
+       "start": 42.830291666666675,
+       "end": 44.56500000000001
       }
      ]
     }
    ],
-   "end": 45.81500000000001
+   "end": 45.86500000000001
   }
  ]
 }

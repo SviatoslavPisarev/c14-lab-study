@@ -13,7 +13,19 @@ The lessons and questions are based on the edition of that booklet revised in Ja
 
 ## Install it
 
-Get the file for your device from the [latest release](../../releases/latest). The iPhone version is a web page and needs no file.
+For Windows, Mac and Android, get the file from the [latest release](../../releases/latest).
+
+### iPhone or iPad (iOS 16.4 or newer)
+
+There is no file to download. The app is a web page that you put on your Home Screen.
+
+1. Open <https://sviatoslavpisarev.github.io/c14-lab-study/> in **Safari**.
+2. Tap **Share**. On newer iPhones it is in the **•••** menu beside the address.
+3. Tap **Add to Home Screen**, and then **Add**. Leave **Open as Web App** on.
+4. Open **C-14 Study** from your Home Screen, and always use it from there. Safari and the Home Screen app keep separate progress.
+5. To study without internet, open a chapter, scroll to **Videos offline**, and tap **Save**.
+
+### Before you install a file
 
 The app isn't in any app store and has no paid certificate from Microsoft or Apple. So Windows, Mac and Android warn you the first time. The steps below show what to press. Only do this for a file that you downloaded from this page.
 
@@ -38,17 +50,13 @@ The app isn't in any app store and has no paid certificate from Microsoft or App
 
 To update later, install the new file over the old one. Your progress stays.
 
-### iPhone or iPad
+### Chrome or Edge, without a file
 
-1. Open <https://sviatoslavpisarev.github.io/c14-lab-study/> in **Safari**.
-2. Select the **Share** button, and then **Add to Home Screen**.
-3. Open the app from your Home Screen, and use it from there. Safari and the Home Screen app keep separate progress.
-
-This also works in Chrome and Edge on any computer or Android phone. Look for **Install** in the browser's menu.
+The web page also installs from Chrome and Edge on any computer or Android phone. Look for **Install** in the browser's menu.
 
 ### Videos without internet
 
-Lessons, questions and tables always work offline. Videos play from the internet until you save them. To save a chapter's videos, open the chapter and select **Save videos**. The app gets vertical videos on a phone and wide ones on a computer.
+Lessons, questions and tables always work offline. Videos play from the internet until you save them. To save a chapter's videos, open the chapter, scroll to **Videos offline**, and select **Save**. The app gets vertical videos on a phone and wide ones on a computer.
 
 ### Move your progress to another device
 
@@ -74,7 +82,7 @@ Then open http://localhost:4173. Offline use needs the built version, not `npm r
 | `src/` | The app's pages. `src/device.ts` is the only file that knows if it runs in a browser or an installed app |
 | `src-tauri/` | The installed apps. `src-tauri/gen/android` is the Android project |
 | `video/` | Makes the videos from their scripts |
-| `tests/` | Browser tests, and in `tests/installed` the tests for the finished apps |
+| `tests/` | Browser tests, in `tests/installed` the tests for the finished apps, and in `tests/iphone` the test on an iPhone simulator |
 
 ### Change the content
 
@@ -82,7 +90,8 @@ The content is separate from the app's code. Every fact, question and script rec
 
 - `npm run check` checks every question, table, page reference and video file. `npm run build` runs it first.
 - `node tools/check-content.mjs --booklet FOLDER` also looks up each number on its cited page. The folder holds the booklet's text, one file per PDF page (`p001.txt` and so on). Keep it outside this project.
-- `npx playwright install chromium webkit`, then `npm test`, uses the app at phone and computer sizes. Set `WEBKIT=1` to include the iPhone tests.
+- `npx playwright install chromium webkit`, then `npm test`, uses the app at phone and computer sizes. Set `WEBKIT=1` to include the tests in Safari's engine.
+- `node tests/iphone/run.mjs`, on a Mac with Xcode and [XcodeGen](https://github.com/yonaskolb/XcodeGen), uses the app with real taps on an iPhone simulator: in Safari, from the Home Screen and without a connection.
 
 ### Rebuild the videos
 

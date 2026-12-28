@@ -5,7 +5,7 @@ name: Build the apps
 on:
   workflow_dispatch:
     inputs:
-      apps: { description: 'Which apps', type: choice, options: [all, windows, mac, android, checks only], default: all }
+      apps: { description: 'Which apps', type: choice, options: [all, iphone, windows, mac, android, checks only], default: all }
       site: { description: 'Load videos from another address (for tests only)', type: string, default: '' }
   push:
     tags: ['v*']
@@ -28,6 +28,22 @@ jobs:
       - run: npx playwright install --with-deps chromium webkit
       - run: npm test
         env: { WEBKIT: '1' } # also runs the iPhone tests, in the engine that Safari uses
+
+  # The iPhone version is the website, so there is no file to build. This uses it on a simulator, in Safari and from the Home Screen.
+  iphone:
+    if: github.event_name == 'push' || inputs.apps == 'all' || inputs.apps == 'iphone'
+    runs-on: macos-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with: { node-version: 24, cache: npm }
+      - run: npm ci && npx vite build
+      - run: which xcodegen || brew install -q xcodegen
+      - run: node tests/iphone/run.mjs
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with: { name: shots-iphone, path: shots }
 
   windows:
     if: github.event_name == 'push' || inputs.apps == 'all' || inputs.apps == 'windows'
@@ -145,7 +161,7 @@ jobs:
 
   release:
     if: github.ref_type == 'tag'
-    needs: [checks, windows, mac, android, android-try]
+    needs: [checks, iphone, windows, mac, android, android-try]
     runs-on: ubuntu-latest
     permissions: { contents: write }
     steps:
