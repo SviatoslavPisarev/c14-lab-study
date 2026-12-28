@@ -139,7 +139,17 @@ test('video: swiping shows the next one, turning the phone swaps the version', a
   test.skip(info.project.name === 'computer'); await page.goto('/#watch-4-2');
   await page.locator('.slides').evaluate(e => e.scrollBy({ top: innerHeight })); await expect(page.locator('.feedbar p')).toContainText('4.3');
   await page.setViewportSize({ width: 844, height: 390 }); await expect(page.locator('.feedbar p')).toContainText('4.3');
-  await expect(page.locator('.slides section').nth(2).locator('video')).toHaveAttribute('src', /4\.3-landscape\.mp4/);
+  const v = page.locator('.slides section').nth(2).locator('video'), paused = () => v.evaluate((e: HTMLVideoElement) => e.paused); await expect(v).toHaveAttribute('src', /4\.3-landscape\.mp4/); await expect.poll(paused).toBe(false);
+  await page.locator('section:has(video) .controls .round').first().click(); await page.setViewportSize({ width: 390, height: 844 }); await expect(v).toHaveAttribute('src', /4\.3-portrait\.mp4/); await page.waitForTimeout(500); expect(await paused()).toBe(true); // a paused video stays paused
+});
+
+test('video: holding the right side plays at 2x, and letting go plays on', async ({ page }) => {
+  await page.goto('/#watch-4-2'); const v = page.locator('video'), state = () => v.evaluate((e: HTMLVideoElement) => [e.playbackRate, e.paused]);
+  await expect.poll(() => v.evaluate((e: HTMLVideoElement) => e.currentTime)).toBeGreaterThan(0.3); const b = (await v.boundingBox())!, y = b.y + b.height / 2, right = b.x + b.width * 0.8, left = b.x + b.width * 0.2;
+  await page.mouse.move(right, y); await page.mouse.down(); await expect(page.getByText('2x speed')).toBeVisible(); expect(await state()).toEqual([2, false]);
+  await page.mouse.up(); await expect(page.getByText('2x speed')).toHaveCount(0); await page.waitForTimeout(300); expect(await state()).toEqual([1, false]);
+  await page.mouse.move(left, y); await page.mouse.down(); await page.waitForTimeout(600); expect(await state()).toEqual([1, false]); await page.mouse.up(); // the left side does nothing, and then counts as a tap
+  await expect.poll(state).toEqual([1, true]); await page.mouse.click(right, y); await expect.poll(state).toEqual([1, false]); await page.mouse.click(right, y); await expect.poll(state).toEqual([1, true]);
 });
 
 test('progress: survives a restart, exports, imports, resets', async ({ page, context, browser }) => {

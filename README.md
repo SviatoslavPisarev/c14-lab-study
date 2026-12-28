@@ -54,6 +54,10 @@ To update later, install the new file over the old one. Your progress stays.
 
 The web page also installs from Chrome and Edge on any computer or Android phone. Look for **Install** in the browser's menu.
 
+### Watch faster
+
+Hold the right side of a playing video to run it at 2x. Let go to return to normal speed.
+
 ### Videos without internet
 
 Lessons, questions and tables always work offline. Videos play from the internet until you save them. To save a chapter's videos, open the chapter, scroll to **Videos offline**, and select **Save**. The app gets vertical videos on a phone and wide ones on a computer.
