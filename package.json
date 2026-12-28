@@ -2,7 +2,7 @@
   "name": "c14-study-app",
   "private": true,
   "version": "0.1.0",
-  "license": "SEE LICENSE IN LICENSE",
+  "license": "MIT",
   "homepage": "https://sviatoslavpisarev.github.io/c14-lab-study/",
   "type": "module",
   "scripts": {

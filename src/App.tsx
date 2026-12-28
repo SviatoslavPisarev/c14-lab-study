@@ -155,7 +155,7 @@ function ProgressPage() {
     <details><summary>Paste progress as text</summary><label className="field">Copied progress<textarea id="import-text" rows={4} value={paste} onChange={e => setPaste(e.target.value)} /></label><button className="btn quiet" disabled={!paste.trim()} onClick={() => take(paste)}>Import text</button></details>
     <p className="note" role="status">{note}</p>
     <h2>Start over</h2><button className="btn quiet danger" onClick={() => setAsk(true)}>Erase progress on this device</button>
-    <h2>About</h2><p>{course.disclaimer}</p><p>The app is free to use and share, but not to sell.</p><p>Every lesson and question links to its page in <a href={course.source.url} target="_blank" rel="noopener">{course.source.name}</a>. If the app and the booklet differ, follow the booklet.</p>
+    <h2>About</h2><p>{course.disclaimer}</p><p>The app is free and open source, under the MIT License.</p><p>Every lesson and question links to its page in <a href={course.source.url} target="_blank" rel="noopener">{course.source.name}</a>. If the app and the booklet differ, follow the booklet.</p>
     <p>The narration is a computer voice, <a href="https://huggingface.co/hexgrad/Kokoro-82M" target="_blank" rel="noopener">Kokoro</a> (Apache 2.0). The lettering is <a href="https://github.com/jpt/barlow" target="_blank" rel="noopener">Barlow</a> (SIL Open Font License). Some icons are from <a href="https://pictogrammers.com/library/mdi/" target="_blank" rel="noopener">Material Design Icons</a> (Apache 2.0). Diagrams and questions were made for this app.</p>
     <Licenses />
     {share && <ShareDialog onClose={() => setShare(false)} />}

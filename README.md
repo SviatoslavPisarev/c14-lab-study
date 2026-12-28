@@ -145,8 +145,19 @@ The project is ready for one, but Apple only allows installing it with an [Apple
 
 ### License
 
-You may use, copy, change and share this app free of charge, also at work or at school. You may not sell it. The full terms are in [LICENSE](LICENSE): the MIT License, limited by the Commons Clause. The parts made by others keep their own licenses.
+The app's code, lessons, questions, pictures and videos are under the [MIT License](LICENSE).
+
+These parts were made by others and keep their own terms. All of them may be shipped with the app, and [public/licenses.txt](public/licenses.txt) has the full list:
+
+| Part | License |
+|---|---|
+| Barlow fonts | SIL Open Font License 1.1. The fonts may not be sold on their own |
+| Narration voice (Kokoro) and Material Design Icons | Apache License 2.0 |
+| React, Tauri and most code libraries | MIT, Apache 2.0, BSD, ISC and similar |
+| Five small libraries inside the installed apps (`cssparser`, `cssparser-macros`, `dtoa-short`, `option-ext`, `selectors`) | Mozilla Public License 2.0, used unchanged |
+
+FDNY's booklet is not part of this project. It belongs to FDNY, and the app only links to it. The videos have no music.
 
 ### Credits
 
-The narration is [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0), voice `af_heart`. The fonts are [Barlow](https://github.com/jpt/barlow) (SIL Open Font License). Some icons are from [Material Design Icons](https://pictogrammers.com/library/mdi/) (Apache 2.0). All licenses are in [public/licenses.txt](public/licenses.txt), and in the app under **Progress**.
+The narration is [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0), voice `af_heart`. The fonts are [Barlow](https://github.com/jpt/barlow) (SIL Open Font License). Some icons are from [Material Design Icons](https://pictogrammers.com/library/mdi/) (Apache 2.0). The app lists all licenses under **Progress**.
