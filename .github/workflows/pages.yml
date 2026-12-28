@@ -27,3 +27,6 @@ jobs:
         with: { path: dist }
       - id: deployment
         uses: actions/deploy-pages@v4
+      - run: npx playwright install --with-deps chromium webkit
+      - name: Check the live website
+        run: node tests/live.mjs '${{ steps.deployment.outputs.page_url }}'

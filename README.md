@@ -91,6 +91,7 @@ The content is separate from the app's code. Every fact, question and script rec
 - `npm run check` checks every question, table, page reference and video file. `npm run build` runs it first.
 - `node tools/check-content.mjs --booklet FOLDER` also looks up each number on its cited page. The folder holds the booklet's text, one file per PDF page (`p001.txt` and so on). Keep it outside this project.
 - `npx playwright install chromium webkit`, then `npm test`, uses the app at phone and computer sizes. Set `WEBKIT=1` to include the tests in Safari's engine.
+- `node tests/live.mjs ADDRESS`, after `npm run build`, checks the published website: every video, and the app in the engines of Safari and Chrome. The "Publish the web app" workflow runs it after each publication.
 - `node tests/iphone/run.mjs`, on a Mac with Xcode and [XcodeGen](https://github.com/yonaskolb/XcodeGen), uses the app with real taps on an iPhone simulator: in Safari, from the Home Screen and without a connection.
 
 ### Rebuild the videos
