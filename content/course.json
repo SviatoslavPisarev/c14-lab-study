@@ -123,9 +123,5 @@
       "lessons": ["11.1", "11.2"],
       "quiz": "ch11-quiz"
     }
-  ],
-  "notice": {
-    "title": "Review build",
-    "text": " Chapters other than Chapter 4 have no videos yet."
-  }
+  ]
 }

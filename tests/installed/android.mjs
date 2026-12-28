@@ -10,7 +10,11 @@ function screen() {
 }
 // Leaves out what is behind the bar at the bottom, because a tap there would hit the bar.
 async function find(re, { scroll = 0, tries = 12 } = {}) {
-  for (let i = 0; i < tries + scroll; i++) { const all = screen().filter(e => re.test(e.text) && (!bar || (/^(Course|Videos|Tables|Progress)$/.test(e.text) ? e.box[1] >= bar : e.box[3] <= bar))), hit = all.find(e => e.clickable) ?? all[0]; if (hit) return hit; if (i < scroll) adb('shell', 'input', 'swipe', '500', '1500', '500', '700', '300'); await wait(1000); }
+  for (let i = 0; i < tries + scroll; i++) {
+    const seen = screen(), stuck = seen.find(e => /isn't responding|keeps stopping/.test(e.text)); // the emulator's own setup app can hang on a slow machine and cover ours
+    if (stuck) { if (/C-14/.test(stuck.text)) throw new Error(stuck.text); const close = seen.find(e => /^Close app$/.test(e.text)); console.log('closed a message:', stuck.text); if (close) adb('shell', 'input', 'tap', String(close.x), String(close.y)); await wait(1500); continue; }
+    const all = seen.filter(e => re.test(e.text) && (!bar || (/^(Course|Videos|Tables|Progress)$/.test(e.text) ? e.box[1] >= bar : e.box[3] <= bar))), hit = all.find(e => e.clickable) ?? all[0]; if (hit) return hit; if (i < scroll) adb('shell', 'input', 'swipe', '500', '1500', '500', '700', '300'); await wait(1000);
+  }
   shot('not-found'); console.log(screen().map(e => e.text).join('\n')); throw new Error(`not on the screen: ${re}`);
 }
 const tap = async (re, o) => { const e = await find(re, o); adb('shell', 'input', 'tap', String(Math.round(e.x)), String(Math.round(e.y))); await wait(1500); console.log('tapped', e.text.slice(0, 60)); };

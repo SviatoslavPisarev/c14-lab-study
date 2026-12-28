@@ -75,7 +75,6 @@ function Home() {
     <div className="page">
       <p className="note">Built with AI, so it may contain mistakes. Check the <a href={course.source.url} target="_blank" rel="noopener">official FDNY booklet</a>.</p>
       <HomeScreenHint />
-      {course.notice && <p className="callout watch"><strong>{course.notice.title}</strong>{course.notice.text}</p>}
       {missed > 0 && <a className="card missed" href="#missed"><div><h3>{missed} missed {missed === 1 ? 'question' : 'questions'}</h3><p>Try {missed === 1 ? 'it' : 'them'} again. A right answer clears it from the list.</p></div><Icon name="right" /></a>}
       <h2>Chapters</h2>
       {chapters.map(c => { const f = percent(chapterFraction(p, c)); return <a key={c.id} className="card chapter" href={`#${c.id}`}><span className="num">{c.number}</span><div><h3>{c.title}</h3><p>{c.summary}</p><Bar value={f} label={`Chapter ${c.number}`} /><p className="small">{f === 100 ? 'Complete' : `${f}% done`}, {c.lessons.length} lessons and a quiz</p></div><Icon name="right" /></a>; })}
