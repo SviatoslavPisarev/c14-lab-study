@@ -2,7 +2,7 @@
  "id": "1.5",
  "title": "Somebody has to be here",
  "era": "all",
- "duration": 39.98,
+ "duration": 47.169999999999995,
  "scenes": [
   {
    "id": "hook",
@@ -191,66 +191,107 @@
    "end": 22.706999999999994
   },
   {
-   "id": "day",
+   "id": "late",
    "pages": [
+    10,
     11
    ],
    "start": 22.706999999999994,
    "lines": [
     {
      "start": 22.934999999999995,
-     "end": 27.144999999999996,
+     "end": 29.744999999999994,
      "phrases": [
       {
-       "cap": "A lab that runs 24 hours",
-       "say": "A lab that runs twenty-four hours",
+       "cap": "Say you leave at 5,",
+       "say": "Say you leave at five,",
        "start": 22.934999999999995,
-       "end": 25.241249999999994
+       "end": 24.237958333333328
       },
       {
-       "cap": "may need at least 3 holders for the floor.",
-       "say": "may need at least three holders for the floor.",
-       "start": 25.241249999999994,
-       "end": 27.144999999999996
+       "cap": "and one lab keeps running until 9.",
+       "say": "and one lab keeps running until nine.",
+       "start": 24.237958333333328,
+       "end": 26.779583333333328
+      },
+      {
+       "cap": "Then another holder has to be there,",
+       "say": "Then another holder has to be there,",
+       "start": 26.779583333333328,
+       "end": 28.611749999999994
+      },
+      {
+       "cap": "or the work stops.",
+       "say": "or the work stops.",
+       "start": 28.611749999999994,
+       "end": 29.744999999999994
       }
      ]
     }
    ],
-   "end": 27.296999999999993
+   "end": 29.89699999999999
+  },
+  {
+   "id": "day",
+   "pages": [
+    11
+   ],
+   "start": 29.89699999999999,
+   "lines": [
+    {
+     "start": 30.124999999999993,
+     "end": 34.334999999999994,
+     "phrases": [
+      {
+       "cap": "A lab that runs 24 hours",
+       "say": "A lab that runs twenty-four hours",
+       "start": 30.124999999999993,
+       "end": 32.43124999999999
+      },
+      {
+       "cap": "may need at least 3 holders for the floor.",
+       "say": "may need at least three holders for the floor.",
+       "start": 32.43124999999999,
+       "end": 34.334999999999994
+      }
+     ]
+    }
+   ],
+   "end": 34.486999999999995
   },
   {
    "id": "papers",
    "pages": [
     11
    ],
-   "start": 27.296999999999993,
+   "start": 34.486999999999995,
    "lines": [
     {
-     "start": 27.524999999999995,
-     "end": 32.519999999999996,
+     "start": 34.714999999999996,
+     "end": 39.709999999999994,
      "phrases": [
       {
        "cap": "Keep the permits,",
        "say": "Keep the permits,",
-       "start": 27.524999999999995,
-       "end": 28.398999999999994
+       "start": 34.714999999999996,
+       "end": 35.589
       },
       {
        "cap": "and the certificates,",
        "say": "and the certificates,",
-       "start": 28.398999999999994,
-       "end": 29.665541666666662
+       "start": 35.589,
+       "end": 36.85554166666666
       },
       {
        "cap": "on site and ready for a Fire Department inspection.",
        "say": "on site and ready for a Fire Department inspection.",
-       "start": 29.665541666666662,
-       "end": 32.519999999999996
+       "start": 36.85554166666666,
+       "end": 39.709999999999994
       }
      ]
     }
    ],
-   "end": 32.672
+   "end": 39.861999999999995
   },
   {
    "id": "remember",
@@ -258,58 +299,58 @@
     10,
     11
    ],
-   "start": 32.672,
+   "start": 39.861999999999995,
    "lines": [
     {
-     "start": 32.9,
-     "end": 37.15,
+     "start": 40.089999999999996,
+     "end": 44.339999999999996,
      "phrases": [
       {
        "cap": "Remember:",
        "say": "Remember:",
-       "start": 32.9,
-       "end": 33.67
+       "start": 40.089999999999996,
+       "end": 40.86
       },
       {
        "cap": "if a lab is operating,",
        "say": "if a lab is operating,",
-       "start": 33.67,
-       "end": 35.109541666666665
+       "start": 40.86,
+       "end": 42.29954166666666
       },
       {
        "cap": "a C-14 holder is on that floor.",
        "say": "a C-14 holder is on that floor.",
-       "start": 35.109541666666665,
-       "end": 37.15
+       "start": 42.29954166666666,
+       "end": 44.339999999999996
       }
      ]
     },
     {
-     "start": 37.35,
-     "end": 38.68,
+     "start": 44.54,
+     "end": 45.87,
      "phrases": [
       {
        "cap": "Day,",
        "say": "Day,",
-       "start": 37.35,
-       "end": 37.62
+       "start": 44.54,
+       "end": 44.81
       },
       {
        "cap": "night,",
        "say": "night,",
-       "start": 37.62,
-       "end": 37.98
+       "start": 44.81,
+       "end": 45.17
       },
       {
        "cap": "or weekend.",
        "say": "or weekend.",
-       "start": 37.98,
-       "end": 38.68
+       "start": 45.17,
+       "end": 45.87
       }
      ]
     }
    ],
-   "end": 39.98
+   "end": 47.169999999999995
   }
  ]
 }

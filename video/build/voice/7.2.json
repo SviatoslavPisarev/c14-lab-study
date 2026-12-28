@@ -2,7 +2,7 @@
  "id": "7.2",
  "title": "The wrong extinguisher makes it worse",
  "era": "all",
- "duration": 42.93,
+ "duration": 48.970000000000006,
  "scenes": [
   {
    "id": "hook",
@@ -129,7 +129,7 @@
    "end": 27.587
   },
   {
-   "id": "lab",
+   "id": "ox",
    "pages": [
     57
    ],
@@ -137,86 +137,114 @@
    "lines": [
     {
      "start": 27.815,
-     "end": 30.525000000000002,
+     "end": 33.475,
      "phrases": [
       {
-       "cap": "Every lab needs at least a 20-B extinguisher.",
-       "say": "Every lab needs at least a twenty B extinguisher.",
+       "cap": "An oxidizer brings its own oxygen,",
+       "say": "An oxidizer brings its own oxygen,",
        "start": 27.815,
-       "end": 30.525000000000002
+       "end": 30.17941666666667
+      },
+      {
+       "cap": "so CO₂ and dry chemical probably won't work.",
+       "say": "so C O two and dry chemical probably won't work.",
+       "start": 30.17941666666667,
+       "end": 33.475
       }
      ]
     }
    ],
-   "end": 30.677
+   "end": 33.627
+  },
+  {
+   "id": "lab",
+   "pages": [
+    57
+   ],
+   "start": 33.627,
+   "lines": [
+    {
+     "start": 33.855000000000004,
+     "end": 36.565000000000005,
+     "phrases": [
+      {
+       "cap": "Every lab needs at least a 20-B extinguisher.",
+       "say": "Every lab needs at least a twenty B extinguisher.",
+       "start": 33.855000000000004,
+       "end": 36.565000000000005
+      }
+     ]
+    }
+   ],
+   "end": 36.717000000000006
   },
   {
    "id": "slash",
    "pages": [
     58
    ],
-   "start": 30.677,
+   "start": 36.717000000000006,
    "lines": [
     {
-     "start": 30.905,
-     "end": 35.255,
+     "start": 36.94500000000001,
+     "end": 41.29500000000001,
      "phrases": [
       {
        "cap": "Check the pictures on the label.",
        "say": "Check the pictures on the label.",
-       "start": 30.905,
-       "end": 32.86179166666667
+       "start": 36.94500000000001,
+       "end": 38.901791666666675
       },
       {
        "cap": "A slash means don't use it on that kind of fire.",
        "say": "A slash means don't use it on that kind of fire.",
-       "start": 32.86179166666667,
-       "end": 35.255
+       "start": 38.901791666666675,
+       "end": 41.29500000000001
       }
      ]
     }
    ],
-   "end": 35.407000000000004
+   "end": 41.44700000000001
   },
   {
    "id": "remember",
    "pages": [
     57
    ],
-   "start": 35.407000000000004,
+   "start": 41.44700000000001,
    "lines": [
     {
-     "start": 35.635000000000005,
-     "end": 37.365,
+     "start": 41.67500000000001,
+     "end": 43.40500000000001,
      "phrases": [
       {
        "cap": "Remember to ask: what's burning?",
        "say": "Remember to ask: what's burning?",
-       "start": 35.635000000000005,
-       "end": 37.365
+       "start": 41.67500000000001,
+       "end": 43.40500000000001
       }
      ]
     },
     {
-     "start": 37.565000000000005,
-     "end": 41.63,
+     "start": 43.60500000000001,
+     "end": 47.67000000000001,
      "phrases": [
       {
        "cap": "No water on B, C or D,",
        "say": "No water on B, C or D,",
-       "start": 37.565000000000005,
-       "end": 39.86325000000001
+       "start": 43.60500000000001,
+       "end": 45.903250000000014
       },
       {
        "cap": "and metals need their own extinguisher.",
        "say": "and metals need their own extinguisher.",
-       "start": 39.86325000000001,
-       "end": 41.63
+       "start": 45.903250000000014,
+       "end": 47.67000000000001
       }
      ]
     }
    ],
-   "end": 42.93
+   "end": 48.970000000000006
   }
  ]
 }

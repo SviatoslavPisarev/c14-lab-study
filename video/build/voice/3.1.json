@@ -2,7 +2,7 @@
  "id": "3.1",
  "title": "The paper on the wall",
  "era": "all",
- "duration": 43.43,
+ "duration": 47.375,
  "scenes": [
   {
    "id": "hook",
@@ -74,210 +74,245 @@
    "end": 13.932000000000002
   },
   {
-   "id": "year",
+   "id": "place",
    "pages": [
+    1,
     24
    ],
    "start": 13.932000000000002,
    "lines": [
     {
      "start": 14.160000000000002,
-     "end": 16.03,
+     "end": 15.735000000000001,
      "phrases": [
       {
-       "cap": "A permit lasts only 12 months.",
-       "say": "A permit lasts only twelve months.",
+       "cap": "The permit belongs to the place.",
+       "say": "The permit belongs to the place.",
        "start": 14.160000000000002,
-       "end": 16.03
+       "end": 15.735000000000001
       }
      ]
     },
     {
-     "start": 16.23,
-     "end": 18.605,
+     "start": 15.935,
+     "end": 17.725,
      "phrases": [
       {
-       "cap": "And every renewal",
-       "say": "And every renewal",
-       "start": 16.23,
-       "end": 17.456166666666668
-      },
-      {
-       "cap": "needs a new inspection.",
-       "say": "needs a new inspection.",
-       "start": 17.456166666666668,
-       "end": 18.605
+       "cap": "Your C-14 belongs to you.",
+       "say": "Your C-14 belongs to you.",
+       "start": 15.935,
+       "end": 17.725
       }
      ]
     }
    ],
-   "end": 18.756999999999998
+   "end": 17.877
+  },
+  {
+   "id": "year",
+   "pages": [
+    24
+   ],
+   "start": 17.877,
+   "lines": [
+    {
+     "start": 18.105,
+     "end": 19.975,
+     "phrases": [
+      {
+       "cap": "A permit lasts only 12 months.",
+       "say": "A permit lasts only twelve months.",
+       "start": 18.105,
+       "end": 19.975
+      }
+     ]
+    },
+    {
+     "start": 20.175,
+     "end": 22.55,
+     "phrases": [
+      {
+       "cap": "And every renewal",
+       "say": "And every renewal",
+       "start": 20.175,
+       "end": 21.40116666666667
+      },
+      {
+       "cap": "needs a new inspection.",
+       "say": "needs a new inspection.",
+       "start": 21.40116666666667,
+       "end": 22.55
+      }
+     ]
+    }
+   ],
+   "end": 22.701999999999998
   },
   {
    "id": "transfer",
    "pages": [
     24
    ],
-   "start": 18.756999999999998,
+   "start": 22.701999999999998,
    "lines": [
     {
-     "start": 18.985,
-     "end": 20.294999999999998,
+     "start": 22.93,
+     "end": 24.24,
      "phrases": [
       {
        "cap": "And it can't be transferred.",
        "say": "And it can't be transferred.",
-       "start": 18.985,
-       "end": 20.294999999999998
+       "start": 22.93,
+       "end": 24.24
       }
      ]
     },
     {
-     "start": 20.494999999999997,
-     "end": 25.485,
+     "start": 24.439999999999998,
+     "end": 29.43,
      "phrases": [
       {
        "cap": "New owner or tenant,",
        "say": "New owner or tenant,",
-       "start": 20.494999999999997,
-       "end": 22.025666666666663
+       "start": 24.439999999999998,
+       "end": 25.970666666666663
       },
       {
        "cap": "new occupancy,",
        "say": "new occupancy,",
-       "start": 22.025666666666663,
-       "end": 23.028666666666663
+       "start": 25.970666666666663,
+       "end": 26.973666666666663
       },
       {
        "cap": "or new operation: you need a new permit.",
        "say": "or new operation: you need a new permit.",
-       "start": 23.028666666666663,
-       "end": 25.485
+       "start": 26.973666666666663,
+       "end": 29.43
       }
      ]
     }
    ],
-   "end": 25.636999999999997
+   "end": 29.581999999999997
   },
   {
    "id": "show",
    "pages": [
     24
    ],
-   "start": 25.636999999999997,
+   "start": 29.581999999999997,
    "lines": [
     {
-     "start": 25.865,
-     "end": 31.589999999999996,
+     "start": 29.81,
+     "end": 35.535,
      "phrases": [
       {
        "cap": "Post it where people can see it.",
        "say": "Post it where people can see it.",
-       "start": 25.865,
-       "end": 27.88283333333333
+       "start": 29.81,
+       "end": 31.82783333333333
       },
       {
        "cap": "A legible copy is fine,",
        "say": "A legible copy is fine,",
-       "start": 27.88283333333333,
-       "end": 29.585
+       "start": 31.82783333333333,
+       "end": 33.53
       },
       {
        "cap": "and making sure it's there is your job.",
        "say": "and making sure it's there is your job.",
-       "start": 29.585,
-       "end": 31.589999999999996
+       "start": 33.53,
+       "end": 35.535
       }
      ]
     }
    ],
-   "end": 31.741999999999994
+   "end": 35.687
   },
   {
    "id": "who",
    "pages": [
     25
    ],
-   "start": 31.741999999999994,
+   "start": 35.687,
    "lines": [
     {
-     "start": 31.969999999999995,
-     "end": 37.105,
+     "start": 35.915,
+     "end": 41.05,
      "phrases": [
       {
        "cap": "If it's missing,",
        "say": "If it's missing,",
-       "start": 31.969999999999995,
-       "end": 33.080749999999995
+       "start": 35.915,
+       "end": 37.02575
       },
       {
        "cap": "the owner,",
        "say": "the owner,",
-       "start": 33.080749999999995,
-       "end": 33.735749999999996
+       "start": 37.02575,
+       "end": 37.680749999999996
       },
       {
        "cap": "the tenant,",
        "say": "the tenant,",
-       "start": 33.735749999999996,
-       "end": 34.57075
+       "start": 37.680749999999996,
+       "end": 38.51575
       },
       {
        "cap": "and the C-14 holder can all be penalized.",
        "say": "and the C-14 holder can all be penalized.",
-       "start": 34.57075,
-       "end": 37.105
+       "start": 38.51575,
+       "end": 41.05
       }
      ]
     }
    ],
-   "end": 37.257
+   "end": 41.202
   },
   {
    "id": "remember",
    "pages": [
     24
    ],
-   "start": 37.257,
+   "start": 41.202,
    "lines": [
     {
-     "start": 37.485,
-     "end": 38.88,
+     "start": 41.43,
+     "end": 42.825,
      "phrases": [
       {
        "cap": "Remember the permit rules.",
        "say": "Remember the permit rules.",
-       "start": 37.485,
-       "end": 38.88
+       "start": 41.43,
+       "end": 42.825
       }
      ]
     },
     {
-     "start": 39.080000000000005,
-     "end": 42.13,
+     "start": 43.025000000000006,
+     "end": 46.075,
      "phrases": [
       {
        "cap": "Twelve months,",
        "say": "Twelve months,",
-       "start": 39.080000000000005,
-       "end": 39.92250000000001
+       "start": 43.025000000000006,
+       "end": 43.86750000000001
       },
       {
        "cap": "never transferable,",
        "say": "never transferable,",
-       "start": 39.92250000000001,
-       "end": 41.160833333333336
+       "start": 43.86750000000001,
+       "end": 45.10583333333334
       },
       {
        "cap": "always on display.",
        "say": "always on display.",
-       "start": 41.160833333333336,
-       "end": 42.13
+       "start": 45.10583333333334,
+       "end": 46.075
       }
      ]
     }
    ],
-   "end": 43.43
+   "end": 47.375
   }
  ]
 }

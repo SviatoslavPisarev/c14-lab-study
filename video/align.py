@@ -17,6 +17,7 @@ WORDS = {  # pronunciations missing from the built-in dictionary
     'uncleaned': 'AH N K L IY N D', 'noncombustible': 'N AA N K AH M B AH S T AH B AH L', 'combustible': 'K AH M B AH S T AH B AH L',
     'picric': 'P IH K R IH K', 'flammables': 'F L AE M AH B AH L Z', 'standpipe': 'S T AE N D P AY P', 'formers': 'F AO R M ER Z',
     'fdny': 'EH F D IY EH N W AY', "booklet's": 'B UH K L AH T S',
+    'notarized': 'N OW T ER AY Z D',
     'picrates': 'P IH K R EY T S', 'reactives': 'R IY AE K T IH V Z', 'footnotes': 'F UH T N OW T S',
 }
 write = '--write' in sys.argv

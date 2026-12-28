@@ -2,7 +2,7 @@
  "id": "10.3",
  "title": "Never let it fall",
  "era": "all",
- "duration": 42.300000000000004,
+ "duration": 48.98000000000001,
  "scenes": [
   {
    "id": "hook",
@@ -61,66 +61,106 @@
    "end": 9.627000000000002
   },
   {
-   "id": "flat",
+   "id": "drop",
    "pages": [
-    74
+    75
    ],
    "start": 9.627000000000002,
    "lines": [
     {
      "start": 9.855000000000002,
-     "end": 16.800000000000004,
+     "end": 12.510000000000002,
      "phrases": [
       {
-       "cap": "Only tiny ones may lie flat, like a lecture bottle.",
-       "say": "Only tiny ones may lie flat, like a lecture bottle.",
+       "cap": "Keep them off ledges and open platforms too.",
+       "say": "Keep them off ledges and open platforms too.",
        "start": 9.855000000000002,
-       "end": 13.490750000000002
+       "end": 12.510000000000002
+      }
+     ]
+    },
+    {
+     "start": 12.71,
+     "end": 16.155,
+     "phrases": [
+      {
+       "cap": "A cylinder must never be able to drop",
+       "say": "A cylinder must never be able to drop",
+       "start": 12.71,
+       "end": 14.944791666666667
       },
       {
-       "cap": "They have to be smaller than 0.174 cubic feet.",
-       "say": "They have to be smaller than point one seven four cubic feet.",
-       "start": 13.490750000000002,
-       "end": 16.800000000000004
+       "cap": "more than half its own height.",
+       "say": "more than half its own height.",
+       "start": 14.944791666666667,
+       "end": 16.155
       }
      ]
     }
    ],
-   "end": 16.952
+   "end": 16.307
+  },
+  {
+   "id": "flat",
+   "pages": [
+    74
+   ],
+   "start": 16.307,
+   "lines": [
+    {
+     "start": 16.535,
+     "end": 23.48,
+     "phrases": [
+      {
+       "cap": "Only tiny ones may lie flat, like a lecture bottle.",
+       "say": "Only tiny ones may lie flat, like a lecture bottle.",
+       "start": 16.535,
+       "end": 20.170749999999998
+      },
+      {
+       "cap": "They have to be smaller than 0.174 cubic feet.",
+       "say": "They have to be smaller than point one seven four cubic feet.",
+       "start": 20.170749999999998,
+       "end": 23.48
+      }
+     ]
+    }
+   ],
+   "end": 23.631999999999998
   },
   {
    "id": "oil",
    "pages": [
     75
    ],
-   "start": 16.952,
+   "start": 23.631999999999998,
    "lines": [
     {
-     "start": 17.180000000000003,
-     "end": 20.85,
+     "start": 23.86,
+     "end": 27.53,
      "phrases": [
       {
        "cap": "Keep oxygen",
        "say": "Keep oxygen",
-       "start": 17.180000000000003,
-       "end": 17.95
+       "start": 23.86,
+       "end": 24.63
       },
       {
        "cap": "away from oil and grease.",
        "say": "away from oil and grease.",
-       "start": 17.95,
-       "end": 19.77166666666667
+       "start": 24.63,
+       "end": 26.451666666666668
       },
       {
        "cap": "They must never touch.",
        "say": "They must never touch.",
-       "start": 19.77166666666667,
-       "end": 20.85
+       "start": 26.451666666666668,
+       "end": 27.53
       }
      ]
     }
    ],
-   "end": 21.002
+   "end": 27.682
   },
   {
    "id": "ten",
@@ -128,28 +168,28 @@
     74,
     75
    ],
-   "start": 21.002,
+   "start": 27.682,
    "lines": [
     {
-     "start": 21.23,
-     "end": 27.89,
+     "start": 27.91,
+     "end": 34.57,
      "phrases": [
       {
        "cap": "Keep combustible waste at least 10 feet away,",
        "say": "Keep combustible waste at least ten feet away,",
-       "start": 21.23,
-       "end": 24.304541666666665
+       "start": 27.91,
+       "end": 30.984541666666665
       },
       {
        "cap": "and never let a cylinder get hotter than 125°F.",
        "say": "and never let a cylinder get hotter than one hundred twenty-five degrees.",
-       "start": 24.304541666666665,
-       "end": 27.89
+       "start": 30.984541666666665,
+       "end": 34.57
       }
      ]
     }
    ],
-   "end": 28.041999999999998
+   "end": 34.722
   },
   {
    "id": "hall",
@@ -157,28 +197,28 @@
     74,
     75
    ],
-   "start": 28.041999999999998,
+   "start": 34.722,
    "lines": [
     {
-     "start": 28.27,
-     "end": 32.845,
+     "start": 34.95,
+     "end": 39.525000000000006,
      "phrases": [
       {
        "cap": "And don't store one in a corridor,",
        "say": "And don't store one in a corridor,",
-       "start": 28.27,
-       "end": 30.30270833333333
+       "start": 34.95,
+       "end": 36.982708333333335
       },
       {
        "cap": "unless the Fire Department has approved it first.",
        "say": "unless the Fire Department has approved it first.",
-       "start": 30.30270833333333,
-       "end": 32.845
+       "start": 36.982708333333335,
+       "end": 39.525000000000006
       }
      ]
     }
    ],
-   "end": 32.997
+   "end": 39.67700000000001
   },
   {
    "id": "remember",
@@ -186,46 +226,46 @@
     74,
     75
    ],
-   "start": 32.997,
+   "start": 39.67700000000001,
    "lines": [
     {
-     "start": 33.225,
-     "end": 34.940000000000005,
+     "start": 39.90500000000001,
+     "end": 41.62000000000001,
      "phrases": [
       {
        "cap": "Remember: upright and secured.",
        "say": "Remember: upright and secured.",
-       "start": 33.225,
-       "end": 34.940000000000005
+       "start": 39.90500000000001,
+       "end": 41.62000000000001
       }
      ]
     },
     {
-     "start": 35.14000000000001,
-     "end": 41.00000000000001,
+     "start": 41.820000000000014,
+     "end": 47.680000000000014,
      "phrases": [
       {
        "cap": "10 feet from combustible waste,",
        "say": "Ten feet from combustible waste,",
-       "start": 35.14000000000001,
-       "end": 37.31037500000001
+       "start": 41.820000000000014,
+       "end": 43.990375000000014
       },
       {
        "cap": "125°F at most,",
        "say": "one hundred twenty-five degrees at most,",
-       "start": 37.31037500000001,
-       "end": 39.49033333333334
+       "start": 43.990375000000014,
+       "end": 46.170333333333346
       },
       {
        "cap": "and no oil near oxygen.",
        "say": "and no oil near oxygen.",
-       "start": 39.49033333333334,
-       "end": 41.00000000000001
+       "start": 46.170333333333346,
+       "end": 47.680000000000014
       }
      ]
     }
    ],
-   "end": 42.300000000000004
+   "end": 48.98000000000001
   }
  ]
 }

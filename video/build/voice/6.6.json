@@ -2,7 +2,7 @@
  "id": "6.6",
  "title": "Your waste still counts",
  "era": "all",
- "duration": 39.855000000000004,
+ "duration": 47.75000000000001,
  "scenes": [
   {
    "id": "hook",
@@ -164,51 +164,86 @@
    "end": 32.402
   },
   {
-   "id": "remember",
+   "id": "example",
    "pages": [
-    54,
-    55
+    51,
+    54
    ],
    "start": 32.402,
    "lines": [
     {
      "start": 32.63,
-     "end": 34.06,
+     "end": 40.145,
      "phrases": [
       {
-       "cap": "Remember: waste counts.",
-       "say": "Remember: waste counts.",
+       "cap": "Say your waste is ethanol and acetone.",
+       "say": "Say your waste is ethanol and acetone.",
        "start": 32.63,
-       "end": 34.06
-      }
-     ]
-    },
-    {
-     "start": 34.260000000000005,
-     "end": 38.55500000000001,
-     "phrases": [
-      {
-       "cap": "Plan for it before you start,",
-       "say": "Plan for it before you start,",
-       "start": 34.260000000000005,
-       "end": 35.96233333333334
+       "end": 35.41425
       },
       {
-       "cap": "don't mix it without a check,",
-       "say": "don't mix it without a check,",
-       "start": 35.96233333333334,
-       "end": 37.42429166666667
+       "cap": "In glass, that's 1 quart at most.",
+       "say": "In glass, that's one quart at most.",
+       "start": 35.41425,
+       "end": 37.735708333333335
       },
       {
-       "cap": "and add it to your total.",
-       "say": "and add it to your total.",
-       "start": 37.42429166666667,
-       "end": 38.55500000000001
+       "cap": "In a safety can, it's up to 5 gallons.",
+       "say": "In a safety can, it's up to five gallons.",
+       "start": 37.735708333333335,
+       "end": 40.145
       }
      ]
     }
    ],
-   "end": 39.855000000000004
+   "end": 40.297000000000004
+  },
+  {
+   "id": "remember",
+   "pages": [
+    54,
+    55
+   ],
+   "start": 40.297000000000004,
+   "lines": [
+    {
+     "start": 40.525000000000006,
+     "end": 41.955000000000005,
+     "phrases": [
+      {
+       "cap": "Remember: waste counts.",
+       "say": "Remember: waste counts.",
+       "start": 40.525000000000006,
+       "end": 41.955000000000005
+      }
+     ]
+    },
+    {
+     "start": 42.15500000000001,
+     "end": 46.45000000000001,
+     "phrases": [
+      {
+       "cap": "Plan for it before you start,",
+       "say": "Plan for it before you start,",
+       "start": 42.15500000000001,
+       "end": 43.857333333333344
+      },
+      {
+       "cap": "don't mix it without a check,",
+       "say": "don't mix it without a check,",
+       "start": 43.857333333333344,
+       "end": 45.31929166666667
+      },
+      {
+       "cap": "and add it to your total.",
+       "say": "and add it to your total.",
+       "start": 45.31929166666667,
+       "end": 46.45000000000001
+      }
+     ]
+    }
+   ],
+   "end": 47.75000000000001
   }
  ]
 }

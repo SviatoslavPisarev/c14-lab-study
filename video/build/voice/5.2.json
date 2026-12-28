@@ -2,7 +2,7 @@
  "id": "5.2",
  "title": "Know a hazard by its color",
  "era": "all",
- "duration": 44.345,
+ "duration": 49.07,
  "scenes": [
   {
    "id": "hook",
@@ -165,38 +165,67 @@
    "end": 23.626999999999995
   },
   {
-   "id": "last",
+   "id": "apart",
    "pages": [
-    38
+    29,
+    37
    ],
    "start": 23.626999999999995,
    "lines": [
     {
      "start": 23.854999999999997,
-     "end": 29.654999999999998,
+     "end": 28.199999999999996,
      "phrases": [
       {
-       "cap": "6 is toxic.",
-       "say": "Six is toxic.",
+       "cap": "Keep it away from anything red.",
+       "say": "Keep it away from anything red.",
        "start": 23.854999999999997,
-       "end": 25.296666666666663
+       "end": 25.94745833333333
       },
       {
-       "cap": "7 is radioactive.",
-       "say": "Seven is radioactive.",
-       "start": 25.296666666666663,
-       "end": 27.025
-      },
-      {
-       "cap": "And 8 is corrosive, acids and bases.",
-       "say": "And eight is corrosive, acids and bases.",
-       "start": 27.025,
-       "end": 29.654999999999998
+       "cap": "An oxidizer makes a fire burn harder.",
+       "say": "An oxidizer makes a fire burn harder.",
+       "start": 25.94745833333333,
+       "end": 28.199999999999996
       }
      ]
     }
    ],
-   "end": 29.806999999999995
+   "end": 28.351999999999993
+  },
+  {
+   "id": "last",
+   "pages": [
+    38
+   ],
+   "start": 28.351999999999993,
+   "lines": [
+    {
+     "start": 28.579999999999995,
+     "end": 34.379999999999995,
+     "phrases": [
+      {
+       "cap": "6 is toxic.",
+       "say": "Six is toxic.",
+       "start": 28.579999999999995,
+       "end": 30.02166666666666
+      },
+      {
+       "cap": "7 is radioactive.",
+       "say": "Seven is radioactive.",
+       "start": 30.02166666666666,
+       "end": 31.749999999999993
+      },
+      {
+       "cap": "And 8 is corrosive, acids and bases.",
+       "say": "And eight is corrosive, acids and bases.",
+       "start": 31.749999999999993,
+       "end": 34.379999999999995
+      }
+     ]
+    }
+   ],
+   "end": 34.532
   },
   {
    "id": "trap",
@@ -204,34 +233,34 @@
     20,
     37
    ],
-   "start": 29.806999999999995,
+   "start": 34.532,
    "lines": [
     {
-     "start": 30.034999999999997,
-     "end": 37.114999999999995,
+     "start": 34.76,
+     "end": 41.839999999999996,
      "phrases": [
       {
        "cap": "Careful. The number is a class, not a danger rating.",
        "say": "Careful. The number is a class, not a danger rating.",
-       "start": 30.034999999999997,
-       "end": 33.48529166666666
+       "start": 34.76,
+       "end": 38.21029166666666
       },
       {
        "cap": "Class 3 means flammable liquid.",
        "say": "Class three means flammable liquid.",
-       "start": 33.48529166666666,
-       "end": 35.879999999999995
+       "start": 38.21029166666666,
+       "end": 40.605
       },
       {
        "cap": "It doesn't mean level 3.",
        "say": "It doesn't mean level three.",
-       "start": 35.879999999999995,
-       "end": 37.114999999999995
+       "start": 40.605,
+       "end": 41.839999999999996
       }
      ]
     }
    ],
-   "end": 37.266999999999996
+   "end": 41.992
   },
   {
    "id": "remember",
@@ -239,46 +268,46 @@
     37,
     38
    ],
-   "start": 37.266999999999996,
+   "start": 41.992,
    "lines": [
     {
-     "start": 37.495,
-     "end": 39.44,
+     "start": 42.22,
+     "end": 44.165,
      "phrases": [
       {
        "cap": "Remember: color first, then the number.",
        "say": "Remember: color first, then the number.",
-       "start": 37.495,
-       "end": 39.44
+       "start": 42.22,
+       "end": 44.165
       }
      ]
     },
     {
-     "start": 39.64,
-     "end": 43.045,
+     "start": 44.365,
+     "end": 47.77,
      "phrases": [
       {
        "cap": "Red burns,",
        "say": "Red burns,",
-       "start": 39.64,
-       "end": 40.51891666666667
+       "start": 44.365,
+       "end": 45.24391666666667
       },
       {
        "cap": "blue has to stay dry,",
        "say": "blue has to stay dry,",
-       "start": 40.51891666666667,
-       "end": 41.92183333333333
+       "start": 45.24391666666667,
+       "end": 46.64683333333333
       },
       {
        "cap": "yellow feeds a fire.",
        "say": "yellow feeds a fire.",
-       "start": 41.92183333333333,
-       "end": 43.045
+       "start": 46.64683333333333,
+       "end": 47.77
       }
      ]
     }
    ],
-   "end": 44.345
+   "end": 49.07
   }
  ]
 }

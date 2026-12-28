@@ -2,7 +2,7 @@
  "id": "5.5",
  "title": "Would this shower save you?",
  "era": "all",
- "duration": 43.125,
+ "duration": 47.30500000000001,
  "scenes": [
   {
    "id": "hook",
@@ -101,44 +101,72 @@
    "end": 16.921999999999997
   },
   {
-   "id": "oven",
+   "id": "clear",
    "pages": [
-    43
+    44
    ],
    "start": 16.921999999999997,
    "lines": [
     {
      "start": 17.15,
-     "end": 23.419999999999998,
+     "end": 20.95,
      "phrases": [
       {
-       "cap": "Better yet, prevent the accident in the first place.",
-       "say": "Better yet, prevent the accident in the first place.",
+       "cap": "And nothing may block it.",
+       "say": "And nothing may block it.",
        "start": 17.15,
-       "end": 20.274625
+       "end": 18.746416666666665
       },
       {
-       "cap": "Never heat a flammable liquid in an ordinary lab oven.",
-       "say": "Never heat a flammable liquid in an ordinary lab oven.",
-       "start": 20.274625,
-       "end": 23.419999999999998
-      }
-     ]
-    },
-    {
-     "start": 23.619999999999997,
-     "end": 25.99,
-     "phrases": [
-      {
-       "cap": "The vapor can build up and explode inside.",
-       "say": "The vapor can build up and explode inside.",
-       "start": 23.619999999999997,
-       "end": 25.99
+       "cap": "The person who needs it may not be able to see.",
+       "say": "The person who needs it may not be able to see.",
+       "start": 18.746416666666665,
+       "end": 20.95
       }
      ]
     }
    ],
-   "end": 26.141999999999996
+   "end": 21.101999999999997
+  },
+  {
+   "id": "oven",
+   "pages": [
+    43
+   ],
+   "start": 21.101999999999997,
+   "lines": [
+    {
+     "start": 21.33,
+     "end": 27.599999999999998,
+     "phrases": [
+      {
+       "cap": "Better yet, prevent the accident in the first place.",
+       "say": "Better yet, prevent the accident in the first place.",
+       "start": 21.33,
+       "end": 24.454625
+      },
+      {
+       "cap": "Never heat a flammable liquid in an ordinary lab oven.",
+       "say": "Never heat a flammable liquid in an ordinary lab oven.",
+       "start": 24.454625,
+       "end": 27.599999999999998
+      }
+     ]
+    },
+    {
+     "start": 27.799999999999997,
+     "end": 30.169999999999998,
+     "phrases": [
+      {
+       "cap": "The vapor can build up and explode inside.",
+       "say": "The vapor can build up and explode inside.",
+       "start": 27.799999999999997,
+       "end": 30.169999999999998
+      }
+     ]
+    }
+   ],
+   "end": 30.321999999999996
   },
   {
    "id": "wear",
@@ -146,92 +174,92 @@
     44,
     45
    ],
-   "start": 26.141999999999996,
+   "start": 30.321999999999996,
    "lines": [
     {
-     "start": 26.369999999999997,
-     "end": 29.929999999999996,
+     "start": 30.549999999999997,
+     "end": 34.11,
      "phrases": [
       {
        "cap": "Working with something that ignites in air, outside a glove box?",
        "say": "Working with something that ignites in air, outside a glove box?",
-       "start": 26.369999999999997,
-       "end": 29.929999999999996
+       "start": 30.549999999999997,
+       "end": 34.11
       }
      ]
     },
     {
-     "start": 30.129999999999995,
-     "end": 35.985,
+     "start": 34.31,
+     "end": 40.165000000000006,
      "phrases": [
       {
        "cap": "Wear a fire-retardant coat,",
        "say": "Wear a fire-retardant coat,",
-       "start": 30.129999999999995,
-       "end": 31.9
+       "start": 34.31,
+       "end": 36.08
       },
       {
        "cap": "fire-retardant gloves whenever possible,",
        "say": "fire-retardant gloves whenever possible,",
-       "start": 31.9,
-       "end": 34.436749999999996
+       "start": 36.08,
+       "end": 38.61675
       },
       {
        "cap": "and natural fibers underneath.",
        "say": "and natural fibers underneath.",
-       "start": 34.436749999999996,
-       "end": 35.985
+       "start": 38.61675,
+       "end": 40.165000000000006
       }
      ]
     }
    ],
-   "end": 36.137
+   "end": 40.31700000000001
   },
   {
    "id": "remember",
    "pages": [
     44
    ],
-   "start": 36.137,
+   "start": 40.31700000000001,
    "lines": [
     {
-     "start": 36.365,
-     "end": 38.095,
+     "start": 40.54500000000001,
+     "end": 42.275000000000006,
      "phrases": [
       {
        "cap": "Remember: keep the shower clear.",
        "say": "Remember: keep the shower clear.",
-       "start": 36.365,
-       "end": 38.095
+       "start": 40.54500000000001,
+       "end": 42.275000000000006
       }
      ]
     },
     {
-     "start": 38.295,
-     "end": 41.825,
+     "start": 42.47500000000001,
+     "end": 46.00500000000001,
      "phrases": [
       {
        "cap": "Over 5 gallons,",
        "say": "Over five gallons,",
-       "start": 38.295,
-       "end": 39.405
+       "start": 42.47500000000001,
+       "end": 43.585
       },
       {
        "cap": "within 25 feet,",
        "say": "within twenty-five feet,",
-       "start": 39.405,
-       "end": 40.79675
+       "start": 43.585,
+       "end": 44.97675000000001
       },
       {
        "cap": "tested every year.",
        "say": "tested every year.",
-       "start": 40.79675,
-       "end": 41.825
+       "start": 44.97675000000001,
+       "end": 46.00500000000001
       }
      ]
     }
    ],
-   "end": 43.125
+   "end": 47.30500000000001
   }
  ]
 }

@@ -2,7 +2,7 @@
  "id": "5.6",
  "title": "The alarm you must never ignore",
  "era": "all",
- "duration": 40.06000000000001,
+ "duration": 46.830000000000005,
  "scenes": [
   {
    "id": "hook",
@@ -115,7 +115,7 @@
    "end": 22.767
   },
   {
-   "id": "stop",
+   "id": "always",
    "pages": [
     45
    ],
@@ -123,24 +123,58 @@
    "lines": [
     {
      "start": 22.995,
-     "end": 26.92,
+     "end": 29.385,
      "phrases": [
       {
-       "cap": "If the exhaust stops,",
-       "say": "If the exhaust stops,",
+       "cap": "The storage room is the strict one.",
+       "say": "The storage room is the strict one.",
        "start": 22.995,
-       "end": 24.207958333333334
+       "end": 25.221083333333333
       },
       {
-       "cap": "the work stops too. Then secure the materials.",
-       "say": "the work stops too. Then secure the materials.",
-       "start": 24.207958333333334,
-       "end": 26.92
+       "cap": "Its air has to keep moving all day and all night,",
+       "say": "Its air has to keep moving all day and all night,",
+       "start": 25.221083333333333,
+       "end": 28.123375000000003
+      },
+      {
+       "cap": "and it has to go outside.",
+       "say": "and it has to go outside.",
+       "start": 28.123375000000003,
+       "end": 29.385
       }
      ]
     }
    ],
-   "end": 27.072
+   "end": 29.537
+  },
+  {
+   "id": "stop",
+   "pages": [
+    45
+   ],
+   "start": 29.537,
+   "lines": [
+    {
+     "start": 29.765,
+     "end": 33.69,
+     "phrases": [
+      {
+       "cap": "If the exhaust stops,",
+       "say": "If the exhaust stops,",
+       "start": 29.765,
+       "end": 30.977958333333333
+      },
+      {
+       "cap": "the work stops too. Then secure the materials.",
+       "say": "the work stops too. Then secure the materials.",
+       "start": 30.977958333333333,
+       "end": 33.69
+      }
+     ]
+    }
+   ],
+   "end": 33.842
   },
   {
    "id": "box",
@@ -148,68 +182,68 @@
     41,
     46
    ],
-   "start": 27.072,
+   "start": 33.842,
    "lines": [
     {
-     "start": 27.3,
-     "end": 33.215,
+     "start": 34.07,
+     "end": 39.985,
      "phrases": [
       {
        "cap": "A glove box pushes gas out, to keep air away.",
        "say": "A glove box pushes gas out, to keep air away.",
-       "start": 27.3,
-       "end": 30.500458333333334
+       "start": 34.07,
+       "end": 37.27045833333333
       },
       {
        "cap": "A fume hood does the opposite. It pulls air in.",
        "say": "A fume hood does the opposite. It pulls air in.",
-       "start": 30.500458333333334,
-       "end": 33.215
+       "start": 37.27045833333333,
+       "end": 39.985
       }
      ]
     }
    ],
-   "end": 33.367000000000004
+   "end": 40.137
   },
   {
    "id": "remember",
    "pages": [
     45
    ],
-   "start": 33.367000000000004,
+   "start": 40.137,
    "lines": [
     {
-     "start": 33.595000000000006,
-     "end": 35.55500000000001,
+     "start": 40.365,
+     "end": 42.325,
      "phrases": [
       {
        "cap": "Remember: no air means no work.",
        "say": "Remember: no air means no work.",
-       "start": 33.595000000000006,
-       "end": 35.55500000000001
+       "start": 40.365,
+       "end": 42.325
       }
      ]
     },
     {
-     "start": 35.75500000000001,
-     "end": 38.76000000000001,
+     "start": 42.525000000000006,
+     "end": 45.53000000000001,
      "phrases": [
       {
        "cap": "8, 6, 4.",
        "say": "Eight, six, four.",
-       "start": 35.75500000000001,
-       "end": 36.98175000000001
+       "start": 42.525000000000006,
+       "end": 43.75175000000001
       },
       {
        "cap": "And leave below 19.5%.",
        "say": "And leave below nineteen point five.",
-       "start": 36.98175000000001,
-       "end": 38.76000000000001
+       "start": 43.75175000000001,
+       "end": 45.53000000000001
       }
      ]
     }
    ],
-   "end": 40.06000000000001
+   "end": 46.830000000000005
   }
  ]
 }

@@ -2,7 +2,7 @@
  "id": "7.1",
  "title": "Sprinklers don't put out the fire",
  "era": "all",
- "duration": 40.525,
+ "duration": 47.95000000000001,
  "scenes": [
   {
    "id": "hook",
@@ -119,90 +119,124 @@
    "end": 18.336999999999996
   },
   {
-   "id": "alarm",
+   "id": "sodium",
    "pages": [
-    55
+    56
    ],
    "start": 18.336999999999996,
    "lines": [
     {
      "start": 18.564999999999998,
-     "end": 24.474999999999998,
+     "end": 25.61,
      "phrases": [
       {
-       "cap": "The alarm system has two jobs.",
-       "say": "The alarm system has two jobs.",
+       "cap": "Do you work with sodium?",
+       "say": "Do you work with sodium?",
        "start": 18.564999999999998,
-       "end": 20.957916666666666
+       "end": 20.079624999999997
       },
       {
-       "cap": "It warns everyone inside,",
-       "say": "It warns everyone inside,",
-       "start": 20.957916666666666,
-       "end": 22.705541666666665
+       "cap": "It reacts dangerously with water.",
+       "say": "It reacts dangerously with water.",
+       "start": 20.079624999999997,
+       "end": 22.509916666666665
       },
       {
-       "cap": "and it signals the Fire Department.",
-       "say": "and it signals the Fire Department.",
-       "start": 22.705541666666665,
-       "end": 24.474999999999998
+       "cap": "So keep it where a sprinkler or a leaking pipe can't reach it.",
+       "say": "So keep it where a sprinkler or a leaking pipe can't reach it.",
+       "start": 22.509916666666665,
+       "end": 25.61
       }
      ]
     }
    ],
-   "end": 24.626999999999995
+   "end": 25.761999999999997
+  },
+  {
+   "id": "alarm",
+   "pages": [
+    55
+   ],
+   "start": 25.761999999999997,
+   "lines": [
+    {
+     "start": 25.99,
+     "end": 31.9,
+     "phrases": [
+      {
+       "cap": "The alarm system has two jobs.",
+       "say": "The alarm system has two jobs.",
+       "start": 25.99,
+       "end": 28.382916666666667
+      },
+      {
+       "cap": "It warns everyone inside,",
+       "say": "It warns everyone inside,",
+       "start": 28.382916666666667,
+       "end": 30.130541666666666
+      },
+      {
+       "cap": "and it signals the Fire Department.",
+       "say": "and it signals the Fire Department.",
+       "start": 30.130541666666666,
+       "end": 31.9
+      }
+     ]
+    }
+   ],
+   "end": 32.052
   },
   {
    "id": "you",
    "pages": [
     55
    ],
-   "start": 24.626999999999995,
+   "start": 32.052,
    "lines": [
     {
-     "start": 24.854999999999997,
-     "end": 27.559999999999995,
+     "start": 32.28,
+     "end": 34.985,
      "phrases": [
       {
        "cap": "So what's your part?",
        "say": "So what's your part?",
-       "start": 24.854999999999997,
-       "end": 26.051
+       "start": 32.28,
+       "end": 33.476
       },
       {
        "cap": "You don't maintain any of these.",
        "say": "You don't maintain any of these.",
-       "start": 26.051,
-       "end": 27.559999999999995
+       "start": 33.476,
+       "end": 34.985
       }
      ]
     },
     {
-     "start": 27.759999999999994,
-     "end": 33.37499999999999,
+     "start": 35.185,
+     "end": 40.800000000000004,
      "phrases": [
       {
        "cap": "But if you see that one is broken,",
        "say": "But if you see that one is broken,",
-       "start": 27.759999999999994,
-       "end": 29.590749999999993
+       "start": 35.185,
+       "end": 37.015750000000004
       },
       {
        "cap": "tell the building's impairment coordinator.",
        "say": "tell the building's impairment coordinator.",
-       "start": 29.590749999999993,
-       "end": 32.15779166666666
+       "start": 37.015750000000004,
+       "end": 39.582791666666665
       },
       {
        "cap": "Find out who that is.",
        "say": "Find out who that is.",
-       "start": 32.15779166666666,
-       "end": 33.37499999999999
+       "start": 39.582791666666665,
+       "end": 40.800000000000004
       }
      ]
     }
    ],
-   "end": 33.526999999999994
+   "end": 40.952000000000005
   },
   {
    "id": "remember",
@@ -210,40 +244,40 @@
     55,
     56
    ],
-   "start": 33.526999999999994,
+   "start": 40.952000000000005,
    "lines": [
     {
-     "start": 33.754999999999995,
-     "end": 35.37,
+     "start": 41.18000000000001,
+     "end": 42.79500000000001,
      "phrases": [
       {
        "cap": "Remember: see it, report it.",
        "say": "Remember: see it, report it.",
-       "start": 33.754999999999995,
-       "end": 35.37
+       "start": 41.18000000000001,
+       "end": 42.79500000000001
       }
      ]
     },
     {
-     "start": 35.57,
-     "end": 39.225,
+     "start": 42.99500000000001,
+     "end": 46.65000000000001,
      "phrases": [
       {
        "cap": "Sprinklers control a fire,",
        "say": "Sprinklers control a fire,",
-       "start": 35.57,
-       "end": 37.45675
+       "start": 42.99500000000001,
+       "end": 44.88175000000001
       },
       {
        "cap": "and you tell the impairment coordinator.",
        "say": "and you tell the impairment coordinator.",
-       "start": 37.45675,
-       "end": 39.225
+       "start": 44.88175000000001,
+       "end": 46.65000000000001
       }
      ]
     }
    ],
-   "end": 40.525
+   "end": 47.95000000000001
   }
  ]
 }

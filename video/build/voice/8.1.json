@@ -2,7 +2,7 @@
  "id": "8.1",
  "title": "Train them before day one",
  "era": "all",
- "duration": 37.815,
+ "duration": 48.535,
  "scenes": [
   {
    "id": "hook",
@@ -129,112 +129,168 @@
    "end": 19.307
   },
   {
-   "id": "train",
+   "id": "again",
    "pages": [
-    65
+    64
    ],
    "start": 19.307,
    "lines": [
     {
      "start": 19.535,
-     "end": 25.32,
+     "end": 24.93,
      "phrases": [
       {
-       "cap": "Everybody who uses the lab has to be trained before they start.",
-       "say": "Everybody who uses the lab has to be trained before they start.",
+       "cap": "Starting up again needs its own steps,",
+       "say": "Starting up again needs its own steps,",
        "start": 19.535,
-       "end": 23.404375
+       "end": 22.10075
       },
       {
-       "cap": "Not in the first month. Before.",
-       "say": "Not in the first month. Before.",
-       "start": 23.404375,
-       "end": 25.32
-      }
-     ]
-    },
-    {
-     "start": 25.52,
-     "end": 27.785,
-     "phrases": [
-      {
-       "cap": "Then train them again at least once a year.",
-       "say": "Then train them again at least once a year.",
-       "start": 25.52,
-       "end": 27.785
+       "cap": "because equipment that stopped suddenly may not be safe.",
+       "say": "because equipment that stopped suddenly may not be safe.",
+       "start": 22.10075,
+       "end": 24.93
       }
      ]
     }
    ],
-   "end": 27.936999999999998
+   "end": 25.081999999999997
+  },
+  {
+   "id": "train",
+   "pages": [
+    65
+   ],
+   "start": 25.081999999999997,
+   "lines": [
+    {
+     "start": 25.31,
+     "end": 31.095,
+     "phrases": [
+      {
+       "cap": "Everybody who uses the lab has to be trained before they start.",
+       "say": "Everybody who uses the lab has to be trained before they start.",
+       "start": 25.31,
+       "end": 29.179375
+      },
+      {
+       "cap": "Not in the first month. Before.",
+       "say": "Not in the first month. Before.",
+       "start": 29.179375,
+       "end": 31.095
+      }
+     ]
+    },
+    {
+     "start": 31.294999999999998,
+     "end": 33.559999999999995,
+     "phrases": [
+      {
+       "cap": "Then train them again at least once a year.",
+       "say": "Then train them again at least once a year.",
+       "start": 31.294999999999998,
+       "end": 33.559999999999995
+      }
+     ]
+    }
+   ],
+   "end": 33.711999999999996
+  },
+  {
+   "id": "all",
+   "pages": [
+    65
+   ],
+   "start": 33.711999999999996,
+   "lines": [
+    {
+     "start": 33.94,
+     "end": 38.504999999999995,
+     "phrases": [
+      {
+       "cap": "That means instructors and students,",
+       "say": "That means instructors and students,",
+       "start": 33.94,
+       "end": 36.315374999999996
+      },
+      {
+       "cap": "even a visitor who comes for one afternoon.",
+       "say": "even a visitor who comes for one afternoon.",
+       "start": 36.315374999999996,
+       "end": 38.504999999999995
+      }
+     ]
+    }
+   ],
+   "end": 38.657
   },
   {
    "id": "records",
    "pages": [
     65
    ],
-   "start": 27.936999999999998,
+   "start": 38.657,
    "lines": [
     {
-     "start": 28.165,
-     "end": 30.875,
+     "start": 38.885,
+     "end": 41.595,
      "phrases": [
       {
        "cap": "Keep the training records on site for at least 3 years.",
        "say": "Keep the training records on site for at least three years.",
-       "start": 28.165,
-       "end": 30.875
+       "start": 38.885,
+       "end": 41.595
       }
      ]
     }
    ],
-   "end": 31.026999999999997
+   "end": 41.747
   },
   {
    "id": "remember",
    "pages": [
     65
    ],
-   "start": 31.026999999999997,
+   "start": 41.747,
    "lines": [
     {
-     "start": 31.255,
-     "end": 32.64,
+     "start": 41.975,
+     "end": 43.36,
      "phrases": [
       {
        "cap": "Remember: train first.",
        "say": "Remember: train first.",
-       "start": 31.255,
-       "end": 32.64
+       "start": 41.975,
+       "end": 43.36
       }
      ]
     },
     {
-     "start": 32.84,
-     "end": 36.515,
+     "start": 43.56,
+     "end": 47.235,
      "phrases": [
       {
        "cap": "Before the first use,",
        "say": "Before the first use,",
-       "start": 32.84,
-       "end": 34.134
+       "start": 43.56,
+       "end": 44.854
       },
       {
        "cap": "every year after,",
        "say": "every year after,",
-       "start": 34.134,
-       "end": 35.08
+       "start": 44.854,
+       "end": 45.8
       },
       {
        "cap": "and 3 years of records.",
        "say": "and three years of records.",
-       "start": 35.08,
-       "end": 36.515
+       "start": 45.8,
+       "end": 47.235
       }
      ]
     }
    ],
-   "end": 37.815
+   "end": 48.535
   }
  ]
 }

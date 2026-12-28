@@ -2,7 +2,7 @@
  "id": "2.5",
  "title": "Small number, big problem",
  "era": "all",
- "duration": 39.89000000000001,
+ "duration": 47.99,
  "scenes": [
   {
    "id": "hook",
@@ -113,122 +113,162 @@
    "end": 17.651999999999997
   },
   {
+   "id": "compare",
+   "pages": [
+    16
+   ],
+   "start": 17.651999999999997,
+   "lines": [
+    {
+     "start": 17.88,
+     "end": 25.599999999999998,
+     "phrases": [
+      {
+       "cap": "Say one number is 5,",
+       "say": "Say one number is five,",
+       "start": 17.88,
+       "end": 19.518041666666665
+      },
+      {
+       "cap": "and the other is 300.",
+       "say": "and the other is three hundred.",
+       "start": 19.518041666666665,
+       "end": 21.535083333333333
+      },
+      {
+       "cap": "5 is far more toxic,",
+       "say": "Five is far more toxic,",
+       "start": 21.535083333333333,
+       "end": 23.272624999999998
+      },
+      {
+       "cap": "because a much smaller dose does the same harm.",
+       "say": "because a much smaller dose does the same harm.",
+       "start": 23.272624999999998,
+       "end": 25.599999999999998
+      }
+     ]
+    }
+   ],
+   "end": 25.751999999999995
+  },
+  {
    "id": "words",
    "pages": [
     13,
     17,
     18
    ],
-   "start": 17.651999999999997,
+   "start": 25.751999999999995,
    "lines": [
     {
-     "start": 17.88,
-     "end": 19.055,
+     "start": 25.979999999999997,
+     "end": 27.154999999999998,
      "phrases": [
       {
        "cap": "Three more words to know.",
        "say": "Three more words to know.",
-       "start": 17.88,
-       "end": 19.055
+       "start": 25.979999999999997,
+       "end": 27.154999999999998
       }
      ]
     },
     {
-     "start": 19.255,
-     "end": 23.39,
+     "start": 27.354999999999997,
+     "end": 31.489999999999995,
      "phrases": [
       {
        "cap": "Pyrophoric can light by itself",
        "say": "Pyrophoric can light by itself",
-       "start": 19.255,
-       "end": 21.573124999999997
+       "start": 27.354999999999997,
+       "end": 29.673125
       },
       {
        "cap": "at 130 degrees or below.",
        "say": "at one hundred thirty degrees or below.",
-       "start": 21.573124999999997,
-       "end": 23.39
+       "start": 29.673125,
+       "end": 31.489999999999995
       }
      ]
     },
     {
-     "start": 23.59,
-     "end": 27.12,
+     "start": 31.689999999999994,
+     "end": 35.21999999999999,
      "phrases": [
       {
        "cap": "Water-reactive can explode,",
        "say": "Water-reactive can explode,",
-       "start": 23.59,
-       "end": 25.264666666666667
+       "start": 31.689999999999994,
+       "end": 33.36466666666666
       },
       {
        "cap": "burn or give off gas when wet.",
        "say": "burn or give off gas when wet.",
-       "start": 25.264666666666667,
-       "end": 27.12
+       "start": 33.36466666666666,
+       "end": 35.21999999999999
       }
      ]
     },
     {
-     "start": 27.32,
-     "end": 32.06,
+     "start": 35.419999999999995,
+     "end": 40.16,
      "phrases": [
       {
        "cap": "Corrosive permanently damages skin,",
        "say": "Corrosive permanently damages skin,",
-       "start": 27.32,
-       "end": 29.822
+       "start": 35.419999999999995,
+       "end": 37.922
       },
       {
        "cap": "or eats through 1/4 inch of steel in a year.",
        "say": "or eats through a quarter inch of steel in a year.",
-       "start": 29.822,
-       "end": 32.06
+       "start": 37.922,
+       "end": 40.16
       }
      ]
     }
    ],
-   "end": 32.212
+   "end": 40.312
   },
   {
    "id": "remember",
    "pages": [
     16
    ],
-   "start": 32.212,
+   "start": 40.312,
    "lines": [
     {
-     "start": 32.440000000000005,
-     "end": 34.89000000000001,
+     "start": 40.54,
+     "end": 42.99,
      "phrases": [
       {
        "cap": "Remember: a lower number is more poisonous.",
        "say": "Remember: a lower number is more poisonous.",
-       "start": 32.440000000000005,
-       "end": 34.89000000000001
+       "start": 40.54,
+       "end": 42.99
       }
      ]
     },
     {
-     "start": 35.09000000000001,
-     "end": 38.59000000000001,
+     "start": 43.190000000000005,
+     "end": 46.690000000000005,
      "phrases": [
       {
        "cap": "LD for solids and liquids.",
        "say": "L D for solids and liquids.",
-       "start": 35.09000000000001,
-       "end": 37.21283333333334
+       "start": 43.190000000000005,
+       "end": 45.31283333333334
       },
       {
        "cap": "LC for what you breathe.",
        "say": "L C for what you breathe.",
-       "start": 37.21283333333334,
-       "end": 38.59000000000001
+       "start": 45.31283333333334,
+       "end": 46.690000000000005
       }
      ]
     }
    ],
-   "end": 39.89000000000001
+   "end": 47.99
   }
  ]
 }

@@ -2,7 +2,7 @@
  "id": "7.4",
  "title": "Don't fight this fire",
  "era": "all",
- "duration": 40.55,
+ "duration": 46.6,
  "scenes": [
   {
    "id": "hook",
@@ -216,45 +216,85 @@
    "end": 34.062
   },
   {
-   "id": "remember",
+   "id": "bin",
    "pages": [
-    62,
-    63
+    62
    ],
    "start": 34.062,
    "lines": [
     {
      "start": 34.29,
-     "end": 36.04,
+     "end": 37.61,
      "phrases": [
       {
-       "cap": "Remember: leave, close, call.",
-       "say": "Remember: leave, close, call.",
+       "cap": "Is the battery old?",
+       "say": "Is the battery old?",
        "start": 34.29,
-       "end": 36.04
+       "end": 35.45666666666666
+      },
+      {
+       "cap": "Don't throw it in the trash. That's illegal.",
+       "say": "Don't throw it in the trash. That's illegal.",
+       "start": 35.45666666666666,
+       "end": 37.61
       }
      ]
     },
     {
-     "start": 36.24,
-     "end": 39.25,
+     "start": 37.81,
+     "end": 39.96,
      "phrases": [
       {
-       "cap": "No extinguisher works on this,",
-       "say": "No extinguisher works on this,",
-       "start": 36.24,
-       "end": 37.95108333333334
-      },
-      {
-       "cap": "so get out and get help.",
-       "say": "so get out and get help.",
-       "start": 37.95108333333334,
-       "end": 39.25
+       "cap": "Take it to a battery recycling center.",
+       "say": "Take it to a battery recycling center.",
+       "start": 37.81,
+       "end": 39.96
       }
      ]
     }
    ],
-   "end": 40.55
+   "end": 40.112
+  },
+  {
+   "id": "remember",
+   "pages": [
+    62,
+    63
+   ],
+   "start": 40.112,
+   "lines": [
+    {
+     "start": 40.34,
+     "end": 42.09,
+     "phrases": [
+      {
+       "cap": "Remember: leave, close, call.",
+       "say": "Remember: leave, close, call.",
+       "start": 40.34,
+       "end": 42.09
+      }
+     ]
+    },
+    {
+     "start": 42.290000000000006,
+     "end": 45.300000000000004,
+     "phrases": [
+      {
+       "cap": "No extinguisher works on this,",
+       "say": "No extinguisher works on this,",
+       "start": 42.290000000000006,
+       "end": 44.00108333333334
+      },
+      {
+       "cap": "so get out and get help.",
+       "say": "so get out and get help.",
+       "start": 44.00108333333334,
+       "end": 45.300000000000004
+      }
+     ]
+    }
+   ],
+   "end": 46.6
   }
  ]
 }

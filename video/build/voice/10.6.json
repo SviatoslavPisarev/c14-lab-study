@@ -2,7 +2,7 @@
  "id": "10.6",
  "title": "Don't rub it",
  "era": "all",
- "duration": 41.185,
+ "duration": 50.13,
  "scenes": [
   {
    "id": "hook",
@@ -136,32 +136,72 @@
    "end": 26.041999999999998
   },
   {
-   "id": "air",
+   "id": "slow",
    "pages": [
-    78
+    77
    ],
    "start": 26.041999999999998,
    "lines": [
     {
      "start": 26.27,
-     "end": 32.68,
+     "end": 30.645,
      "phrases": [
       {
-       "cap": "It also turns into gas that pushes the air out of a room.",
-       "say": "It also turns into gas that pushes the air out of a room.",
+       "cap": "Pour slowly,",
+       "say": "Pour slowly,",
        "start": 26.27,
-       "end": 29.8315
+       "end": 27.450625
       },
       {
-       "cap": "Above 60 gallons, you need an oxygen sensor.",
-       "say": "Above sixty gallons, you need an oxygen sensor.",
-       "start": 29.8315,
-       "end": 32.68
+       "cap": "because it always boils and splashes when it hits something warm.",
+       "say": "because it always boils and splashes when it hits something warm.",
+       "start": 27.450625,
+       "end": 30.645
+      }
+     ]
+    },
+    {
+     "start": 30.845,
+     "end": 34.835,
+     "phrases": [
+      {
+       "cap": "And be careful with rubber and plastic. They get so cold that they break.",
+       "say": "And be careful with rubber and plastic. They get so cold that they break.",
+       "start": 30.845,
+       "end": 34.835
       }
      ]
     }
    ],
-   "end": 32.832
+   "end": 34.987
+  },
+  {
+   "id": "air",
+   "pages": [
+    78
+   ],
+   "start": 34.987,
+   "lines": [
+    {
+     "start": 35.215,
+     "end": 41.625,
+     "phrases": [
+      {
+       "cap": "It also turns into gas that pushes the air out of a room.",
+       "say": "It also turns into gas that pushes the air out of a room.",
+       "start": 35.215,
+       "end": 38.776500000000006
+      },
+      {
+       "cap": "Above 60 gallons, you need an oxygen sensor.",
+       "say": "Above sixty gallons, you need an oxygen sensor.",
+       "start": 38.776500000000006,
+       "end": 41.625
+      }
+     ]
+    }
+   ],
+   "end": 41.777
   },
   {
    "id": "remember",
@@ -169,46 +209,46 @@
     77,
     78
    ],
-   "start": 32.832,
+   "start": 41.777,
    "lines": [
     {
-     "start": 33.06,
-     "end": 35,
+     "start": 42.005,
+     "end": 43.945,
      "phrases": [
       {
        "cap": "Remember: warm water, no rubbing.",
        "say": "Remember: warm water, no rubbing.",
-       "start": 33.06,
-       "end": 35
+       "start": 42.005,
+       "end": 43.945
       }
      ]
     },
     {
-     "start": 35.2,
-     "end": 39.885000000000005,
+     "start": 44.145,
+     "end": 48.830000000000005,
      "phrases": [
       {
        "cap": "105°F to 115°F,",
        "say": "One oh five to one fifteen,",
-       "start": 35.2,
-       "end": 37.045500000000004
+       "start": 44.145,
+       "end": 45.990500000000004
       },
       {
        "cap": "loose gloves,",
        "say": "loose gloves,",
-       "start": 37.045500000000004,
-       "end": 38.05133333333334
+       "start": 45.990500000000004,
+       "end": 46.99633333333334
       },
       {
        "cap": "and a sensor above 60 gallons.",
        "say": "and a sensor above sixty gallons.",
-       "start": 38.05133333333334,
-       "end": 39.885000000000005
+       "start": 46.99633333333334,
+       "end": 48.830000000000005
       }
      ]
     }
    ],
-   "end": 41.185
+   "end": 50.13
   }
  ]
 }

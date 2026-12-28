@@ -2,7 +2,7 @@
  "id": "5.1",
  "title": "Read the door first",
  "era": "all",
- "duration": 43.30500000000001,
+ "duration": 48.04000000000001,
  "scenes": [
   {
    "id": "hook",
@@ -135,7 +135,7 @@
    "end": 22.107
   },
   {
-   "id": "extra",
+   "id": "metal",
    "pages": [
     36
    ],
@@ -143,82 +143,110 @@
    "lines": [
     {
      "start": 22.335,
-     "end": 30.715000000000003,
+     "end": 26.69,
      "phrases": [
       {
-       "cap": "Unusual hazards need their own warning sign too,",
-       "say": "Unusual hazards need their own warning sign too,",
+       "cap": "It's made of metal, or something just as durable.",
+       "say": "It's made of metal, or something just as durable.",
        "start": 22.335,
-       "end": 25.185
+       "end": 25.260875000000002
       },
       {
-       "cap": "in words or pictures:",
-       "say": "in words or pictures:",
-       "start": 25.185,
-       "end": 27.001125000000002
-      },
-      {
-       "cap": "radioactive,",
-       "say": "radioactive,",
-       "start": 27.001125000000002,
-       "end": 28.210333333333335
-      },
-      {
-       "cap": "toxic,",
-       "say": "toxic,",
-       "start": 28.210333333333335,
-       "end": 28.920333333333335
-      },
-      {
-       "cap": "or water reactive, for example.",
-       "say": "or water reactive, for example.",
-       "start": 28.920333333333335,
-       "end": 30.715000000000003
+       "cap": "A sheet of paper won't do.",
+       "say": "A sheet of paper won't do.",
+       "start": 25.260875000000002,
+       "end": 26.69
       }
      ]
     }
    ],
-   "end": 30.867
+   "end": 26.842
+  },
+  {
+   "id": "extra",
+   "pages": [
+    36
+   ],
+   "start": 26.842,
+   "lines": [
+    {
+     "start": 27.07,
+     "end": 35.45,
+     "phrases": [
+      {
+       "cap": "Unusual hazards need their own warning sign too,",
+       "say": "Unusual hazards need their own warning sign too,",
+       "start": 27.07,
+       "end": 29.92
+      },
+      {
+       "cap": "in words or pictures:",
+       "say": "in words or pictures:",
+       "start": 29.92,
+       "end": 31.736125
+      },
+      {
+       "cap": "radioactive,",
+       "say": "radioactive,",
+       "start": 31.736125,
+       "end": 32.94533333333334
+      },
+      {
+       "cap": "toxic,",
+       "say": "toxic,",
+       "start": 32.94533333333334,
+       "end": 33.65533333333333
+      },
+      {
+       "cap": "or water reactive, for example.",
+       "say": "or water reactive, for example.",
+       "start": 33.65533333333333,
+       "end": 35.45
+      }
+     ]
+    }
+   ],
+   "end": 35.602000000000004
   },
   {
    "id": "smoke",
    "pages": [
     39
    ],
-   "start": 30.867,
+   "start": 35.602000000000004,
    "lines": [
     {
-     "start": 31.095000000000002,
-     "end": 32.79,
+     "start": 35.830000000000005,
+     "end": 37.525000000000006,
      "phrases": [
       {
        "cap": "And if the whole building is smoke-free?",
        "say": "And if the whole building is smoke-free?",
-       "start": 31.095000000000002,
-       "end": 32.79
+       "start": 35.830000000000005,
+       "end": 37.525000000000006
       }
      ]
     },
     {
-     "start": 32.99,
-     "end": 36.945,
+     "start": 37.72500000000001,
+     "end": 41.68000000000001,
      "phrases": [
       {
        "cap": "You still need the \"No Smoking\" signs,",
        "say": "You still need the No Smoking signs,",
-       "start": 32.99,
-       "end": 34.89691666666667
+       "start": 37.72500000000001,
+       "end": 39.631916666666676
       },
       {
        "cap": "in English, where people can see them.",
        "say": "in English, where people can see them.",
-       "start": 34.89691666666667,
-       "end": 36.945
+       "start": 39.631916666666676,
+       "end": 41.68000000000001
       }
      ]
     }
    ],
-   "end": 37.097
+   "end": 41.83200000000001
   },
   {
    "id": "remember",
@@ -226,40 +254,40 @@
     36,
     39
    ],
-   "start": 37.097,
+   "start": 41.83200000000001,
    "lines": [
     {
-     "start": 37.325,
-     "end": 39.105000000000004,
+     "start": 42.06000000000001,
+     "end": 43.84000000000001,
      "phrases": [
       {
        "cap": "Remember: the door speaks first.",
        "say": "Remember: the door speaks first.",
-       "start": 37.325,
-       "end": 39.105000000000004
+       "start": 42.06000000000001,
+       "end": 43.84000000000001
       }
      ]
     },
     {
-     "start": 39.30500000000001,
-     "end": 42.00500000000001,
+     "start": 44.04000000000001,
+     "end": 46.740000000000016,
      "phrases": [
       {
        "cap": "Red on white,",
        "say": "Red on white,",
-       "start": 39.30500000000001,
-       "end": 40.302041666666675
+       "start": 44.04000000000001,
+       "end": 45.03704166666668
       },
       {
        "cap": "and \"No Smoking\" signs, always.",
        "say": "and No Smoking signs, always.",
-       "start": 40.302041666666675,
-       "end": 42.00500000000001
+       "start": 45.03704166666668,
+       "end": 46.740000000000016
       }
      ]
     }
    ],
-   "end": 43.30500000000001
+   "end": 48.04000000000001
   }
  ]
 }

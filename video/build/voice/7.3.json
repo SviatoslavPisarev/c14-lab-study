@@ -2,7 +2,7 @@
  "id": "7.3",
  "title": "Pull, aim, squeeze, sweep",
  "era": "all",
- "duration": 36.099999999999994,
+ "duration": 48.36500000000001,
  "scenes": [
   {
    "id": "hook",
@@ -137,33 +137,113 @@
    "end": 24.041999999999998
   },
   {
-   "id": "check",
+   "id": "reach",
    "pages": [
-    60,
-    61
+    56
    ],
    "start": 24.041999999999998,
    "lines": [
     {
      "start": 24.27,
-     "end": 29.84,
+     "end": 28.939999999999998,
      "phrases": [
       {
-       "cap": "Someone checks it every month,",
-       "say": "Someone checks it every month,",
+       "cap": "Keep it easy to see,",
+       "say": "Keep it easy to see,",
        "start": 24.27,
-       "end": 26.143708333333333
+       "end": 25.698249999999998
       },
       {
-       "cap": "and a licensed company services it every year and puts on a new tag.",
-       "say": "and a licensed company services it every year and puts on a new tag.",
-       "start": 26.143708333333333,
-       "end": 29.84
+       "cap": "and easy to reach.",
+       "say": "and easy to reach.",
+       "start": 25.698249999999998,
+       "end": 27.075499999999998
+      },
+      {
+       "cap": "No coats or boxes in front of it.",
+       "say": "No coats or boxes in front of it.",
+       "start": 27.075499999999998,
+       "end": 28.939999999999998
       }
      ]
     }
    ],
-   "end": 29.991999999999997
+   "end": 29.091999999999995
+  },
+  {
+   "id": "check",
+   "pages": [
+    60,
+    61
+   ],
+   "start": 29.091999999999995,
+   "lines": [
+    {
+     "start": 29.319999999999997,
+     "end": 34.89,
+     "phrases": [
+      {
+       "cap": "Someone checks it every month,",
+       "say": "Someone checks it every month,",
+       "start": 29.319999999999997,
+       "end": 31.19370833333333
+      },
+      {
+       "cap": "and a licensed company services it every year and puts on a new tag.",
+       "say": "and a licensed company services it every year and puts on a new tag.",
+       "start": 31.19370833333333,
+       "end": 34.89
+      }
+     ]
+    }
+   ],
+   "end": 35.042
+  },
+  {
+   "id": "ask",
+   "pages": [
+    60
+   ],
+   "start": 35.042,
+   "lines": [
+    {
+     "start": 35.27,
+     "end": 42.105000000000004,
+     "phrases": [
+      {
+       "cap": "The monthly check asks 4 things.",
+       "say": "The monthly check asks four things.",
+       "start": 35.27,
+       "end": 37.44116666666667
+      },
+      {
+       "cap": "Is it charged?",
+       "say": "Is it charged?",
+       "start": 37.44116666666667,
+       "end": 38.522875000000006
+      },
+      {
+       "cap": "Is it in its place?",
+       "say": "Is it in its place?",
+       "start": 38.522875000000006,
+       "end": 39.895250000000004
+      },
+      {
+       "cap": "Has anybody used it?",
+       "say": "Has anybody used it?",
+       "start": 39.895250000000004,
+       "end": 41.22720833333334
+      },
+      {
+       "cap": "Is it damaged?",
+       "say": "Is it damaged?",
+       "start": 41.22720833333334,
+       "end": 42.105000000000004
+      }
+     ]
+    }
+   ],
+   "end": 42.257000000000005
   },
   {
    "id": "remember",
@@ -172,46 +252,46 @@
     57,
     59
    ],
-   "start": 29.991999999999997,
+   "start": 42.257000000000005,
    "lines": [
     {
-     "start": 30.22,
-     "end": 31.765,
+     "start": 42.48500000000001,
+     "end": 44.03000000000001,
      "phrases": [
       {
        "cap": "Remember: aim at the base.",
        "say": "Remember: aim at the base.",
-       "start": 30.22,
-       "end": 31.765
+       "start": 42.48500000000001,
+       "end": 44.03000000000001
       }
      ]
     },
     {
-     "start": 31.965,
-     "end": 34.8,
+     "start": 44.23000000000001,
+     "end": 47.06500000000001,
      "phrases": [
       {
        "cap": "5 feet high,",
        "say": "Five feet high,",
-       "start": 31.965,
-       "end": 33.00479166666667
+       "start": 44.23000000000001,
+       "end": 45.26979166666668
       },
       {
        "cap": "50 feet away,",
        "say": "fifty feet away,",
-       "start": 33.00479166666667,
-       "end": 33.937375
+       "start": 45.26979166666668,
+       "end": 46.20237500000001
       },
       {
        "cap": "checked every month.",
        "say": "checked every month.",
-       "start": 33.937375,
-       "end": 34.8
+       "start": 46.20237500000001,
+       "end": 47.06500000000001
       }
      ]
     }
    ],
-   "end": 36.099999999999994
+   "end": 48.36500000000001
   }
  ]
 }

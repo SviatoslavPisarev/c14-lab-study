@@ -2,7 +2,7 @@
  "id": "5.3",
  "title": "Your fume hood isn't a cabinet",
  "era": "all",
- "duration": 38.47500000000001,
+ "duration": 45.81500000000001,
  "scenes": [
   {
    "id": "hook",
@@ -182,45 +182,79 @@
    "end": 31.877000000000002
   },
   {
-   "id": "remember",
+   "id": "noroom",
    "pages": [
-    40,
-    41
+    40
    ],
    "start": 31.877000000000002,
    "lines": [
     {
      "start": 32.105000000000004,
-     "end": 33.86000000000001,
+     "end": 39.065000000000005,
      "phrases": [
       {
-       "cap": "Remember: a hood is for working.",
-       "say": "Remember: a hood is for working.",
+       "cap": "No room left in the cabinet? That's not a reason.",
+       "say": "No room left in the cabinet? That's not a reason.",
        "start": 32.105000000000004,
-       "end": 33.86000000000001
-      }
-     ]
-    },
-    {
-     "start": 34.06000000000001,
-     "end": 37.17500000000001,
-     "phrases": [
-      {
-       "cap": "Don't store things in it,",
-       "say": "Don't store things in it,",
-       "start": 34.06000000000001,
-       "end": 35.440291666666674
+       "end": 35.411166666666674
       },
       {
-       "cap": "and close the sash when you walk away.",
-       "say": "and close the sash when you walk away.",
-       "start": 35.440291666666674,
-       "end": 37.17500000000001
+       "cap": "Extra bottles take up your work space,",
+       "say": "Extra bottles take up your work space,",
+       "start": 35.411166666666674,
+       "end": 37.586083333333335
+      },
+      {
+       "cap": "and they give a fire more fuel.",
+       "say": "and they give a fire more fuel.",
+       "start": 37.586083333333335,
+       "end": 39.065000000000005
       }
      ]
     }
    ],
-   "end": 38.47500000000001
+   "end": 39.217000000000006
+  },
+  {
+   "id": "remember",
+   "pages": [
+    40,
+    41
+   ],
+   "start": 39.217000000000006,
+   "lines": [
+    {
+     "start": 39.44500000000001,
+     "end": 41.20000000000001,
+     "phrases": [
+      {
+       "cap": "Remember: a hood is for working.",
+       "say": "Remember: a hood is for working.",
+       "start": 39.44500000000001,
+       "end": 41.20000000000001
+      }
+     ]
+    },
+    {
+     "start": 41.40000000000001,
+     "end": 44.515000000000015,
+     "phrases": [
+      {
+       "cap": "Don't store things in it,",
+       "say": "Don't store things in it,",
+       "start": 41.40000000000001,
+       "end": 42.78029166666668
+      },
+      {
+       "cap": "and close the sash when you walk away.",
+       "say": "and close the sash when you walk away.",
+       "start": 42.78029166666668,
+       "end": 44.515000000000015
+      }
+     ]
+    }
+   ],
+   "end": 45.81500000000001
   }
  ]
 }

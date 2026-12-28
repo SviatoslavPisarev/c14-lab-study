@@ -2,7 +2,7 @@
  "id": "9.6",
  "title": "Is the front row too close?",
  "era": "all",
- "duration": 39.64,
+ "duration": 47.71,
  "scenes": [
   {
    "id": "hook",
@@ -142,7 +142,7 @@
    "end": 28.537
   },
   {
-   "id": "exit",
+   "id": "brief",
    "pages": [
     70
    ],
@@ -150,24 +150,64 @@
    "lines": [
     {
      "start": 28.765,
-     "end": 32.565,
+     "end": 36.455,
      "phrases": [
       {
-       "cap": "And never set up a demonstration",
-       "say": "And never set up a demonstration",
+       "cap": "Then, before every experiment, give a safety briefing.",
+       "say": "Then, before every experiment, give a safety briefing.",
        "start": 28.765,
-       "end": 30.795
+       "end": 32.268
       },
       {
-       "cap": "where a fire could block the way out.",
-       "say": "where a fire could block the way out.",
-       "start": 30.795,
-       "end": 32.565
+       "cap": "Cover the hazards,",
+       "say": "Cover the hazards,",
+       "start": 32.268,
+       "end": 33.515791666666665
+      },
+      {
+       "cap": "the protective equipment,",
+       "say": "the protective equipment,",
+       "start": 33.515791666666665,
+       "end": 34.76591666666667
+      },
+      {
+       "cap": "and what to do in an emergency.",
+       "say": "and what to do in an emergency.",
+       "start": 34.76591666666667,
+       "end": 36.455
       }
      ]
     }
    ],
-   "end": 32.717
+   "end": 36.607
+  },
+  {
+   "id": "exit",
+   "pages": [
+    70
+   ],
+   "start": 36.607,
+   "lines": [
+    {
+     "start": 36.835,
+     "end": 40.635,
+     "phrases": [
+      {
+       "cap": "And never set up a demonstration",
+       "say": "And never set up a demonstration",
+       "start": 36.835,
+       "end": 38.865
+      },
+      {
+       "cap": "where a fire could block the way out.",
+       "say": "where a fire could block the way out.",
+       "start": 38.865,
+       "end": 40.635
+      }
+     ]
+    }
+   ],
+   "end": 40.787
   },
   {
    "id": "remember",
@@ -175,46 +215,46 @@
     69,
     70
    ],
-   "start": 32.717,
+   "start": 40.787,
    "lines": [
     {
-     "start": 32.945,
-     "end": 34.77,
+     "start": 41.015,
+     "end": 42.84,
      "phrases": [
       {
        "cap": "Remember: distance, or a shield.",
        "say": "Remember: distance, or a shield.",
-       "start": 32.945,
-       "end": 34.77
+       "start": 41.015,
+       "end": 42.84
       }
      ]
     },
     {
-     "start": 34.970000000000006,
-     "end": 38.34,
+     "start": 43.040000000000006,
+     "end": 46.410000000000004,
      "phrases": [
       {
        "cap": "10 feet away,",
        "say": "Ten feet away,",
-       "start": 34.970000000000006,
-       "end": 35.92533333333334
+       "start": 43.040000000000006,
+       "end": 43.99533333333334
       },
       {
        "cap": "or a fixed shield,",
        "say": "or a fixed shield,",
-       "start": 35.92533333333334,
-       "end": 37.071625000000004
+       "start": 43.99533333333334,
+       "end": 45.141625000000005
       },
       {
        "cap": "and small bottles only.",
        "say": "and small bottles only.",
-       "start": 37.071625000000004,
-       "end": 38.34
+       "start": 45.141625000000005,
+       "end": 46.410000000000004
       }
      ]
     }
    ],
-   "end": 39.64
+   "end": 47.71
   }
  ]
 }

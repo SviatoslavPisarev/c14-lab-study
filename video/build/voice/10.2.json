@@ -2,7 +2,7 @@
  "id": "10.2",
  "title": "What's in this cylinder?",
  "era": "all",
- "duration": 41.114999999999995,
+ "duration": 46.620000000000005,
  "scenes": [
   {
    "id": "hook",
@@ -135,100 +135,135 @@
    "end": 24.606999999999996
   },
   {
-   "id": "leak",
+   "id": "even",
    "pages": [
+    37,
     72
    ],
    "start": 24.606999999999996,
    "lines": [
     {
      "start": 24.834999999999997,
-     "end": 28.529999999999998,
+     "end": 29.959999999999997,
      "phrases": [
       {
-       "cap": "And if one leaks, the gas can contaminate a large area fast.",
-       "say": "And if one leaks, the gas can contaminate a large area fast.",
+       "cap": "Even nitrogen is a hazard.",
+       "say": "Even nitrogen is a hazard.",
        "start": 24.834999999999997,
-       "end": 28.529999999999998
+       "end": 27.02833333333333
+      },
+      {
+       "cap": "It doesn't burn and it isn't toxic,",
+       "say": "It doesn't burn and it isn't toxic,",
+       "start": 27.02833333333333,
+       "end": 28.905
+      },
+      {
+       "cap": "but it's under pressure.",
+       "say": "but it's under pressure.",
+       "start": 28.905,
+       "end": 29.959999999999997
       }
      ]
     }
    ],
-   "end": 28.681999999999995
+   "end": 30.111999999999995
+  },
+  {
+   "id": "leak",
+   "pages": [
+    72
+   ],
+   "start": 30.111999999999995,
+   "lines": [
+    {
+     "start": 30.339999999999996,
+     "end": 34.035,
+     "phrases": [
+      {
+       "cap": "And if one leaks, the gas can contaminate a large area fast.",
+       "say": "And if one leaks, the gas can contaminate a large area fast.",
+       "start": 30.339999999999996,
+       "end": 34.035
+      }
+     ]
+    }
+   ],
+   "end": 34.187
   },
   {
    "id": "fill",
    "pages": [
     73
    ],
-   "start": 28.681999999999995,
+   "start": 34.187,
    "lines": [
     {
-     "start": 28.909999999999997,
-     "end": 33.56999999999999,
+     "start": 34.415,
+     "end": 39.075,
      "phrases": [
       {
        "cap": "One more rule:",
        "say": "One more rule:",
-       "start": 28.909999999999997,
-       "end": 30.00533333333333
+       "start": 34.415,
+       "end": 35.510333333333335
       },
       {
        "cap": "never fill one commercial cylinder from another.",
        "say": "never fill one commercial cylinder from another.",
-       "start": 30.00533333333333,
-       "end": 32.64125
+       "start": 35.510333333333335,
+       "end": 38.14625
       },
       {
        "cap": "It's not permitted.",
        "say": "It's not permitted.",
-       "start": 32.64125,
-       "end": 33.56999999999999
+       "start": 38.14625,
+       "end": 39.075
       }
      ]
     }
    ],
-   "end": 33.721999999999994
+   "end": 39.227000000000004
   },
   {
    "id": "remember",
    "pages": [
     73
    ],
-   "start": 33.721999999999994,
+   "start": 39.227000000000004,
    "lines": [
     {
-     "start": 33.949999999999996,
-     "end": 35.425,
+     "start": 39.455000000000005,
+     "end": 40.93000000000001,
      "phrases": [
       {
        "cap": "Remember: read the name.",
        "say": "Remember: read the name.",
-       "start": 33.949999999999996,
-       "end": 35.425
+       "start": 39.455000000000005,
+       "end": 40.93000000000001
       }
      ]
     },
     {
-     "start": 35.625,
-     "end": 39.815,
+     "start": 41.13000000000001,
+     "end": 45.32000000000001,
      "phrases": [
       {
        "cap": "Don't trust the color,",
        "say": "Don't trust the color,",
-       "start": 35.625,
-       "end": 36.958125
+       "start": 41.13000000000001,
+       "end": 42.46312500000001
       },
       {
        "cap": "and reject anything that's unmarked or mismatched.",
        "say": "and reject anything that's unmarked or mismatched.",
-       "start": 36.958125,
-       "end": 39.815
+       "start": 42.46312500000001,
+       "end": 45.32000000000001
       }
      ]
     }
    ],
-   "end": 41.114999999999995
+   "end": 46.620000000000005
   }
  ]
 }

@@ -2,7 +2,7 @@
  "id": "9.5",
  "title": "It's all in my head",
  "era": "all",
- "duration": 43.435,
+ "duration": 48.525000000000006,
  "scenes": [
   {
    "id": "hook",
@@ -221,7 +221,7 @@
    "end": 37.257
   },
   {
-   "id": "remember",
+   "id": "call",
    "pages": [
     69
    ],
@@ -229,36 +229,70 @@
    "lines": [
     {
      "start": 37.485,
-     "end": 39.32,
+     "end": 42.195,
      "phrases": [
       {
-       "cap": "Remember: write it before you do it.",
-       "say": "Remember: write it before you do it.",
+       "cap": "If the teacher has to step out,",
+       "say": "If the teacher has to step out,",
        "start": 37.485,
-       "end": 39.32
-      }
-     ]
-    },
-    {
-     "start": 39.52,
-     "end": 42.135000000000005,
-     "phrases": [
-      {
-       "cap": "5 parts,",
-       "say": "Five parts,",
-       "start": 39.52,
-       "end": 40.45816666666667
+       "end": 39.28125
       },
       {
-       "cap": "and always an instructor in the room.",
-       "say": "and always an instructor in the room.",
-       "start": 40.45816666666667,
-       "end": 42.135000000000005
+       "cap": "the work stops,",
+       "say": "the work stops,",
+       "start": 39.28125,
+       "end": 40.439625
+      },
+      {
+       "cap": "or another instructor takes over.",
+       "say": "or another instructor takes over.",
+       "start": 40.439625,
+       "end": 42.195
       }
      ]
     }
    ],
-   "end": 43.435
+   "end": 42.347
+  },
+  {
+   "id": "remember",
+   "pages": [
+    69
+   ],
+   "start": 42.347,
+   "lines": [
+    {
+     "start": 42.575,
+     "end": 44.410000000000004,
+     "phrases": [
+      {
+       "cap": "Remember: write it before you do it.",
+       "say": "Remember: write it before you do it.",
+       "start": 42.575,
+       "end": 44.410000000000004
+      }
+     ]
+    },
+    {
+     "start": 44.61000000000001,
+     "end": 47.22500000000001,
+     "phrases": [
+      {
+       "cap": "5 parts,",
+       "say": "Five parts,",
+       "start": 44.61000000000001,
+       "end": 45.548166666666674
+      },
+      {
+       "cap": "and always an instructor in the room.",
+       "say": "and always an instructor in the room.",
+       "start": 45.548166666666674,
+       "end": 47.22500000000001
+      }
+     ]
+    }
+   ],
+   "end": 48.525000000000006
   }
  ]
 }

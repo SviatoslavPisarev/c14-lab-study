@@ -2,7 +2,7 @@
  "id": "11.1",
  "title": "One walk, twelve questions",
  "era": "all",
- "duration": 40.175,
+ "duration": 47.245000000000005,
  "scenes": [
   {
    "id": "hook",
@@ -182,72 +182,101 @@
    "end": 30.191999999999997
   },
   {
-   "id": "fix",
+   "id": "who",
    "pages": [
+    55,
     79
    ],
    "start": 30.191999999999997,
    "lines": [
     {
      "start": 30.419999999999998,
-     "end": 33.12,
+     "end": 37.11,
      "phrases": [
       {
-       "cap": "If the answer to any of these is no, correct it now.",
-       "say": "If the answer to any of these is no, correct it now.",
+       "cap": "Has the owner named an impairment coordinator?",
+       "say": "Has the owner named an impairment coordinator?",
        "start": 30.419999999999998,
-       "end": 33.12
+       "end": 33.2665
+      },
+      {
+       "cap": "That's who you tell when an alarm or a sprinkler system needs repair.",
+       "say": "That's who you tell when an alarm or a sprinkler system needs repair.",
+       "start": 33.2665,
+       "end": 37.11
       }
      ]
     }
    ],
-   "end": 33.272
+   "end": 37.262
+  },
+  {
+   "id": "fix",
+   "pages": [
+    79
+   ],
+   "start": 37.262,
+   "lines": [
+    {
+     "start": 37.49,
+     "end": 40.190000000000005,
+     "phrases": [
+      {
+       "cap": "If the answer to any of these is no, correct it now.",
+       "say": "If the answer to any of these is no, correct it now.",
+       "start": 37.49,
+       "end": 40.190000000000005
+      }
+     ]
+    }
+   ],
+   "end": 40.342000000000006
   },
   {
    "id": "remember",
    "pages": [
     79
    ],
-   "start": 33.272,
+   "start": 40.342000000000006,
    "lines": [
     {
-     "start": 33.5,
-     "end": 35.93,
+     "start": 40.57000000000001,
+     "end": 43.00000000000001,
      "phrases": [
       {
        "cap": "Remember: walk it before the inspector does.",
        "say": "Remember: walk it before the inspector does.",
-       "start": 33.5,
-       "end": 35.93
+       "start": 40.57000000000001,
+       "end": 43.00000000000001
       }
      ]
     },
     {
-     "start": 36.13,
-     "end": 38.875,
+     "start": 43.20000000000001,
+     "end": 45.94500000000001,
      "phrases": [
       {
        "cap": "Permit first,",
        "say": "Permit first,",
-       "start": 36.13,
-       "end": 37.12925
+       "start": 43.20000000000001,
+       "end": 44.199250000000006
       },
       {
        "cap": "then what you can see,",
        "say": "then what you can see,",
-       "start": 37.12925,
-       "end": 38.04
+       "start": 44.199250000000006,
+       "end": 45.11
       },
       {
        "cap": "then the records.",
        "say": "then the records.",
-       "start": 38.04,
-       "end": 38.875
+       "start": 45.11,
+       "end": 45.94500000000001
       }
      ]
     }
    ],
-   "end": 40.175
+   "end": 47.245000000000005
   }
  ]
 }

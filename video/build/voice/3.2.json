@@ -2,7 +2,7 @@
  "id": "3.2",
  "title": "The empty bottle isn't empty",
  "era": "all",
- "duration": 43.985,
+ "duration": 48.13000000000001,
  "scenes": [
   {
    "id": "hook",
@@ -144,39 +144,67 @@
    "end": 22.026999999999997
   },
   {
-   "id": "not",
+   "id": "reach",
    "pages": [
-    25,
     26
    ],
    "start": 22.026999999999997,
    "lines": [
     {
      "start": 22.255,
-     "end": 27.604999999999997,
+     "end": 26.02,
      "phrases": [
       {
-       "cap": "No storage in hallways or stairwells.",
-       "say": "No storage in hallways or stairwells.",
+       "cap": "You should be able to reach an exit easily",
+       "say": "You should be able to reach an exit easily",
        "start": 22.255,
-       "end": 24.68133333333333
+       "end": 24.695875
       },
       {
-       "cap": "No liquids near outlets.",
-       "say": "No liquids near outlets.",
-       "start": 24.68133333333333,
-       "end": 26.3375
-      },
-      {
-       "cap": "No dust building up.",
-       "say": "No dust building up.",
-       "start": 26.3375,
-       "end": 27.604999999999997
+       "cap": "from any point in the lab.",
+       "say": "from any point in the lab.",
+       "start": 24.695875,
+       "end": 26.02
       }
      ]
     }
    ],
-   "end": 27.756999999999994
+   "end": 26.171999999999997
+  },
+  {
+   "id": "not",
+   "pages": [
+    25,
+    26
+   ],
+   "start": 26.171999999999997,
+   "lines": [
+    {
+     "start": 26.4,
+     "end": 31.75,
+     "phrases": [
+      {
+       "cap": "No storage in hallways or stairwells.",
+       "say": "No storage in hallways or stairwells.",
+       "start": 26.4,
+       "end": 28.82633333333333
+      },
+      {
+       "cap": "No liquids near outlets.",
+       "say": "No liquids near outlets.",
+       "start": 28.82633333333333,
+       "end": 30.482499999999998
+      },
+      {
+       "cap": "No dust building up.",
+       "say": "No dust building up.",
+       "start": 30.482499999999998,
+       "end": 31.75
+      }
+     ]
+    }
+   ],
+   "end": 31.902
   },
   {
    "id": "report",
@@ -184,92 +212,92 @@
     26,
     27
    ],
-   "start": 27.756999999999994,
+   "start": 31.902,
    "lines": [
     {
-     "start": 27.984999999999996,
-     "end": 32.66499999999999,
+     "start": 32.13,
+     "end": 36.81,
      "phrases": [
       {
        "cap": "Broken alarm, fire door or exit sign?",
        "say": "Broken alarm, fire door or exit sign?",
-       "start": 27.984999999999996,
-       "end": 30.847416666666664
+       "start": 32.13,
+       "end": 34.99241666666667
       },
       {
        "cap": "The building owner maintains those.",
        "say": "The building owner maintains those.",
-       "start": 30.847416666666664,
-       "end": 32.66499999999999
+       "start": 34.99241666666667,
+       "end": 36.81
       }
      ]
     },
     {
-     "start": 32.864999999999995,
-     "end": 35.879999999999995,
+     "start": 37.010000000000005,
+     "end": 40.025000000000006,
      "phrases": [
       {
        "cap": "Your job, once you know, is to report it",
        "say": "Your job, once you know, is to report it",
-       "start": 32.864999999999995,
-       "end": 35.16920833333333
+       "start": 37.010000000000005,
+       "end": 39.31420833333334
       },
       {
        "cap": "immediately.",
        "say": "immediately.",
-       "start": 35.16920833333333,
-       "end": 35.879999999999995
+       "start": 39.31420833333334,
+       "end": 40.025000000000006
       }
      ]
     }
    ],
-   "end": 36.032
+   "end": 40.17700000000001
   },
   {
    "id": "remember",
    "pages": [
     26
    ],
-   "start": 36.032,
+   "start": 40.17700000000001,
    "lines": [
     {
-     "start": 36.26,
-     "end": 38.019999999999996,
+     "start": 40.40500000000001,
+     "end": 42.165000000000006,
      "phrases": [
       {
        "cap": "Remember: empty isn't clean.",
        "say": "Remember: empty isn't clean.",
-       "start": 36.26,
-       "end": 38.019999999999996
+       "start": 40.40500000000001,
+       "end": 42.165000000000006
       }
      ]
     },
     {
-     "start": 38.22,
-     "end": 42.685,
+     "start": 42.36500000000001,
+     "end": 46.83000000000001,
      "phrases": [
       {
        "cap": "Keep the exits clear,",
        "say": "Keep the exits clear,",
-       "start": 38.22,
-       "end": 39.647958333333335
+       "start": 42.36500000000001,
+       "end": 43.792958333333345
       },
       {
        "cap": "clean surfaces and spills,",
        "say": "clean surfaces and spills,",
-       "start": 39.647958333333335,
-       "end": 41.506541666666664
+       "start": 43.792958333333345,
+       "end": 45.651541666666674
       },
       {
        "cap": "and report what's broken.",
        "say": "and report what's broken.",
-       "start": 41.506541666666664,
-       "end": 42.685
+       "start": 45.651541666666674,
+       "end": 46.83000000000001
       }
      ]
     }
    ],
-   "end": 43.985
+   "end": 48.13000000000001
   }
  ]
 }

@@ -2,7 +2,7 @@
  "id": "9.2",
  "title": "One scratch in the glass",
  "era": "all",
- "duration": 43.464999999999996,
+ "duration": 48.73500000000001,
  "scenes": [
   {
    "id": "hook",
@@ -61,7 +61,7 @@
    "end": 11.342000000000002
   },
   {
-   "id": "heat",
+   "id": "fail",
    "pages": [
     66
    ],
@@ -69,48 +69,76 @@
    "lines": [
     {
      "start": 11.570000000000002,
-     "end": 17.26,
+     "end": 16.46,
      "phrases": [
       {
-       "cap": "Next, choose how to heat it.",
-       "say": "Next, choose how to heat it.",
+       "cap": "And plan for it to fail.",
+       "say": "And plan for it to fail.",
        "start": 11.570000000000002,
-       "end": 13.482958333333336
+       "end": 13.261333333333335
       },
       {
-       "cap": "Strong oxidizers, like perchloric acid,",
-       "say": "Strong oxidizers, like perchloric acid,",
-       "start": 13.482958333333336,
-       "end": 16.240708333333338
-      },
-      {
-       "cap": "have a special rule.",
-       "say": "have a special rule.",
-       "start": 16.240708333333338,
-       "end": 17.26
-      }
-     ]
-    },
-    {
-     "start": 17.46,
-     "end": 20.240000000000002,
-     "phrases": [
-      {
-       "cap": "Never use a gas flame.",
-       "say": "Never use a gas flame.",
-       "start": 17.46,
-       "end": 18.981208333333335
-      },
-      {
-       "cap": "Never use an oil bath.",
-       "say": "Never use an oil bath.",
-       "start": 18.981208333333335,
-       "end": 20.240000000000002
+       "cap": "If this flask breaks now, where does the hot solvent go?",
+       "say": "If this flask breaks now, where does the hot solvent go?",
+       "start": 13.261333333333335,
+       "end": 16.46
       }
      ]
     }
    ],
-   "end": 20.392
+   "end": 16.612
+  },
+  {
+   "id": "heat",
+   "pages": [
+    66
+   ],
+   "start": 16.612,
+   "lines": [
+    {
+     "start": 16.84,
+     "end": 22.53,
+     "phrases": [
+      {
+       "cap": "Next, choose how to heat it.",
+       "say": "Next, choose how to heat it.",
+       "start": 16.84,
+       "end": 18.752958333333332
+      },
+      {
+       "cap": "Strong oxidizers, like perchloric acid,",
+       "say": "Strong oxidizers, like perchloric acid,",
+       "start": 18.752958333333332,
+       "end": 21.510708333333334
+      },
+      {
+       "cap": "have a special rule.",
+       "say": "have a special rule.",
+       "start": 21.510708333333334,
+       "end": 22.53
+      }
+     ]
+    },
+    {
+     "start": 22.73,
+     "end": 25.51,
+     "phrases": [
+      {
+       "cap": "Never use a gas flame.",
+       "say": "Never use a gas flame.",
+       "start": 22.73,
+       "end": 24.251208333333334
+      },
+      {
+       "cap": "Never use an oil bath.",
+       "say": "Never use an oil bath.",
+       "start": 24.251208333333334,
+       "end": 25.51
+      }
+     ]
+    }
+   ],
+   "end": 25.662
   },
   {
    "id": "still",
@@ -118,114 +146,114 @@
     50,
     66
    ],
-   "start": 20.392,
+   "start": 25.662,
    "lines": [
     {
-     "start": 20.62,
-     "end": 26.72,
+     "start": 25.89,
+     "end": 31.990000000000002,
      "phrases": [
       {
        "cap": "With a solvent still, there are two things to avoid:",
        "say": "With a solvent still, there are two things to avoid:",
-       "start": 20.62,
-       "end": 23.697125
+       "start": 25.89,
+       "end": 28.967125
       },
       {
        "cap": "peroxides, which form in old ether,",
        "say": "peroxides, which form in old ether,",
-       "start": 23.697125,
-       "end": 25.934625
+       "start": 28.967125,
+       "end": 31.204625
       },
       {
        "cap": "and overheating.",
        "say": "and overheating.",
-       "start": 25.934625,
-       "end": 26.72
+       "start": 31.204625,
+       "end": 31.990000000000002
       }
      ]
     }
    ],
-   "end": 26.871999999999996
+   "end": 32.142
   },
   {
    "id": "vapor",
    "pages": [
     66
    ],
-   "start": 26.871999999999996,
+   "start": 32.142,
    "lines": [
     {
-     "start": 27.099999999999998,
-     "end": 34.955,
+     "start": 32.370000000000005,
+     "end": 40.22500000000001,
      "phrases": [
       {
        "cap": "Filtering, evaporating",
        "say": "Filtering, evaporating",
-       "start": 27.099999999999998,
-       "end": 28.51
+       "start": 32.370000000000005,
+       "end": 33.78
       },
       {
        "cap": "and spinning in a centrifuge also release vapor.",
        "say": "and spinning in a centrifuge also release vapor.",
-       "start": 28.51,
-       "end": 31.75433333333333
+       "start": 33.78,
+       "end": 37.02433333333334
       },
       {
        "cap": "So keep ignition sources away,",
        "say": "So keep ignition sources away,",
-       "start": 31.75433333333333,
-       "end": 33.796791666666664
+       "start": 37.02433333333334,
+       "end": 39.066791666666674
       },
       {
        "cap": "and keep the air moving.",
        "say": "and keep the air moving.",
-       "start": 33.796791666666664,
-       "end": 34.955
+       "start": 39.066791666666674,
+       "end": 40.22500000000001
       }
      ]
     }
    ],
-   "end": 35.107
+   "end": 40.37700000000001
   },
   {
    "id": "remember",
    "pages": [
     66
    ],
-   "start": 35.107,
+   "start": 40.37700000000001,
    "lines": [
     {
-     "start": 35.335,
-     "end": 37.205,
+     "start": 40.60500000000001,
+     "end": 42.47500000000001,
      "phrases": [
       {
        "cap": "Remember: glass, heat, vapor.",
        "say": "Remember: glass, heat, vapor.",
-       "start": 35.335,
-       "end": 37.205
+       "start": 40.60500000000001,
+       "end": 42.47500000000001
       }
      ]
     },
     {
-     "start": 37.405,
-     "end": 42.165,
+     "start": 42.67500000000001,
+     "end": 47.43500000000001,
      "phrases": [
       {
        "cap": "Check the glass every time,",
        "say": "Check the glass every time,",
-       "start": 37.405,
-       "end": 39.143
+       "start": 42.67500000000001,
+       "end": 44.41300000000001
       },
       {
        "cap": "and no flame or oil bath for strong oxidizers.",
        "say": "and no flame or oil bath for strong oxidizers.",
-       "start": 39.143,
-       "end": 42.165
+       "start": 44.41300000000001,
+       "end": 47.43500000000001
       }
      ]
     }
    ],
-   "end": 43.464999999999996
+   "end": 48.73500000000001
   }
  ]
 }

@@ -2,7 +2,7 @@
  "id": "3.3",
  "title": "These two can never meet",
  "era": "all",
- "duration": 44.715,
+ "duration": 48.11,
  "scenes": [
   {
    "id": "hook",
@@ -194,78 +194,107 @@
    "end": 30.627
   },
   {
-   "id": "dilute",
+   "id": "table",
    "pages": [
-    27
+    27,
+    28
    ],
    "start": 30.627,
    "lines": [
     {
      "start": 30.855,
-     "end": 36.125,
+     "end": 33.87,
      "phrases": [
       {
-       "cap": "And when you dilute a corrosive,",
-       "say": "And when you dilute a corrosive,",
+       "cap": "Not sure about a pair?",
+       "say": "Not sure about a pair?",
        "start": 30.855,
-       "end": 32.61108333333333
+       "end": 32.33925
       },
       {
-       "cap": "pour it slowly into the water.",
-       "say": "pour it slowly into the water.",
-       "start": 32.61108333333333,
-       "end": 34.667208333333335
-      },
-      {
-       "cap": "Never water into acid.",
-       "say": "Never water into acid.",
-       "start": 34.667208333333335,
-       "end": 36.125
+       "cap": "Look up both of them in the table.",
+       "say": "Look up both of them in the table.",
+       "start": 32.33925,
+       "end": 33.87
       }
      ]
     }
    ],
-   "end": 36.277
+   "end": 34.022
+  },
+  {
+   "id": "dilute",
+   "pages": [
+    27
+   ],
+   "start": 34.022,
+   "lines": [
+    {
+     "start": 34.25,
+     "end": 39.519999999999996,
+     "phrases": [
+      {
+       "cap": "And when you dilute a corrosive,",
+       "say": "And when you dilute a corrosive,",
+       "start": 34.25,
+       "end": 36.006083333333336
+      },
+      {
+       "cap": "pour it slowly into the water.",
+       "say": "pour it slowly into the water.",
+       "start": 36.006083333333336,
+       "end": 38.06220833333333
+      },
+      {
+       "cap": "Never water into acid.",
+       "say": "Never water into acid.",
+       "start": 38.06220833333333,
+       "end": 39.519999999999996
+      }
+     ]
+    }
+   ],
+   "end": 39.672
   },
   {
    "id": "remember",
    "pages": [
     27
    ],
-   "start": 36.277,
+   "start": 39.672,
    "lines": [
     {
-     "start": 36.505,
-     "end": 38.545,
+     "start": 39.9,
+     "end": 41.94,
      "phrases": [
       {
        "cap": "Remember: never in the same cabinet.",
        "say": "Remember: never in the same cabinet.",
-       "start": 36.505,
-       "end": 38.545
+       "start": 39.9,
+       "end": 41.94
       }
      ]
     },
     {
-     "start": 38.745000000000005,
-     "end": 43.415000000000006,
+     "start": 42.14,
+     "end": 46.81,
      "phrases": [
       {
        "cap": "Keep them 20 feet apart,",
        "say": "Keep them twenty feet apart,",
-       "start": 38.745000000000005,
-       "end": 40.589041666666674
+       "start": 42.14,
+       "end": 43.98404166666667
       },
       {
        "cap": "or use a partition that goes 18 inches past.",
        "say": "or use a partition that goes eighteen inches past.",
-       "start": 40.589041666666674,
-       "end": 43.415000000000006
+       "start": 43.98404166666667,
+       "end": 46.81
       }
      ]
     }
    ],
-   "end": 44.715
+   "end": 48.11
   }
  ]
 }

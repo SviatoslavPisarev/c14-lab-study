@@ -2,7 +2,7 @@
  "id": "10.4",
  "title": "Which one do you close first?",
  "era": "all",
- "duration": 39.25,
+ "duration": 45.87499999999999,
  "scenes": [
   {
    "id": "hook",
@@ -142,60 +142,100 @@
    "end": 22.252
   },
   {
-   "id": "eyes",
+   "id": "handle",
    "pages": [
-    76
+    75
    ],
    "start": 22.252,
    "lines": [
     {
      "start": 22.48,
-     "end": 26.07,
+     "end": 25.84,
      "phrases": [
       {
-       "cap": "Everyone in the area needs eye protection, including visitors.",
-       "say": "Everyone in the area needs eye protection, including visitors.",
+       "cap": "Keep the valve where you can reach it,",
+       "say": "Keep the valve where you can reach it,",
        "start": 22.48,
-       "end": 26.07
+       "end": 24.4
+      },
+      {
+       "cap": "and never take off its handle.",
+       "say": "and never take off its handle.",
+       "start": 24.4,
+       "end": 25.84
+      }
+     ]
+    },
+    {
+     "start": 26.04,
+     "end": 28.724999999999998,
+     "phrases": [
+      {
+       "cap": "If there's a leak, somebody has to close it fast.",
+       "say": "If there's a leak, somebody has to close it fast.",
+       "start": 26.04,
+       "end": 28.724999999999998
       }
      ]
     }
    ],
-   "end": 26.221999999999998
+   "end": 28.876999999999995
+  },
+  {
+   "id": "eyes",
+   "pages": [
+    76
+   ],
+   "start": 28.876999999999995,
+   "lines": [
+    {
+     "start": 29.104999999999997,
+     "end": 32.69499999999999,
+     "phrases": [
+      {
+       "cap": "Everyone in the area needs eye protection, including visitors.",
+       "say": "Everyone in the area needs eye protection, including visitors.",
+       "start": 29.104999999999997,
+       "end": 32.69499999999999
+      }
+     ]
+    }
+   ],
+   "end": 32.846999999999994
   },
   {
    "id": "use",
    "pages": [
     76
    ],
-   "start": 26.221999999999998,
+   "start": 32.846999999999994,
    "lines": [
     {
-     "start": 26.45,
-     "end": 33.665,
+     "start": 33.074999999999996,
+     "end": 40.28999999999999,
      "phrases": [
       {
        "cap": "It's in use if it's connected,",
        "say": "It's in use if it's connected,",
-       "start": 26.45,
-       "end": 28.092333333333332
+       "start": 33.074999999999996,
+       "end": 34.71733333333333
       },
       {
        "cap": "or if it's the spare next to one that is.",
        "say": "or if it's the spare next to one that is.",
-       "start": 28.092333333333332,
-       "end": 30.820708333333332
+       "start": 34.71733333333333,
+       "end": 37.44570833333333
       },
       {
        "cap": "If not, shut it off, cap it, and move it to storage.",
        "say": "If not, shut it off, cap it, and move it to storage.",
-       "start": 30.820708333333332,
-       "end": 33.665
+       "start": 37.44570833333333,
+       "end": 40.28999999999999
       }
      ]
     }
    ],
-   "end": 33.817
+   "end": 40.44199999999999
   },
   {
    "id": "remember",
@@ -203,40 +243,40 @@
     75,
     76
    ],
-   "start": 33.817,
+   "start": 40.44199999999999,
    "lines": [
     {
-     "start": 34.045,
-     "end": 35.83,
+     "start": 40.669999999999995,
+     "end": 42.45499999999999,
      "phrases": [
       {
        "cap": "Remember: close the valve first.",
        "say": "Remember: close the valve first.",
-       "start": 34.045,
-       "end": 35.83
+       "start": 40.669999999999995,
+       "end": 42.45499999999999
       }
      ]
     },
     {
-     "start": 36.03,
-     "end": 37.95,
+     "start": 42.654999999999994,
+     "end": 44.574999999999996,
      "phrases": [
       {
        "cap": "2 gauges,",
        "say": "Two gauges,",
-       "start": 36.03,
-       "end": 36.982875
+       "start": 42.654999999999994,
+       "end": 43.60787499999999
       },
       {
        "cap": "and open it slowly.",
        "say": "and open it slowly.",
-       "start": 36.982875,
-       "end": 37.95
+       "start": 43.60787499999999,
+       "end": 44.574999999999996
       }
      ]
     }
    ],
-   "end": 39.25
+   "end": 45.87499999999999
   }
  ]
 }

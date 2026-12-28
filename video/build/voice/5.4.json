@@ -2,7 +2,7 @@
  "id": "5.4",
  "title": "Is this hood safe to use?",
  "era": "all",
- "duration": 38.705,
+ "duration": 47.57500000000001,
  "scenes": [
   {
    "id": "hook",
@@ -102,7 +102,7 @@
    "end": 18.546999999999997
   },
   {
-   "id": "fail",
+   "id": "sign",
    "pages": [
     42
    ],
@@ -110,64 +110,116 @@
    "lines": [
     {
      "start": 18.775,
-     "end": 23.159999999999997,
+     "end": 27.265,
      "phrases": [
       {
-       "cap": "If a hood fails, stop all work in it immediately,",
-       "say": "If a hood fails, stop all work in it immediately,",
+       "cap": "You should find 5 things there:",
+       "say": "You should find five things there:",
        "start": 18.775,
-       "end": 21.325
+       "end": 20.824375
       },
       {
-       "cap": "and mark it \"Do not use.\"",
-       "say": "and mark it: do not use.",
-       "start": 21.325,
-       "end": 23.159999999999997
+       "cap": "the date of the last test,",
+       "say": "the date of the last test,",
+       "start": 20.824375,
+       "end": 22.30258333333333
+      },
+      {
+       "cap": "how often it's tested,",
+       "say": "how often it's tested,",
+       "start": 22.30258333333333,
+       "end": 23.545
+      },
+      {
+       "cap": "the average air speed,",
+       "say": "the average air speed,",
+       "start": 23.545,
+       "end": 25.087791666666664
+      },
+      {
+       "cap": "where the fan is,",
+       "say": "where the fan is,",
+       "start": 25.087791666666664,
+       "end": 26.075
+      },
+      {
+       "cap": "and the inspector's name.",
+       "say": "and the inspector's name.",
+       "start": 26.075,
+       "end": 27.265
       }
      ]
     }
    ],
-   "end": 23.311999999999994
+   "end": 27.416999999999998
+  },
+  {
+   "id": "fail",
+   "pages": [
+    42
+   ],
+   "start": 27.416999999999998,
+   "lines": [
+    {
+     "start": 27.645,
+     "end": 32.03,
+     "phrases": [
+      {
+       "cap": "If a hood fails, stop all work in it immediately,",
+       "say": "If a hood fails, stop all work in it immediately,",
+       "start": 27.645,
+       "end": 30.195
+      },
+      {
+       "cap": "and mark it \"Do not use.\"",
+       "say": "and mark it: do not use.",
+       "start": 30.195,
+       "end": 32.03
+      }
+     ]
+    }
+   ],
+   "end": 32.182
   },
   {
    "id": "perchloric",
    "pages": [
     43
    ],
-   "start": 23.311999999999994,
+   "start": 32.182,
    "lines": [
     {
-     "start": 23.539999999999996,
-     "end": 28.939999999999998,
+     "start": 32.410000000000004,
+     "end": 37.81,
      "phrases": [
       {
        "cap": "Heating perchloric acid is a special case.",
        "say": "Heating perchloric acid is a special case.",
-       "start": 23.539999999999996,
-       "end": 26.542874999999995
+       "start": 32.410000000000004,
+       "end": 35.41287500000001
       },
       {
        "cap": "It can leave explosive residue in the ducts.",
        "say": "It can leave explosive residue in the ducts.",
-       "start": 26.542874999999995,
-       "end": 28.939999999999998
+       "start": 35.41287500000001,
+       "end": 37.81
       }
      ]
     },
     {
-     "start": 29.139999999999997,
-     "end": 32.169999999999995,
+     "start": 38.010000000000005,
+     "end": 41.040000000000006,
      "phrases": [
       {
        "cap": "So it gets its own hood, washed down after each use.",
        "say": "So it gets its own hood, washed down after each use.",
-       "start": 29.139999999999997,
-       "end": 32.169999999999995
+       "start": 38.010000000000005,
+       "end": 41.040000000000006
       }
      ]
     }
    ],
-   "end": 32.321999999999996
+   "end": 41.19200000000001
   },
   {
    "id": "remember",
@@ -175,40 +227,40 @@
     41,
     42
    ],
-   "start": 32.321999999999996,
+   "start": 41.19200000000001,
    "lines": [
     {
-     "start": 32.55,
-     "end": 34.675,
+     "start": 41.42000000000001,
+     "end": 43.54500000000001,
      "phrases": [
       {
        "cap": "Remember: look for the inspection sign.",
        "say": "Remember: look for the inspection sign.",
-       "start": 32.55,
-       "end": 34.675
+       "start": 41.42000000000001,
+       "end": 43.54500000000001
       }
      ]
     },
     {
-     "start": 34.875,
-     "end": 37.405,
+     "start": 43.74500000000001,
+     "end": 46.27500000000001,
      "phrases": [
       {
        "cap": "Tested every year,",
        "say": "Tested every year,",
-       "start": 34.875,
-       "end": 35.915
+       "start": 43.74500000000001,
+       "end": 44.785
       },
       {
        "cap": "and no work if it fails.",
        "say": "and no work if it fails.",
-       "start": 35.915,
-       "end": 37.405
+       "start": 44.785,
+       "end": 46.27500000000001
       }
      ]
     }
    ],
-   "end": 38.705
+   "end": 47.57500000000001
   }
  ]
 }

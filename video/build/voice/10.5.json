@@ -2,7 +2,7 @@
  "id": "10.5",
  "title": "Empty, but not harmless",
  "era": "all",
- "duration": 39.485,
+ "duration": 47.56,
  "scenes": [
   {
    "id": "hook",
@@ -89,88 +89,134 @@
    "end": 16.307
   },
   {
-   "id": "care",
+   "id": "tag",
    "pages": [
-    76
+    77
    ],
    "start": 16.307,
    "lines": [
     {
      "start": 16.535,
-     "end": 20.095,
+     "end": 24.23,
      "phrases": [
       {
-       "cap": "Then treat it just like a full one: upright, secured and capped.",
-       "say": "Then treat it just like a full one: upright, secured and capped.",
+       "cap": "Some labs use a tag that you tear as you go.",
+       "say": "Some labs use a tag that you tear as you go.",
        "start": 16.535,
-       "end": 20.095
+       "end": 19.627833333333335
+      },
+      {
+       "cap": "First it says full,",
+       "say": "First it says full,",
+       "start": 19.627833333333335,
+       "end": 20.615
+      },
+      {
+       "cap": "then in service,",
+       "say": "then in service,",
+       "start": 20.615,
+       "end": 21.656416666666665
+      },
+      {
+       "cap": "and then empty.",
+       "say": "and then empty.",
+       "start": 21.656416666666665,
+       "end": 22.85
+      },
+      {
+       "cap": "So nobody has to guess.",
+       "say": "So nobody has to guess.",
+       "start": 22.85,
+       "end": 24.23
       }
      ]
     }
    ],
-   "end": 20.246999999999996
+   "end": 24.381999999999998
+  },
+  {
+   "id": "care",
+   "pages": [
+    76
+   ],
+   "start": 24.381999999999998,
+   "lines": [
+    {
+     "start": 24.61,
+     "end": 28.169999999999998,
+     "phrases": [
+      {
+       "cap": "Then treat it just like a full one: upright, secured and capped.",
+       "say": "Then treat it just like a full one: upright, secured and capped.",
+       "start": 24.61,
+       "end": 28.169999999999998
+      }
+     ]
+    }
+   ],
+   "end": 28.321999999999996
   },
   {
    "id": "pipe",
    "pages": [
     77
    ],
-   "start": 20.246999999999996,
+   "start": 28.321999999999996,
    "lines": [
     {
-     "start": 20.474999999999998,
-     "end": 25.615,
+     "start": 28.549999999999997,
+     "end": 33.69,
      "phrases": [
       {
        "cap": "Gas pipes need the name of the gas on them too:",
        "say": "Gas pipes need the name of the gas on them too:",
-       "start": 20.474999999999998,
-       "end": 23.334166666666665
+       "start": 28.549999999999997,
+       "end": 31.409166666666664
       },
       {
        "cap": "at the supply point,",
        "say": "at the supply point,",
-       "start": 23.334166666666665,
-       "end": 24.517083333333332
+       "start": 31.409166666666664,
+       "end": 32.59208333333333
       },
       {
        "cap": "and at every outlet.",
        "say": "and at every outlet.",
-       "start": 24.517083333333332,
-       "end": 25.615
+       "start": 32.59208333333333,
+       "end": 33.69
       }
      ]
     }
    ],
-   "end": 25.766999999999996
+   "end": 33.842
   },
   {
    "id": "swap",
    "pages": [
     77
    ],
-   "start": 25.766999999999996,
+   "start": 33.842,
    "lines": [
     {
-     "start": 25.994999999999997,
-     "end": 31.604999999999997,
+     "start": 34.07,
+     "end": 39.68,
      "phrases": [
       {
        "cap": "And don't put a different gas through the same pipe or regulator.",
        "say": "And don't put a different gas through the same pipe or regulator.",
-       "start": 25.994999999999997,
-       "end": 29.79970833333333
+       "start": 34.07,
+       "end": 37.87470833333333
       },
       {
        "cap": "That takes a thorough review first.",
        "say": "That takes a thorough review first.",
-       "start": 29.79970833333333,
-       "end": 31.604999999999997
+       "start": 37.87470833333333,
+       "end": 39.68
       }
      ]
     }
    ],
-   "end": 31.756999999999994
+   "end": 39.832
   },
   {
    "id": "remember",
@@ -178,46 +224,46 @@
     76,
     77
    ],
-   "start": 31.756999999999994,
+   "start": 39.832,
    "lines": [
     {
-     "start": 31.984999999999996,
-     "end": 33.98,
+     "start": 40.06,
+     "end": 42.055,
      "phrases": [
       {
        "cap": "Remember: empty isn't harmless.",
        "say": "Remember: empty isn't harmless.",
-       "start": 31.984999999999996,
-       "end": 33.98
+       "start": 40.06,
+       "end": 42.055
       }
      ]
     },
     {
-     "start": 34.18,
-     "end": 38.185,
+     "start": 42.255,
+     "end": 46.260000000000005,
      "phrases": [
       {
        "cap": "Stop at 15 psia,",
        "say": "Stop at fifteen,",
-       "start": 34.18,
-       "end": 35.328916666666665
+       "start": 42.255,
+       "end": 43.40391666666667
       },
       {
        "cap": "mark it with the date,",
        "say": "mark it with the date,",
-       "start": 35.328916666666665,
-       "end": 36.52491666666667
+       "start": 43.40391666666667,
+       "end": 44.59991666666667
       },
       {
        "cap": "and name the pipes at both ends.",
        "say": "and name the pipes at both ends.",
-       "start": 36.52491666666667,
-       "end": 38.185
+       "start": 44.59991666666667,
+       "end": 46.260000000000005
       }
      ]
     }
    ],
-   "end": 39.485
+   "end": 47.56
   }
  ]
 }

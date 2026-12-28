@@ -2,7 +2,7 @@
  "id": "5.7",
  "title": "Just for an hour",
  "era": "all",
- "duration": 38.715,
+ "duration": 46.84500000000001,
  "scenes": [
   {
    "id": "hook",
@@ -175,32 +175,73 @@
    "end": 27.662
   },
   {
-   "id": "limit",
+   "id": "full",
    "pages": [
+    46,
     47
    ],
    "start": 27.662,
    "lines": [
     {
      "start": 27.89,
-     "end": 31.395,
+     "end": 35.64,
      "phrases": [
       {
-       "cap": "Under the new Fire Code,",
-       "say": "Under the new Fire Code,",
+       "cap": "Is the storage room full?",
+       "say": "Is the storage room full?",
        "start": 27.89,
-       "end": 29.447458333333334
+       "end": 29.57154166666667
       },
       {
-       "cap": "300 gallons is the maximum.",
-       "say": "three hundred gallons is the maximum.",
-       "start": 29.447458333333334,
-       "end": 31.395
+       "cap": "Then order less, or get rid of something.",
+       "say": "Then order less, or get rid of something.",
+       "start": 29.57154166666667,
+       "end": 32.116375
+      },
+      {
+       "cap": "Don't use the hallway or the stairs,",
+       "say": "Don't use the hallway or the stairs,",
+       "start": 32.116375,
+       "end": 34.029291666666666
+      },
+      {
+       "cap": "or the space in front of a door.",
+       "say": "or the space in front of a door.",
+       "start": 34.029291666666666,
+       "end": 35.64
       }
      ]
     }
    ],
-   "end": 31.546999999999997
+   "end": 35.792
+  },
+  {
+   "id": "limit",
+   "pages": [
+    47
+   ],
+   "start": 35.792,
+   "lines": [
+    {
+     "start": 36.02,
+     "end": 39.525000000000006,
+     "phrases": [
+      {
+       "cap": "Under the new Fire Code,",
+       "say": "Under the new Fire Code,",
+       "start": 36.02,
+       "end": 37.57745833333334
+      },
+      {
+       "cap": "300 gallons is the maximum.",
+       "say": "three hundred gallons is the maximum.",
+       "start": 37.57745833333334,
+       "end": 39.525000000000006
+      }
+     ]
+    }
+   ],
+   "end": 39.67700000000001
   },
   {
    "id": "remember",
@@ -208,40 +249,40 @@
     46,
     47
    ],
-   "start": 31.546999999999997,
+   "start": 39.67700000000001,
    "lines": [
     {
-     "start": 31.775,
-     "end": 33.695,
+     "start": 39.90500000000001,
+     "end": 41.82500000000001,
      "phrases": [
       {
        "cap": "Remember: clear exits, always.",
        "say": "Remember: clear exits, always.",
-       "start": 31.775,
-       "end": 33.695
+       "start": 39.90500000000001,
+       "end": 41.82500000000001
       }
      ]
     },
     {
-     "start": 33.895,
-     "end": 37.415000000000006,
+     "start": 42.02500000000001,
+     "end": 45.545000000000016,
      "phrases": [
       {
        "cap": "Keep the whole way out clear,",
        "say": "Keep the whole way out clear,",
-       "start": 33.895,
-       "end": 35.345
+       "start": 42.02500000000001,
+       "end": 43.475
       },
       {
        "cap": "and keep the storage room for storage.",
        "say": "and keep the storage room for storage.",
-       "start": 35.345,
-       "end": 37.415000000000006
+       "start": 43.475,
+       "end": 45.545000000000016
       }
      ]
     }
    ],
-   "end": 38.715
+   "end": 46.84500000000001
   }
  ]
 }

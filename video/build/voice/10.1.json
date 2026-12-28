@@ -2,7 +2,7 @@
  "id": "10.1",
  "title": "15 minutes for your eyes",
  "era": "all",
- "duration": 43.435,
+ "duration": 48.815000000000005,
  "scenes": [
   {
    "id": "hook",
@@ -55,7 +55,7 @@
    "end": 6.722
   },
   {
-   "id": "glasses",
+   "id": "long",
    "pages": [
     71
    ],
@@ -63,52 +63,86 @@
    "lines": [
     {
      "start": 6.95,
-     "end": 12.82,
+     "end": 11.95,
      "phrases": [
       {
-       "cap": "Better yet, wear proper safety glasses every time.",
-       "say": "Better yet, wear proper safety glasses every time.",
+       "cap": "That feels very long.",
+       "say": "That feels very long.",
        "start": 6.95,
-       "end": 10.342916666666667
+       "end": 8.538583333333333
       },
       {
-       "cap": "Ordinary glasses don't protect you well enough.",
-       "say": "Ordinary glasses don't protect you well enough.",
-       "start": 10.342916666666667,
-       "end": 12.82
+       "cap": "So help them keep going,",
+       "say": "So help them keep going,",
+       "start": 8.538583333333333,
+       "end": 9.77
+      },
+      {
+       "cap": "and have someone else call for medical help.",
+       "say": "and have someone else call for medical help.",
+       "start": 9.77,
+       "end": 11.95
       }
      ]
     }
    ],
-   "end": 12.972000000000001
+   "end": 12.102
+  },
+  {
+   "id": "glasses",
+   "pages": [
+    71
+   ],
+   "start": 12.102,
+   "lines": [
+    {
+     "start": 12.33,
+     "end": 18.2,
+     "phrases": [
+      {
+       "cap": "Better yet, wear proper safety glasses every time.",
+       "say": "Better yet, wear proper safety glasses every time.",
+       "start": 12.33,
+       "end": 15.722916666666666
+      },
+      {
+       "cap": "Ordinary glasses don't protect you well enough.",
+       "say": "Ordinary glasses don't protect you well enough.",
+       "start": 15.722916666666666,
+       "end": 18.2
+      }
+     ]
+    }
+   ],
+   "end": 18.351999999999997
   },
   {
    "id": "apart",
    "pages": [
     71
    ],
-   "start": 12.972000000000001,
+   "start": 18.351999999999997,
    "lines": [
     {
-     "start": 13.200000000000001,
-     "end": 20.325000000000003,
+     "start": 18.58,
+     "end": 25.705,
      "phrases": [
       {
        "cap": "Never store or use acids and bases near each other.",
        "say": "Never store or use acids and bases near each other.",
-       "start": 13.200000000000001,
-       "end": 16.778000000000002
+       "start": 18.58,
+       "end": 22.157999999999998
       },
       {
        "cap": "If they mix, they can release enough heat to cause an explosion.",
        "say": "If they mix, they can release enough heat to cause an explosion.",
-       "start": 16.778000000000002,
-       "end": 20.325000000000003
+       "start": 22.157999999999998,
+       "end": 25.705
       }
      ]
     }
    ],
-   "end": 20.477
+   "end": 25.856999999999996
   },
   {
    "id": "store",
@@ -116,34 +150,34 @@
     71,
     72
    ],
-   "start": 20.477,
+   "start": 25.856999999999996,
    "lines": [
     {
-     "start": 20.705000000000002,
-     "end": 28.19,
+     "start": 26.084999999999997,
+     "end": 33.57,
      "phrases": [
       {
        "cap": "The best place for acids is a polyethylene cabinet.",
        "say": "The best place for acids is a polyethylene cabinet.",
-       "start": 20.705000000000002,
-       "end": 24.362000000000002
+       "start": 26.084999999999997,
+       "end": 29.741999999999997
       },
       {
        "cap": "Ordinary metal corrodes quickly.",
        "say": "Ordinary metal corrodes quickly.",
-       "start": 24.362000000000002,
-       "end": 26.577375000000004
+       "start": 29.741999999999997,
+       "end": 31.957375
       },
       {
        "cap": "And keep them below eye level.",
        "say": "And keep them below eye level.",
-       "start": 26.577375000000004,
-       "end": 28.19
+       "start": 31.957375,
+       "end": 33.57
       }
      ]
     }
    ],
-   "end": 28.342
+   "end": 33.722
   },
   {
    "id": "five",
@@ -151,74 +185,74 @@
     71,
     72
    ],
-   "start": 28.342,
+   "start": 33.722,
    "lines": [
     {
-     "start": 28.57,
-     "end": 35.64,
+     "start": 33.95,
+     "end": 41.02,
      "phrases": [
       {
        "cap": "With more than 5 gallons,",
        "say": "With more than five gallons,",
-       "start": 28.57,
-       "end": 30.393250000000002
+       "start": 33.95,
+       "end": 35.773250000000004
       },
       {
        "cap": "you also need an emergency shower within 25 feet,",
        "say": "you also need an emergency shower within twenty-five feet,",
-       "start": 30.393250000000002,
-       "end": 33.93825
+       "start": 35.773250000000004,
+       "end": 39.318250000000006
       },
       {
        "cap": "and something to neutralize a spill.",
        "say": "and something to neutralize a spill.",
-       "start": 33.93825,
-       "end": 35.64
+       "start": 39.318250000000006,
+       "end": 41.02
       }
      ]
     }
    ],
-   "end": 35.792
+   "end": 41.172000000000004
   },
   {
    "id": "remember",
    "pages": [
     71
    ],
-   "start": 35.792,
+   "start": 41.172000000000004,
    "lines": [
     {
-     "start": 36.02,
-     "end": 38.46,
+     "start": 41.400000000000006,
+     "end": 43.84,
      "phrases": [
       {
        "cap": "Remember: keep acids and bases apart.",
        "say": "Remember: keep acids and bases apart.",
-       "start": 36.02,
-       "end": 38.46
+       "start": 41.400000000000006,
+       "end": 43.84
       }
      ]
     },
     {
-     "start": 38.660000000000004,
-     "end": 42.135000000000005,
+     "start": 44.040000000000006,
+     "end": 47.51500000000001,
      "phrases": [
       {
        "cap": "15 minutes for your eyes,",
        "say": "Fifteen minutes for your eyes,",
-       "start": 38.660000000000004,
-       "end": 40.26983333333334
+       "start": 44.040000000000006,
+       "end": 45.64983333333334
       },
       {
        "cap": "and a shower above 5 gallons.",
        "say": "and a shower above five gallons.",
-       "start": 40.26983333333334,
-       "end": 42.135000000000005
+       "start": 45.64983333333334,
+       "end": 47.51500000000001
       }
      ]
     }
    ],
-   "end": 43.435
+   "end": 48.815000000000005
   }
  ]
 }

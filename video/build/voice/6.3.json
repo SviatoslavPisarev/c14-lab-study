@@ -2,7 +2,7 @@
  "id": "6.3",
  "title": "How big can this bottle be?",
  "era": "all",
- "duration": 41.620000000000005,
+ "duration": 49.71500000000001,
  "scenes": [
   {
    "id": "hook",
@@ -137,38 +137,73 @@
    "end": 28.162
   },
   {
-   "id": "teach",
+   "id": "try",
    "pages": [
+    50,
     51
    ],
    "start": 28.162,
    "lines": [
     {
      "start": 28.39,
-     "end": 34.29,
+     "end": 36.105000000000004,
      "phrases": [
       {
-       "cap": "Teaching labs are stricter:",
-       "say": "Teaching labs are stricter:",
+       "cap": "Take acetone. It's Class IB.",
+       "say": "Take acetone. It's Class one B.",
        "start": 28.39,
-       "end": 30.299041666666668
+       "end": 31.127791666666667
       },
       {
-       "cap": "2.1 gallons in a safety can,",
-       "say": "two point one gallons in a safety can,",
-       "start": 30.299041666666668,
-       "end": 32.68020833333333
+       "cap": "A 1-gallon glass bottle is too big for it.",
+       "say": "A one-gallon glass bottle is too big for it.",
+       "start": 31.127791666666667,
+       "end": 33.80833333333334
       },
       {
-       "cap": "and 1 gallon in anything else.",
-       "say": "and one gallon in anything else.",
-       "start": 32.68020833333333,
-       "end": 34.29
+       "cap": "A safety can works, up to 5 gallons.",
+       "say": "A safety can works, up to five gallons.",
+       "start": 33.80833333333334,
+       "end": 36.105000000000004
       }
      ]
     }
    ],
-   "end": 34.442
+   "end": 36.257000000000005
+  },
+  {
+   "id": "teach",
+   "pages": [
+    51
+   ],
+   "start": 36.257000000000005,
+   "lines": [
+    {
+     "start": 36.48500000000001,
+     "end": 42.385000000000005,
+     "phrases": [
+      {
+       "cap": "Teaching labs are stricter:",
+       "say": "Teaching labs are stricter:",
+       "start": 36.48500000000001,
+       "end": 38.39404166666667
+      },
+      {
+       "cap": "2.1 gallons in a safety can,",
+       "say": "two point one gallons in a safety can,",
+       "start": 38.39404166666667,
+       "end": 40.77520833333334
+      },
+      {
+       "cap": "and 1 gallon in anything else.",
+       "say": "and one gallon in anything else.",
+       "start": 40.77520833333334,
+       "end": 42.385000000000005
+      }
+     ]
+    }
+   ],
+   "end": 42.537000000000006
   },
   {
    "id": "remember",
@@ -176,40 +211,40 @@
     50,
     51
    ],
-   "start": 34.442,
+   "start": 42.537000000000006,
    "lines": [
     {
-     "start": 34.67,
-     "end": 36.730000000000004,
+     "start": 42.76500000000001,
+     "end": 44.82500000000001,
      "phrases": [
       {
        "cap": "Remember: class first, then container.",
        "say": "Remember: class first, then container.",
-       "start": 34.67,
-       "end": 36.730000000000004
+       "start": 42.76500000000001,
+       "end": 44.82500000000001
       }
      ]
     },
     {
-     "start": 36.93000000000001,
-     "end": 40.32000000000001,
+     "start": 45.02500000000001,
+     "end": 48.41500000000001,
      "phrases": [
       {
        "cap": "Flammable, 5 at most.",
        "say": "Flammable, five at most.",
-       "start": 36.93000000000001,
-       "end": 38.62633333333334
+       "start": 45.02500000000001,
+       "end": 46.72133333333335
       },
       {
        "cap": "Combustible, 60 at most.",
        "say": "Combustible, sixty at most.",
-       "start": 38.62633333333334,
-       "end": 40.32000000000001
+       "start": 46.72133333333335,
+       "end": 48.41500000000001
       }
      ]
     }
    ],
-   "end": 41.620000000000005
+   "end": 49.71500000000001
   }
  ]
 }

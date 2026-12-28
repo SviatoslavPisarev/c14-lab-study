@@ -2,7 +2,7 @@
  "id": "1.1",
  "title": "The answer you should never leave out",
  "era": "all",
- "duration": 40.59,
+ "duration": 47.67500000000001,
  "scenes": [
   {
    "id": "hook",
@@ -125,52 +125,86 @@
    "end": 16.362
   },
   {
+   "id": "combine",
+   "pages": [
+    7
+   ],
+   "start": 16.362,
+   "lines": [
+    {
+     "start": 16.59,
+     "end": 23.295,
+     "phrases": [
+      {
+       "cap": "Some questions list statements I, II and III.",
+       "say": "Some questions list statements one, two and three.",
+       "start": 16.59,
+       "end": 19.558125
+      },
+      {
+       "cap": "Judge each one by itself.",
+       "say": "Judge each one by itself.",
+       "start": 19.558125,
+       "end": 21.56525
+      },
+      {
+       "cap": "Then pick the option that matches.",
+       "say": "Then pick the option that matches.",
+       "start": 21.56525,
+       "end": 23.295
+      }
+     ]
+    }
+   ],
+   "end": 23.447
+  },
+  {
    "id": "room",
    "pages": [
     4,
     7,
     11
    ],
-   "start": 16.362,
+   "start": 23.447,
    "lines": [
     {
-     "start": 16.59,
-     "end": 18.805,
+     "start": 23.675,
+     "end": 25.89,
      "phrases": [
       {
        "cap": "You can't bring the booklet,",
        "say": "You can't bring the booklet,",
-       "start": 16.59,
-       "end": 17.885708333333334
+       "start": 23.675,
+       "end": 24.970708333333334
       },
       {
        "cap": "or use your phone.",
        "say": "or use your phone.",
-       "start": 17.885708333333334,
-       "end": 18.805
+       "start": 24.970708333333334,
+       "end": 25.89
       }
      ]
     },
     {
-     "start": 19.005,
-     "end": 21.48,
+     "start": 26.09,
+     "end": 28.565,
      "phrases": [
       {
        "cap": "But the booklet's tables",
        "say": "But the booklet's tables",
-       "start": 19.005,
-       "end": 20.145
+       "start": 26.09,
+       "end": 27.23
       },
       {
        "cap": "are provided at the test.",
        "say": "are provided at the test.",
-       "start": 20.145,
-       "end": 21.48
+       "start": 27.23,
+       "end": 28.565
       }
      ]
     }
    ],
-   "end": 21.631999999999998
+   "end": 28.717
   },
   {
    "id": "help",
@@ -178,150 +212,150 @@
     7,
     8
    ],
-   "start": 21.631999999999998,
+   "start": 28.717,
    "lines": [
     {
-     "start": 21.86,
-     "end": 23.985,
+     "start": 28.945,
+     "end": 31.07,
      "phrases": [
       {
        "cap": "Screen frozen?",
        "say": "Screen frozen?",
-       "start": 21.86,
-       "end": 23.033749999999998
+       "start": 28.945,
+       "end": 30.11875
       },
       {
        "cap": "Tell the examiner.",
        "say": "Tell the examiner.",
-       "start": 23.033749999999998,
-       "end": 23.985
+       "start": 30.11875,
+       "end": 31.07
       }
      ]
     },
     {
-     "start": 24.185,
-     "end": 26.735,
+     "start": 31.27,
+     "end": 33.82,
      "phrases": [
       {
        "cap": "Stuck on a question?",
        "say": "Stuck on a question?",
-       "start": 24.185,
-       "end": 25.439999999999998
+       "start": 31.27,
+       "end": 32.525
       },
       {
        "cap": "Staff can't help with that.",
        "say": "Staff can't help with that.",
-       "start": 25.439999999999998,
-       "end": 26.735
+       "start": 32.525,
+       "end": 33.82
       }
      ]
     }
    ],
-   "end": 26.886999999999997
+   "end": 33.972
   },
   {
    "id": "plan",
    "pages": [
     7
    ],
-   "start": 26.886999999999997,
+   "start": 33.972,
    "lines": [
     {
-     "start": 27.115,
-     "end": 29.529999999999998,
+     "start": 34.2,
+     "end": 36.615,
      "phrases": [
       {
        "cap": "So make a plan.",
        "say": "So make a plan.",
-       "start": 27.115,
-       "end": 28.26770833333333
+       "start": 34.2,
+       "end": 35.35270833333334
       },
       {
        "cap": "Answer everything once.",
        "say": "Answer everything once.",
-       "start": 28.26770833333333,
-       "end": 29.529999999999998
+       "start": 35.35270833333334,
+       "end": 36.615
       }
      ]
     },
     {
-     "start": 29.729999999999997,
-     "end": 34.66,
+     "start": 36.815000000000005,
+     "end": 41.745000000000005,
      "phrases": [
       {
        "cap": "Then go back",
        "say": "Then go back",
-       "start": 29.729999999999997,
-       "end": 30.45120833333333
+       "start": 36.815000000000005,
+       "end": 37.53620833333334
       },
       {
        "cap": "and review the hard ones,",
        "say": "and review the hard ones,",
-       "start": 30.45120833333333,
-       "end": 31.982833333333332
+       "start": 37.53620833333334,
+       "end": 39.06783333333334
       },
       {
        "cap": "because you can look over every answer",
        "say": "because you can look over every answer",
-       "start": 31.982833333333332,
-       "end": 33.77591666666666
+       "start": 39.06783333333334,
+       "end": 40.86091666666667
       },
       {
        "cap": "before you finish.",
        "say": "before you finish.",
-       "start": 33.77591666666666,
-       "end": 34.66
+       "start": 40.86091666666667,
+       "end": 41.745000000000005
       }
      ]
     }
    ],
-   "end": 34.812
+   "end": 41.897000000000006
   },
   {
    "id": "remember",
    "pages": [
     7
    ],
-   "start": 34.812,
+   "start": 41.897000000000006,
    "lines": [
     {
-     "start": 35.04,
-     "end": 36.725,
+     "start": 42.12500000000001,
+     "end": 43.81000000000001,
      "phrases": [
       {
        "cap": "Remember:",
        "say": "Remember:",
-       "start": 35.04,
-       "end": 35.57
+       "start": 42.12500000000001,
+       "end": 42.655
       },
       {
        "cap": "answer all 50.",
        "say": "answer all fifty.",
-       "start": 35.57,
-       "end": 36.725
+       "start": 42.655,
+       "end": 43.81000000000001
       }
      ]
     },
     {
-     "start": 36.925000000000004,
-     "end": 39.290000000000006,
+     "start": 44.01000000000001,
+     "end": 46.375000000000014,
      "phrases": [
       {
        "cap": "A blank is always wrong.",
        "say": "A blank is always wrong.",
-       "start": 36.925000000000004,
-       "end": 38.376250000000006
+       "start": 44.01000000000001,
+       "end": 45.461250000000014
       },
       {
        "cap": "A guess is free.",
        "say": "A guess is free.",
-       "start": 38.376250000000006,
-       "end": 39.290000000000006
+       "start": 45.461250000000014,
+       "end": 46.375000000000014
       }
      ]
     }
    ],
-   "end": 40.59
+   "end": 47.67500000000001
   }
  ]
 }

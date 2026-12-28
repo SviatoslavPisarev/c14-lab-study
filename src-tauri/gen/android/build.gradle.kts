@@ -1,3 +1,5 @@
+import com.android.build.api.variant.LibraryAndroidComponentsExtension
+
 buildscript {
     repositories {
         google()
@@ -13,6 +15,15 @@ allprojects {
     repositories {
         google()
         mavenCentral()
+    }
+}
+
+// Some plugins ask for an older Android SDK than Tauri itself needs.
+subprojects {
+    plugins.withId("com.android.library") {
+        extensions.configure<LibraryAndroidComponentsExtension> {
+            finalizeDsl { if ((it.compileSdk ?: 0) < 36) it.compileSdk = 36 }
+        }
     }
 }
 

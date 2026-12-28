@@ -2,7 +2,7 @@
  "id": "6.2",
  "title": "This bottle is getting dangerous",
  "era": "all",
- "duration": 38.459999999999994,
+ "duration": 46.099999999999994,
  "scenes": [
   {
    "id": "hook",
@@ -169,7 +169,7 @@
    "end": 31.406999999999996
   },
   {
-   "id": "remember",
+   "id": "dont",
    "pages": [
     50
    ],
@@ -177,36 +177,76 @@
    "lines": [
     {
      "start": 31.634999999999998,
-     "end": 33.419999999999995,
+     "end": 38.894999999999996,
      "phrases": [
       {
-       "cap": "Remember: label it, and date it.",
-       "say": "Remember: label it, and date it.",
+       "cap": "Don't open it to smell it.",
+       "say": "Don't open it to smell it.",
        "start": 31.634999999999998,
-       "end": 33.419999999999995
-      }
-     ]
-    },
-    {
-     "start": 33.62,
-     "end": 37.16,
-     "phrases": [
-      {
-       "cap": "Date anything that ages,",
-       "say": "Date anything that ages,",
-       "start": 33.62,
-       "end": 35.22875
+       "end": 33.36033333333333
       },
       {
-       "cap": "and unknown means hazardous waste.",
-       "say": "and unknown means hazardous waste.",
-       "start": 35.22875,
-       "end": 37.16
+       "cap": "Don't guess from the shelf it was on.",
+       "say": "Don't guess from the shelf it was on.",
+       "start": 33.36033333333333,
+       "end": 35.239999999999995
+      },
+      {
+       "cap": "And never pour it down the sink.",
+       "say": "And never pour it down the sink.",
+       "start": 35.239999999999995,
+       "end": 37.176249999999996
+      },
+      {
+       "cap": "Arrange for safe disposal.",
+       "say": "Arrange for safe disposal.",
+       "start": 37.176249999999996,
+       "end": 38.894999999999996
       }
      ]
     }
    ],
-   "end": 38.459999999999994
+   "end": 39.047
+  },
+  {
+   "id": "remember",
+   "pages": [
+    50
+   ],
+   "start": 39.047,
+   "lines": [
+    {
+     "start": 39.275,
+     "end": 41.059999999999995,
+     "phrases": [
+      {
+       "cap": "Remember: label it, and date it.",
+       "say": "Remember: label it, and date it.",
+       "start": 39.275,
+       "end": 41.059999999999995
+      }
+     ]
+    },
+    {
+     "start": 41.26,
+     "end": 44.8,
+     "phrases": [
+      {
+       "cap": "Date anything that ages,",
+       "say": "Date anything that ages,",
+       "start": 41.26,
+       "end": 42.86875
+      },
+      {
+       "cap": "and unknown means hazardous waste.",
+       "say": "and unknown means hazardous waste.",
+       "start": 42.86875,
+       "end": 44.8
+      }
+     ]
+    }
+   ],
+   "end": 46.099999999999994
   }
  ]
 }

@@ -2,7 +2,7 @@
  "id": "2.4",
  "title": "Read any door in three seconds",
  "era": "all",
- "duration": 43.035,
+ "duration": 47.295000000000016,
  "scenes": [
   {
    "id": "hook",
@@ -195,114 +195,142 @@
    "end": 28.046999999999997
   },
   {
-   "id": "try",
+   "id": "none",
    "pages": [
-    21
+    23
    ],
    "start": 28.046999999999997,
    "lines": [
     {
      "start": 28.275,
-     "end": 30.584999999999997,
+     "end": 32.155,
      "phrases": [
       {
-       "cap": "Now read this one,",
-       "say": "Now read this one,",
+       "cap": "No rating on the container?",
+       "say": "No rating on the container?",
        "start": 28.275,
-       "end": 29.419541666666664
+       "end": 30.21275
       },
       {
-       "cap": "clockwise from the left.",
-       "say": "clockwise from the left.",
-       "start": 29.419541666666664,
-       "end": 30.584999999999997
-      }
-     ]
-    },
-    {
-     "start": 30.784999999999997,
-     "end": 35.864999999999995,
-     "phrases": [
-      {
-       "cap": "It can cause serious injury,",
-       "say": "It can cause serious injury,",
-       "start": 30.784999999999997,
-       "end": 32.535291666666666
-      },
-      {
-       "cap": "burns readily,",
-       "say": "burns readily,",
-       "start": 32.535291666666666,
-       "end": 33.415
-      },
-      {
-       "cap": "is normally stable,",
-       "say": "is normally stable,",
-       "start": 33.415,
-       "end": 34.77795833333333
-      },
-      {
-       "cap": "and reacts with water.",
-       "say": "and reacts with water.",
-       "start": 34.77795833333333,
-       "end": 35.864999999999995
+       "cap": "Work it out from the Safety Data Sheet.",
+       "say": "Work it out from the Safety Data Sheet.",
+       "start": 30.21275,
+       "end": 32.155
       }
      ]
     }
    ],
-   "end": 36.016999999999996
+   "end": 32.307
+  },
+  {
+   "id": "try",
+   "pages": [
+    21
+   ],
+   "start": 32.307,
+   "lines": [
+    {
+     "start": 32.535000000000004,
+     "end": 34.845000000000006,
+     "phrases": [
+      {
+       "cap": "Now read this one,",
+       "say": "Now read this one,",
+       "start": 32.535000000000004,
+       "end": 33.67954166666667
+      },
+      {
+       "cap": "clockwise from the left.",
+       "say": "clockwise from the left.",
+       "start": 33.67954166666667,
+       "end": 34.845000000000006
+      }
+     ]
+    },
+    {
+     "start": 35.04500000000001,
+     "end": 40.12500000000001,
+     "phrases": [
+      {
+       "cap": "It can cause serious injury,",
+       "say": "It can cause serious injury,",
+       "start": 35.04500000000001,
+       "end": 36.79529166666668
+      },
+      {
+       "cap": "burns readily,",
+       "say": "burns readily,",
+       "start": 36.79529166666668,
+       "end": 37.67500000000001
+      },
+      {
+       "cap": "is normally stable,",
+       "say": "is normally stable,",
+       "start": 37.67500000000001,
+       "end": 39.03795833333334
+      },
+      {
+       "cap": "and reacts with water.",
+       "say": "and reacts with water.",
+       "start": 39.03795833333334,
+       "end": 40.12500000000001
+      }
+     ]
+    }
+   ],
+   "end": 40.27700000000001
   },
   {
    "id": "remember",
    "pages": [
     21
    ],
-   "start": 36.016999999999996,
+   "start": 40.27700000000001,
    "lines": [
     {
-     "start": 36.245,
-     "end": 38.32,
+     "start": 40.50500000000001,
+     "end": 42.58000000000001,
      "phrases": [
       {
        "cap": "Remember: 4 is always the worst.",
        "say": "Remember: four is always the worst.",
-       "start": 36.245,
-       "end": 38.32
+       "start": 40.50500000000001,
+       "end": 42.58000000000001
       }
      ]
     },
     {
-     "start": 38.52,
-     "end": 41.735,
+     "start": 42.780000000000015,
+     "end": 45.99500000000002,
      "phrases": [
       {
        "cap": "Blue health,",
        "say": "Blue health,",
-       "start": 38.52,
-       "end": 39.240125000000006
+       "start": 42.780000000000015,
+       "end": 43.50012500000002
       },
       {
        "cap": "red fire,",
        "say": "red fire,",
-       "start": 39.240125000000006,
-       "end": 39.95258333333334
+       "start": 43.50012500000002,
+       "end": 44.21258333333335
       },
       {
        "cap": "yellow instability,",
        "say": "yellow instability,",
-       "start": 39.95258333333334,
-       "end": 40.95441666666667
+       "start": 44.21258333333335,
+       "end": 45.21441666666668
       },
       {
        "cap": "white special.",
        "say": "white special.",
-       "start": 40.95441666666667,
-       "end": 41.735
+       "start": 45.21441666666668,
+       "end": 45.99500000000002
       }
      ]
     }
    ],
-   "end": 43.035
+   "end": 47.295000000000016
   }
  ]
 }

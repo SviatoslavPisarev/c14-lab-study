@@ -2,7 +2,7 @@
  "id": "8.2",
  "title": "Your coat is on fire",
  "era": "all",
- "duration": 38.87499999999999,
+ "duration": 47.65500000000001,
  "scenes": [
   {
    "id": "hook",
@@ -169,7 +169,7 @@
    "end": 25.206999999999997
   },
   {
-   "id": "nobody",
+   "id": "split",
    "pages": [
     65
    ],
@@ -177,64 +177,104 @@
    "lines": [
     {
      "start": 25.435,
-     "end": 31.189999999999998,
+     "end": 33.835,
      "phrases": [
       {
-       "cap": "Nobody, not even your boss, may tell you to wait.",
-       "say": "Nobody, not even your boss, may tell you to wait.",
+       "cap": "Are you in a group? Split the jobs, out loud.",
+       "say": "Are you in a group? Split the jobs, out loud.",
        "start": 25.435,
-       "end": 28.32695833333333
+       "end": 28.337833333333332
       },
       {
-       "cap": "It's the same for a major spill. Call right away.",
-       "say": "It's the same for a major spill. Call right away.",
-       "start": 28.32695833333333,
-       "end": 31.189999999999998
+       "cap": "One person calls 911.",
+       "say": "One person calls nine one one.",
+       "start": 28.337833333333332,
+       "end": 30.50783333333333
+      },
+      {
+       "cap": "One pulls the alarm.",
+       "say": "One pulls the alarm.",
+       "start": 30.50783333333333,
+       "end": 32.14820833333333
+      },
+      {
+       "cap": "And one helps anyone who's hurt.",
+       "say": "And one helps anyone who's hurt.",
+       "start": 32.14820833333333,
+       "end": 33.835
       }
      ]
     }
    ],
-   "end": 31.341999999999995
+   "end": 33.987
+  },
+  {
+   "id": "nobody",
+   "pages": [
+    65
+   ],
+   "start": 33.987,
+   "lines": [
+    {
+     "start": 34.215,
+     "end": 39.970000000000006,
+     "phrases": [
+      {
+       "cap": "Nobody, not even your boss, may tell you to wait.",
+       "say": "Nobody, not even your boss, may tell you to wait.",
+       "start": 34.215,
+       "end": 37.10695833333334
+      },
+      {
+       "cap": "It's the same for a major spill. Call right away.",
+       "say": "It's the same for a major spill. Call right away.",
+       "start": 37.10695833333334,
+       "end": 39.970000000000006
+      }
+     ]
+    }
+   ],
+   "end": 40.12200000000001
   },
   {
    "id": "remember",
    "pages": [
     65
    ],
-   "start": 31.341999999999995,
+   "start": 40.12200000000001,
    "lines": [
     {
-     "start": 31.569999999999997,
-     "end": 32.81999999999999,
+     "start": 40.35000000000001,
+     "end": 41.60000000000001,
      "phrases": [
       {
        "cap": "Two things to remember.",
        "say": "Two things to remember.",
-       "start": 31.569999999999997,
-       "end": 32.81999999999999
+       "start": 40.35000000000001,
+       "end": 41.60000000000001
       }
      ]
     },
     {
-     "start": 33.019999999999996,
-     "end": 37.574999999999996,
+     "start": 41.80000000000001,
+     "end": 46.35500000000001,
      "phrases": [
       {
        "cap": "On fire? Drop and roll.",
        "say": "On fire? Drop and roll.",
-       "start": 33.019999999999996,
-       "end": 34.908125
+       "start": 41.80000000000001,
+       "end": 43.688125000000014
       },
       {
        "cap": "Fire or major spill? Call 911.",
        "say": "Fire or major spill? Call nine one one.",
-       "start": 34.908125,
-       "end": 37.574999999999996
+       "start": 43.688125000000014,
+       "end": 46.35500000000001
       }
      ]
     }
    ],
-   "end": 38.87499999999999
+   "end": 47.65500000000001
   }
  ]
 }

@@ -2,7 +2,7 @@
  "id": "8.3",
  "title": "You moved. Who did you tell?",
  "era": "all",
- "duration": 38.62,
+ "duration": 47.295,
  "scenes": [
   {
    "id": "hook",
@@ -200,44 +200,85 @@
    "end": 30.871999999999996
   },
   {
-   "id": "remember",
+   "id": "ask",
    "pages": [
+    24,
     65
    ],
    "start": 30.871999999999996,
    "lines": [
     {
      "start": 31.099999999999998,
-     "end": 33.364999999999995,
+     "end": 39.394999999999996,
      "phrases": [
       {
-       "cap": "Remember: it's your name on the certificate.",
-       "say": "Remember: it's your name on the certificate.",
+       "cap": "So check a few things now and then.",
+       "say": "So check a few things now and then.",
        "start": 31.099999999999998,
-       "end": 33.364999999999995
-      }
-     ]
-    },
-    {
-     "start": 33.565,
-     "end": 37.32,
-     "phrases": [
-      {
-       "cap": "If you move, report it promptly.",
-       "say": "If you move, report it promptly.",
-       "start": 33.565,
-       "end": 35.6575
+       "end": 33.23375
       },
       {
-       "cap": "And keep your lab within the rules.",
-       "say": "And keep your lab within the rules.",
-       "start": 35.6575,
-       "end": 37.32
+       "cap": "Do they have my home address?",
+       "say": "Do they have my home address?",
+       "start": 33.23375,
+       "end": 34.940875
+      },
+      {
+       "cap": "Are the permits posted, and still valid?",
+       "say": "Are the permits posted, and still valid?",
+       "start": 34.940875,
+       "end": 37.445166666666665
+      },
+      {
+       "cap": "Is there a problem that I haven't reported?",
+       "say": "Is there a problem that I haven't reported?",
+       "start": 37.445166666666665,
+       "end": 39.394999999999996
       }
      ]
     }
    ],
-   "end": 38.62
+   "end": 39.547
+  },
+  {
+   "id": "remember",
+   "pages": [
+    65
+   ],
+   "start": 39.547,
+   "lines": [
+    {
+     "start": 39.775,
+     "end": 42.04,
+     "phrases": [
+      {
+       "cap": "Remember: it's your name on the certificate.",
+       "say": "Remember: it's your name on the certificate.",
+       "start": 39.775,
+       "end": 42.04
+      }
+     ]
+    },
+    {
+     "start": 42.24,
+     "end": 45.995000000000005,
+     "phrases": [
+      {
+       "cap": "If you move, report it promptly.",
+       "say": "If you move, report it promptly.",
+       "start": 42.24,
+       "end": 44.3325
+      },
+      {
+       "cap": "And keep your lab within the rules.",
+       "say": "And keep your lab within the rules.",
+       "start": 44.3325,
+       "end": 45.995000000000005
+      }
+     ]
+    }
+   ],
+   "end": 47.295
   }
  ]
 }

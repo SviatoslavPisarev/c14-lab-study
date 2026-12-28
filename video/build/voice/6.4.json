@@ -2,7 +2,7 @@
  "id": "6.4",
  "title": "The fridge that blew its door off",
  "era": "all",
- "duration": 40.044999999999995,
+ "duration": 47.824999999999996,
  "scenes": [
   {
    "id": "hook",
@@ -135,7 +135,7 @@
    "end": 26.381999999999998
   },
   {
-   "id": "three",
+   "id": "bottom",
    "pages": [
     51
    ],
@@ -143,24 +143,64 @@
    "lines": [
     {
      "start": 26.61,
-     "end": 31.755,
+     "end": 30.744999999999997,
      "phrases": [
       {
-       "cap": "You can group up to 3 cabinets in a fire area.",
-       "say": "You can group up to three cabinets in a fire area.",
+       "cap": "The bottom is liquid-tight, at least 2 inches up,",
+       "say": "The bottom is liquid-tight, at least two inches up,",
        "start": 26.61,
-       "end": 29.603583333333333
+       "end": 29.347416666666668
       },
       {
-       "cap": "Any others have to be 100 feet away.",
-       "say": "Any others have to be a hundred feet away.",
-       "start": 29.603583333333333,
-       "end": 31.755
+       "cap": "so a leak stays inside.",
+       "say": "so a leak stays inside.",
+       "start": 29.347416666666668,
+       "end": 30.744999999999997
+      }
+     ]
+    },
+    {
+     "start": 30.944999999999997,
+     "end": 34.01,
+     "phrases": [
+      {
+       "cap": "And never prop the doors open. Then it's just a shelf.",
+       "say": "And never prop the doors open. Then it's just a shelf.",
+       "start": 30.944999999999997,
+       "end": 34.01
       }
      ]
     }
    ],
-   "end": 31.906999999999996
+   "end": 34.162
+  },
+  {
+   "id": "three",
+   "pages": [
+    51
+   ],
+   "start": 34.162,
+   "lines": [
+    {
+     "start": 34.39,
+     "end": 39.535,
+     "phrases": [
+      {
+       "cap": "You can group up to 3 cabinets in a fire area.",
+       "say": "You can group up to three cabinets in a fire area.",
+       "start": 34.39,
+       "end": 37.383583333333334
+      },
+      {
+       "cap": "Any others have to be 100 feet away.",
+       "say": "Any others have to be a hundred feet away.",
+       "start": 37.383583333333334,
+       "end": 39.535
+      }
+     ]
+    }
+   ],
+   "end": 39.687
   },
   {
    "id": "remember",
@@ -168,40 +208,40 @@
     51,
     52
    ],
-   "start": 31.906999999999996,
+   "start": 39.687,
    "lines": [
     {
-     "start": 32.135,
-     "end": 34.964999999999996,
+     "start": 39.915,
+     "end": 42.745,
      "phrases": [
       {
        "cap": "Remember: no flammables in an ordinary fridge.",
        "say": "Remember: no flammables in an ordinary fridge.",
-       "start": 32.135,
-       "end": 34.964999999999996
+       "start": 39.915,
+       "end": 42.745
       }
      ]
     },
     {
-     "start": 35.165,
-     "end": 38.745,
+     "start": 42.945,
+     "end": 46.525,
      "phrases": [
       {
        "cap": "120 gallons per cabinet,",
        "say": "One hundred twenty gallons per cabinet,",
-       "start": 35.165,
-       "end": 37.357791666666664
+       "start": 42.945,
+       "end": 45.137791666666665
       },
       {
        "cap": "and 3 cabinets together.",
        "say": "and three cabinets together.",
-       "start": 37.357791666666664,
-       "end": 38.745
+       "start": 45.137791666666665,
+       "end": 46.525
       }
      ]
     }
    ],
-   "end": 40.044999999999995
+   "end": 47.824999999999996
   }
  ]
 }
