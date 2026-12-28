@@ -168,7 +168,7 @@ test('share: picture, text and saving without a share menu', async ({ page, cont
 
 test('offline: the app opens, and saved videos play', async ({ page, context, browserName }) => {
   // Playwright's offline switch also stops saved videos in WebKit, so that engine gets a server of its own, which is shut down.
-  const server = browserName === 'webkit' ? await preview({ preview: { port: 4190, strictPort: true } }) : null, at = server ? 'http://localhost:4190' : '';
+  const server = browserName === 'webkit' ? await preview({ preview: { port: 4180, strictPort: true } }) : null, at = server ? 'http://localhost:4180' : '';
   const disconnect = async () => { if (server) await server.close(); else await context.setOffline(true); };
   await page.goto(`${at}/#ch4`); await page.evaluate(() => navigator.serviceWorker.ready); await page.reload();
   await page.getByRole('button', { name: /^Save 6 videos/ }).click(); await expect(page.getByText('All 6 videos are saved on this device.')).toBeVisible({ timeout: 30_000 });
