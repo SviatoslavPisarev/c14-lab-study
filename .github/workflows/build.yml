@@ -22,7 +22,7 @@ jobs:
       - uses: actions/setup-node@v6
         with: { node-version: 24, cache: npm }
       - run: npm ci
-      - run: npm run check -- ${{ github.ref_type != 'tag' && '--draft' || '' }}
+      - run: npm run check
       - run: npx tsc --noEmit
       - run: npx vite build
       - run: npx playwright install --with-deps chromium webkit
