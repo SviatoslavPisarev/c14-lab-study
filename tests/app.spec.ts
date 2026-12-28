@@ -1,3 +1,4 @@
+import { preview } from 'vite';
 import { expect, test, type Page } from '@playwright/test';
 import { readFileSync } from 'node:fs';
 
@@ -165,12 +166,15 @@ test('share: picture, text and saving without a share menu', async ({ page, cont
   const [file] = await Promise.all([page.waitForEvent('download'), page.getByRole('button', { name: 'Save picture' }).click()]); expect(file.suggestedFilename()).toBe('c14-progress.png');
 });
 
-test('offline: the app opens, and saved videos play', async ({ page, context }) => {
-  await page.goto('/#ch4'); await page.evaluate(() => navigator.serviceWorker.ready); await page.reload();
+test('offline: the app opens, and saved videos play', async ({ page, context, browserName }) => {
+  // Playwright's offline switch also stops saved videos in WebKit, so that engine gets a server of its own, which is shut down.
+  const server = browserName === 'webkit' ? await preview({ preview: { port: 4190, strictPort: true } }) : null, at = server ? 'http://localhost:4190' : '';
+  const disconnect = async () => { if (server) await server.close(); else await context.setOffline(true); };
+  await page.goto(`${at}/#ch4`); await page.evaluate(() => navigator.serviceWorker.ready); await page.reload();
   await page.getByRole('button', { name: /^Save 6 videos/ }).click(); await expect(page.getByText('All 6 videos are saved on this device.')).toBeVisible({ timeout: 30_000 });
-  await context.setOffline(true); await page.goto('/#lesson-4-3'); await page.reload(); await expect(page.locator('h1')).toContainText('4.3');
+  await disconnect(); await page.goto(`${at}/#lesson-4-3`); await page.reload(); await expect(page.locator('h1')).toContainText('4.3');
   await pick(page, bank.review['4.3'][0].id, 0); await expect(page.locator('.why').first()).toBeVisible();
-  await page.goto('/#watch-4-5'); const v = page.locator('video').nth(4); await expect(v).toHaveAttribute('src', /^blob:/);
+  await page.goto(`${at}/#watch-4-5`); const v = page.locator('video').nth(4); await expect(v).toHaveAttribute('src', /^blob:/);
   await expect.poll(() => v.evaluate((e: HTMLVideoElement) => e.currentTime)).toBeGreaterThan(0.5);
 });
 
