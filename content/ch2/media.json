@@ -1,1 +1,52 @@
-{}
+{
+ "2.1": {
+  "portrait": {
+   "bytes": 3602550,
+   "v": "c781b1f9"
+  },
+  "landscape": {
+   "bytes": 3513430,
+   "v": "a7c60b4c"
+  }
+ },
+ "2.2": {
+  "portrait": {
+   "bytes": 3752109,
+   "v": "2a50bd0f"
+  },
+  "landscape": {
+   "bytes": 3678135,
+   "v": "4fa338dd"
+  }
+ },
+ "2.3": {
+  "portrait": {
+   "bytes": 3186024,
+   "v": "eba04d29"
+  },
+  "landscape": {
+   "bytes": 3149480,
+   "v": "cb385951"
+  }
+ },
+ "2.4": {
+  "portrait": {
+   "bytes": 3932631,
+   "v": "e9c267a3"
+  },
+  "landscape": {
+   "bytes": 3931540,
+   "v": "10cf38b1"
+  }
+ },
+ "2.5": {
+  "portrait": {
+   "bytes": 3693297,
+   "v": "da656412"
+  },
+  "landscape": {
+   "bytes": 3563006,
+   "v": "582b89f9"
+  }
+ }
+}

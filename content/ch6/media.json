@@ -1,1 +1,62 @@
-{}
+{
+ "6.1": {
+  "portrait": {
+   "bytes": 3690595,
+   "v": "3aeb962d"
+  },
+  "landscape": {
+   "bytes": 3678169,
+   "v": "625ab5bb"
+  }
+ },
+ "6.2": {
+  "portrait": {
+   "bytes": 3733221,
+   "v": "ed305d48"
+  },
+  "landscape": {
+   "bytes": 3731691,
+   "v": "b6b1bf42"
+  }
+ },
+ "6.3": {
+  "portrait": {
+   "bytes": 3720797,
+   "v": "0e99bae7"
+  },
+  "landscape": {
+   "bytes": 3693073,
+   "v": "2def5df9"
+  }
+ },
+ "6.4": {
+  "portrait": {
+   "bytes": 3604619,
+   "v": "1a38f83a"
+  },
+  "landscape": {
+   "bytes": 3609484,
+   "v": "590b5c5c"
+  }
+ },
+ "6.5": {
+  "portrait": {
+   "bytes": 3454985,
+   "v": "b534dbd0"
+  },
+  "landscape": {
+   "bytes": 3376826,
+   "v": "c966b2c2"
+  }
+ },
+ "6.6": {
+  "portrait": {
+   "bytes": 3588345,
+   "v": "1219f45a"
+  },
+  "landscape": {
+   "bytes": 3575089,
+   "v": "7adaf89d"
+  }
+ }
+}

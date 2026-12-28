@@ -1,1 +1,32 @@
-{}
+{
+ "8.1": {
+  "portrait": {
+   "bytes": 3616469,
+   "v": "5f4e44f4"
+  },
+  "landscape": {
+   "bytes": 3603506,
+   "v": "07a80cff"
+  }
+ },
+ "8.2": {
+  "portrait": {
+   "bytes": 3527958,
+   "v": "9d773315"
+  },
+  "landscape": {
+   "bytes": 3493865,
+   "v": "4a60bf72"
+  }
+ },
+ "8.3": {
+  "portrait": {
+   "bytes": 3553289,
+   "v": "d8e77152"
+  },
+  "landscape": {
+   "bytes": 3579980,
+   "v": "bb899f85"
+  }
+ }
+}

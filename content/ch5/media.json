@@ -1,1 +1,72 @@
-{}
+{
+ "5.1": {
+  "portrait": {
+   "bytes": 3853159,
+   "v": "67ae8411"
+  },
+  "landscape": {
+   "bytes": 3877567,
+   "v": "de3b8b11"
+  }
+ },
+ "5.2": {
+  "portrait": {
+   "bytes": 4188790,
+   "v": "e92072a4"
+  },
+  "landscape": {
+   "bytes": 4312417,
+   "v": "c9f692b5"
+  }
+ },
+ "5.3": {
+  "portrait": {
+   "bytes": 3644434,
+   "v": "3e5babf1"
+  },
+  "landscape": {
+   "bytes": 3716177,
+   "v": "81687457"
+  }
+ },
+ "5.4": {
+  "portrait": {
+   "bytes": 3702283,
+   "v": "84ceadc7"
+  },
+  "landscape": {
+   "bytes": 3663495,
+   "v": "1af92f22"
+  }
+ },
+ "5.5": {
+  "portrait": {
+   "bytes": 3694486,
+   "v": "599886c9"
+  },
+  "landscape": {
+   "bytes": 3697773,
+   "v": "d150f29f"
+  }
+ },
+ "5.6": {
+  "portrait": {
+   "bytes": 3696970,
+   "v": "ee62761c"
+  },
+  "landscape": {
+   "bytes": 3719210,
+   "v": "fe2dd8de"
+  }
+ },
+ "5.7": {
+  "portrait": {
+   "bytes": 3695243,
+   "v": "93e832f6"
+  },
+  "landscape": {
+   "bytes": 3673986,
+   "v": "4c17dc7c"
+  }
+ }
+}
