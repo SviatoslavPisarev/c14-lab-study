@@ -21,7 +21,7 @@ There is no file to download. The app is a web page that you put on your Home Sc
 
 1. Open <https://sviatoslavpisarev.github.io/c14-lab-study/> in **Safari**.
 2. Tap **Share**. On newer iPhones it is in the **•••** menu beside the address.
-3. Tap **Add to Home Screen**, and then **Add**. Leave **Open as Web App** on.
+3. Tap **Add to Home Screen**. If you don't see it, tap **View More** first or scroll down. Leave **Open as Web App** on, and tap **Add**.
 4. Open **C-14 Study** from your Home Screen, and always use it from there. Safari and the Home Screen app keep separate progress.
 5. To study without internet, open a chapter, scroll to **Videos offline**, and tap **Save**.
 

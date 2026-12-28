@@ -61,7 +61,7 @@ function HomeScreenHint() {
   const [show, setShow] = useState(() => { try { return inIosBrowser && !localStorage.getItem(HINT); } catch { return false; } });
   return show && <section className="callout install" aria-label="Add to Home Screen"><strong>Put this app on your Home Screen first</strong>
     <p>It then opens full screen, works offline and keeps your progress. Progress made in the browser stays in the browser.</p>
-    <ol><li>Tap <b>Share</b>. If you don't see it, tap <b>•••</b> first.</li><li>Tap <b>Add to Home Screen</b>, and then <b>Add</b>.</li><li>Open <b>C-14 Study</b> from your Home Screen.</li></ol>
+    <ol><li>Tap <b>Share</b>. If you don't see it, tap <b>•••</b> first.</li><li>Tap <b>Add to Home Screen</b>. If you don't see it, tap <b>View More</b> first.</li><li>Tap <b>Add</b>.</li><li>Open <b>C-14 Study</b> from your Home Screen.</li></ol>
     <button className="link" onClick={() => { try { localStorage.setItem(HINT, '1'); } catch { /* asks again next time */ } setShow(false); }}>Not now</button></section>;
 }
 

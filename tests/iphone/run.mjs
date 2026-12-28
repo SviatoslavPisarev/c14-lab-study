@@ -63,7 +63,13 @@ await step('Safari adds the app to the Home Screen', async () => {
 
 // From the Home Screen --------------------------------------------------
 let opened = false;
-const open = async () => { await finger('home'); await sleep(1500); if (!await finger('press', { app: BOARD, names: ['C-14 Study'], wait: 6 })) { await finger('home'); if (!await finger('press', { app: BOARD, names: ['C-14 Study'], wait: 6 })) { await tree(BOARD); throw new Error('no icon on the Home Screen'); } } await site.ask('app', 'return 1', 25000); opened = true; await sleep(1200); };
+const open = async () => { // new icons land on the second page
+  await finger('home'); await sleep(1500); const [w, h] = await finger('size'); let found = await finger('press', { app: BOARD, names: ['C-14 Study'], wait: 1 });
+  for (let i = 0; i < 3 && !found; i++) { await finger('swipe', { from: [w * 0.85, h * 0.62], to: [w * 0.15, h * 0.62] }); await sleep(1200); found = await finger('press', { app: BOARD, names: ['C-14 Study'], wait: 2 }); }
+  if (!found) { await tree(BOARD); throw new Error('no icon on the Home Screen'); }
+  for (let i = 0; ; i++) try { await site.ask('app', 'return 1', 4000); break; } catch (e) { if (i > 5) throw e; } // the page of a closed app may still be listed
+  opened = true; await sleep(1200);
+};
 /** Closes the app the way a person does: from the app switcher. */
 const close = async () => { const [w, h] = await finger('size'); await finger('home'); await sleep(1000); const all = [...sh('xcrun', 'simctl', 'spawn', phone.udid, 'launchctl', 'list').matchAll(/UIKitApplication:([^[\s]*)/g)].map(m => m[1]), names = all.find(n => /webapp/i.test(n)); console.log('  running:', all.join(', ')); if (names) sh('xcrun', 'simctl', 'terminate', phone.udid, names); await sleep(1500); };
 who = 'app';
