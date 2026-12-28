@@ -28,7 +28,7 @@ final class Finger: XCTestCase {
     let app = XCUIApplication(bundleIdentifier: ask["app"] as? String ?? "com.apple.springboard")
     switch ask["do"] as? String {
     case "tap": point(ask["at"]).tap()
-    case "hold": point(ask["at"]).press(forDuration: 1.2)
+    case "hold": point(ask["at"]).press(forDuration: ask["for"] as? Double ?? 1.2)
     case "swipe": point(ask["from"]).press(forDuration: 0.05, thenDragTo: point(ask["to"]), withVelocity: .fast, thenHoldForDuration: 0)
     case "home": XCUIDevice.shared.press(.home)
     case "turn": XCUIDevice.shared.orientation = ask["to"] as? String == "wide" ? .landscapeLeft : .portrait

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <!-- White clock and battery, because the band behind them is dark -->
+  <key>UIViewControllerBasedStatusBarAppearance</key><false/>
+  <key>UIStatusBarStyle</key><string>UIStatusBarStyleLightContent</string>
+  <!-- The share menu offers "Save Image", and iOS closes an app that has no reason for it here -->
+  <key>NSPhotoLibraryAddUsageDescription</key><string>Saves your progress picture to Photos when you choose Save Image.</string>
+  <!-- Only the encryption that iOS itself uses for web addresses -->
+  <key>ITSAppUsesNonExemptEncryption</key><false/>
+</dict>
+</plist>

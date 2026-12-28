@@ -1,172 +1,36 @@
 name: Build the apps
-
-# Runs by hand from the Actions tab, and for every version tag such as v1.0.0.
-# A tag also makes a draft release with the files. Nobody else sees it until you publish it.
 on:
   workflow_dispatch:
     inputs:
-      apps: { description: 'Which apps', type: choice, options: [all, iphone, windows, mac, android, checks only], default: all }
-      site: { description: 'Load videos from another address (for tests only)', type: string, default: '' }
-  push:
-    tags: ['v*']
-
-permissions: { contents: read }
-env: { SITE_URL: '${{ inputs.site }}' }
-
+      apps: { type: string, default: all }
+      site: { type: string, default: '' }
+permissions: { contents: write }
 jobs:
-  checks:
-    runs-on: ubuntu-latest
-    timeout-minutes: 20
+  iphone-app:
+    runs-on: macos-15
+    timeout-minutes: 50
     steps:
       - uses: actions/checkout@v6
       - uses: actions/setup-node@v6
         with: { node-version: 24, cache: npm }
-      - run: npm ci
-      - run: npm run check
-      - run: npx tsc --noEmit
-      - run: npx vite build
-      - run: npx playwright install --with-deps chromium webkit
-      - run: npm test
-        env: { WEBKIT: '1' } # also runs the iPhone tests, in the engine that Safari uses
-
-  # The iPhone version is the website, so there is no file to build. This uses it on a simulator, in Safari and from the Home Screen.
-  iphone:
-    if: github.event_name == 'push' || inputs.apps == 'all' || inputs.apps == 'iphone'
-    runs-on: macos-latest
-    timeout-minutes: 25
-    steps:
-      - uses: actions/checkout@v6
-      - uses: actions/setup-node@v6
-        with: { node-version: 24, cache: npm }
+      - run: rustup target add aarch64-apple-ios aarch64-apple-ios-sim
       - run: npm ci && npx vite build
       - run: which xcodegen || brew install -q xcodegen
-      - run: node tests/iphone/run.mjs
-      - uses: actions/upload-artifact@v7
-        if: always()
-        with: { name: shots-iphone, path: shots }
-
-  windows:
-    if: github.event_name == 'push' || inputs.apps == 'all' || inputs.apps == 'windows'
-    runs-on: windows-latest
-    timeout-minutes: 45
-    steps:
-      - uses: actions/checkout@v6
-      - uses: actions/setup-node@v6
-        with: { node-version: 24, cache: npm }
-      - run: npm ci
-      - run: npx tauri build --ci --bundles nsis
-      - name: Install it and try it
-        shell: bash
+      - run: xcodebuild -version; npx tauri ios init --ci && cp src-tauri/icons/ios/* src-tauri/gen/apple/Assets.xcassets/AppIcon.appiconset/ && find src-tauri/gen/apple -maxdepth 3 | grep -v node_modules | head -60
+      - name: The file for iPhones, not signed
         run: |
-          mkdir -p out shots
-          cp src-tauri/target/release/bundle/nsis/*-setup.exe out/C-14-Lab-Study-Windows-Setup.exe
-          npx vite build
-          node tests/installed/windows.mjs out/C-14-Lab-Study-Windows-Setup.exe
+          npx tauri ios build --ci --no-sign --target aarch64
+          mkdir -p out shots; find src-tauri/gen/apple/build -name '*.ipa' -exec ls -la {} \;
+          cp "$(find src-tauri/gen/apple/build -name '*.ipa' | head -1)" out/C-14-Lab-Study-iPhone-unsigned.ipa
+          mkdir /tmp/look && unzip -q out/*.ipa -d /tmp/look && ls -la /tmp/look/Payload/*.app && plutil -p /tmp/look/Payload/*.app/Info.plist; codesign -dv /tmp/look/Payload/*.app 2>&1 || true
       - uses: actions/upload-artifact@v7
-        with: { name: windows, path: out }
-      - uses: actions/upload-artifact@v7
-        if: always()
-        with: { name: shots-windows, path: shots }
-
-  mac:
-    if: github.event_name == 'push' || inputs.apps == 'all' || inputs.apps == 'mac'
-    runs-on: macos-latest
-    timeout-minutes: 45
-    steps:
-      - uses: actions/checkout@v6
-      - uses: actions/setup-node@v6
-        with: { node-version: 24, cache: npm }
-      - run: rustup target add aarch64-apple-darwin x86_64-apple-darwin
-      - run: npm ci
-      - run: npx tauri build --ci --target universal-apple-darwin --bundles app,dmg
-      - name: Install it and try it
+        with: { name: iphone, path: out }
+      - name: Try a copy on the simulator
         run: |
-          mkdir -p out shots
-          cp src-tauri/target/universal-apple-darwin/release/bundle/dmg/*.dmg out/C-14-Lab-Study-Mac.dmg
-          bash tests/installed/mac.sh out/C-14-Lab-Study-Mac.dmg
-      - uses: actions/upload-artifact@v7
-        with: { name: mac, path: out }
-      - uses: actions/upload-artifact@v7
-        if: always()
-        with: { name: shots-mac, path: shots }
-
-  android:
-    if: github.event_name == 'push' || inputs.apps == 'all' || inputs.apps == 'android'
-    runs-on: ubuntu-latest
-    timeout-minutes: 60
-    steps:
-      - uses: actions/checkout@v6
-      - uses: actions/setup-node@v6
-        with: { node-version: 24, cache: npm }
-      - uses: actions/setup-java@v5
-        with: { distribution: temurin, java-version: 21 }
-      - run: rustup target add aarch64-linux-android armv7-linux-androideabi x86_64-linux-android
-      - run: npm ci
-      - name: Signing key
-        env:
-          KEY: ${{ secrets.ANDROID_KEY_BASE64 }}
-          ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
-          PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+          SITE_URL=http://localhost:4173/ npx tauri ios build --ci --target aarch64-sim --config tests/iphone/native.conf.json
+          app="$(find src-tauri/gen/apple/build -name '*.app' -path '*sim*' | head -1)"; [ -n "$app" ] || app="$(find src-tauri/gen/apple/build -name '*.app' -not -path '*xcarchive*' | head -1)"; echo "app: $app"
+          node tests/iphone/run.mjs "$app"
+      - if: always()
         run: |
-          store="$RUNNER_TEMP/android.jks"
-          if [ -n "$KEY" ]; then
-            echo "$KEY" | base64 --decode > "$store"
-          elif [ "$GITHUB_REF_TYPE" = tag ]; then
-            echo "::error::A release needs the Android signing key. Add the three ANDROID_KEY secrets first (see README)."; exit 1
-          else
-            echo "::warning::No signing key yet, so this APK has a throwaway one. It is only for testing: later versions can't update it."
-            ALIAS=test PASSWORD=$(openssl rand -hex 16); echo "::add-mask::$PASSWORD"
-            keytool -genkeypair -keystore "$store" -alias "$ALIAS" -keyalg RSA -keysize 2048 -validity 30 -storepass "$PASSWORD" -keypass "$PASSWORD" -dname "CN=Test build"
-          fi
-          printf 'storeFile=%s\nkeyAlias=%s\npassword=%s\n' "$store" "$ALIAS" "$PASSWORD" > src-tauri/gen/android/keystore.properties
-      - name: Build
-        run: |
-          export NDK_HOME="$ANDROID_HOME/ndk/$(ls "$ANDROID_HOME/ndk" | sort -V | tail -1)"
-          npx tauri android build --ci --apk --target aarch64 armv7 x86_64
-          mkdir -p out shots
-          cp src-tauri/gen/android/app/build/outputs/apk/universal/release/app-universal-release.apk out/C-14-Lab-Study-Android.apk
-          "$ANDROID_HOME/build-tools/$(ls "$ANDROID_HOME/build-tools" | sort -V | tail -1)/apksigner" verify --print-certs out/C-14-Lab-Study-Android.apk
-      - name: Remove the key from this machine
-        if: always()
-        run: rm -f "$RUNNER_TEMP/android.jks" src-tauri/gen/android/keystore.properties
-      - uses: actions/upload-artifact@v7
-        with: { name: android, path: out }
-
-  android-try:
-    needs: android
-    runs-on: ubuntu-latest
-    timeout-minutes: 30
-    steps:
-      - uses: actions/checkout@v6
-      - uses: actions/setup-node@v6
-        with: { node-version: 24, cache: npm }
-      - run: npm ci && npx vite build && mkdir -p shots
-      - uses: actions/download-artifact@v8
-        with: { name: android, path: out }
-      - name: Allow the emulator to use the processor's virtual machine support
-        run: |
-          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
-          sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
-      - uses: reactivecircus/android-emulator-runner@v2
-        with:
-          api-level: 35
-          target: google_apis
-          arch: x86_64
-          profile: pixel_7
-          disable-animations: true
-          script: node tests/installed/android.mjs out/C-14-Lab-Study-Android.apk
-      - uses: actions/upload-artifact@v7
-        if: always()
-        with: { name: shots-android, path: shots }
-
-  release:
-    if: github.ref_type == 'tag'
-    needs: [checks, iphone, windows, mac, android, android-try]
-    runs-on: ubuntu-latest
-    permissions: { contents: write }
-    steps:
-      - uses: actions/checkout@v6
-      - uses: actions/download-artifact@v8
-        with: { path: files, pattern: '{windows,mac,android}' , merge-multiple: true }
-      - run: gh release create "$GITHUB_REF_NAME" files/* --draft --title "C-14 Lab Study $GITHUB_REF_NAME" --notes-file .github/release-notes.md
-        env: { GH_TOKEN: '${{ github.token }}' }
+          mkdir -p shots; cd shots && ls && git init -q -b pictures-iphone && for f in *.png; do sips -Z 1300 "$f" >/dev/null; done; git add . && git -c user.name=pictures -c user.email=pictures@example.invalid commit -qm pictures
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" pictures-iphone

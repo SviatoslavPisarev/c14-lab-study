@@ -1,0 +1,5 @@
+{
+  "build": { "beforeBuildCommand": "npm run build:app && node tests/iphone/link.mjs" },
+  "app": { "security": { "csp": "default-src 'self'; script-src 'self' 'unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; font-src 'self'; media-src 'self' blob: http://localhost:4173; connect-src 'self' ipc: http://ipc.localhost http://localhost:4173" } },
+  "bundle": { "iOS": { "infoPlist": "../tests/iphone/native.plist" } }
+}

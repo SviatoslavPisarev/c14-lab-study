@@ -1,4 +1,4 @@
-// The installed apps for Windows, Mac and Android show the same pages as the website. This file holds what they do
+// The installed apps for Windows, Mac, Android and iPhone show the same pages as the website. This file holds what they do
 // through the device instead of the browser: saving files, copying, sharing and keeping videos.
 export const isApp = '__TAURI_INTERNALS__' in window;
 export const ios = /iPhone|iPad|iPod/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1); // an iPad says it is a Mac
@@ -8,7 +8,7 @@ const inFolder = async () => ({ baseDir: (await import('@tauri-apps/api/path')).
 
 /** Says where the file went, or null if the person changed their mind. */
 export async function saveFile(blob: Blob, name: string): Promise<'saved' | 'browser' | null> {
-  if (isApp) {
+  if (isApp && !ios) {
     const [{ save }, { writeFile }] = await Promise.all([import('@tauri-apps/plugin-dialog'), import('@tauri-apps/plugin-fs')]), ext = name.split('.').pop()!;
     const path = await save({ defaultPath: name, filters: [{ name: ext.toUpperCase(), extensions: [ext] }] }); if (!path) return null;
     await writeFile(path, new Uint8Array(await blob.arrayBuffer())); return 'saved';
@@ -27,10 +27,12 @@ const byPage = !isApp || windows; // on Windows, the page itself can open the sh
 export const canShare = (file: File) => { try { return byPage ? !!navigator.canShare?.({ files: [file] }) : !linux; } catch { return false; } };
 export async function shareFile(file: File, text = '', title = ''): Promise<string> {
   if (byPage) { try { await navigator.share({ files: [file], ...(text && { text, title }) }); } catch (e) { if ((e as Error).name !== 'AbortError') throw e; } return ''; }
-  const [{ invoke }, { writeFile, mkdir }, { appLocalDataDir, join }] = await Promise.all([import('@tauri-apps/api/core'), import('@tauri-apps/plugin-fs'), import('@tauri-apps/api/path')]);
-  const at = await inFolder(); await mkdir('share', { ...at, recursive: true }); await writeFile(`share/${file.name}`, new Uint8Array(await file.arrayBuffer()), at);
-  const copied = await copyText(text);
-  try { await invoke('plugin:sharekit|share_file', { url: await join(await appLocalDataDir(), 'share', file.name), options: { mimeType: file.type, title } }); }
+  const [{ invoke }, { writeFile, mkdir, remove }, { appLocalDataDir, join }] = await Promise.all([import('@tauri-apps/api/core'), import('@tauri-apps/plugin-fs'), import('@tauri-apps/api/path')]);
+  // On an iPhone the plugin keeps a copy of every file it has shared, and shares that old copy again if the name is the same.
+  const name = ios ? file.name.replace(/(?=\.\w+$)/, `-${new Date().toTimeString().slice(0, 8).replaceAll(':', '')}`) : file.name;
+  const at = await inFolder(); if (ios) await remove('share', { ...at, recursive: true }).catch(() => {}); await mkdir('share', { ...at, recursive: true }); await writeFile(`share/${name}`, new Uint8Array(await file.arrayBuffer()), at);
+  const copied = !!text && await copyText(text), path = await join(await appLocalDataDir(), 'share', name);
+  try { await invoke('plugin:sharekit|share_file', { url: ios ? encodeURI(`file://${path}`) : path, options: { mimeType: file.type, title } }); }
   catch (e) { if (!/cancel/i.test(String(e))) throw e; } // Android also reports this after sharing
   return copied ? 'The text is copied, so you can paste it beside the picture.' : '';
 }

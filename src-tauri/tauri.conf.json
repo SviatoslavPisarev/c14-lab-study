@@ -24,6 +24,7 @@
     "longDescription": "Unofficial study course for the FDNY C-14 exam. Built with Claude, an AI made by Anthropic, so it may contain inaccurate information. Not affiliated with, endorsed by or approved by the FDNY or the City of New York. Consult the official FDNY booklet.",
     "macOS": { "signingIdentity": "-", "minimumSystemVersion": "11.0" },
     "windows": { "webviewInstallMode": { "type": "downloadBootstrapper" }, "nsis": { "installMode": "currentUser" } },
-    "android": { "minSdkVersion": 26 }
+    "android": { "minSdkVersion": 26 },
+    "iOS": { "minimumSystemVersion": "16.4" }
   }
 }

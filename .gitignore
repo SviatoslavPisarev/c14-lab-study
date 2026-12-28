@@ -18,6 +18,8 @@ source-booklet/
 # Native build output
 src-tauri/target/
 src-tauri/gen/schemas/
+# Made by: npx tauri ios init
+src-tauri/gen/apple/
 src-tauri/gen/android/keystore.properties
 # About 4 MB each. video/voice.mjs makes them again
 video/build/voice/*.wav
