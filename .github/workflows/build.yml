@@ -6,31 +6,30 @@ on:
       site: { type: string, default: '' }
 permissions: { contents: write }
 jobs:
-  iphone-app:
+  iphone:
+    if: inputs.apps == 'all' || inputs.apps == 'sim'
     runs-on: macos-15
-    timeout-minutes: 50
+    timeout-minutes: 18
     steps:
       - uses: actions/checkout@v6
       - uses: actions/setup-node@v6
         with: { node-version: 24, cache: npm }
-      - run: rustup target add aarch64-apple-ios aarch64-apple-ios-sim
       - run: npm ci && npx vite build
       - run: which xcodegen || brew install -q xcodegen
-      - run: xcodebuild -version; npx tauri ios init --ci && cp src-tauri/icons/ios/* src-tauri/gen/apple/Assets.xcassets/AppIcon.appiconset/ && find src-tauri/gen/apple -maxdepth 3 | grep -v node_modules | head -60
-      - name: The file for iPhones, not signed
-        run: |
-          npx tauri ios build --ci --no-sign --target aarch64
-          mkdir -p out shots; find src-tauri/gen/apple/build -name '*.ipa' -exec ls -la {} \;
-          cp "$(find src-tauri/gen/apple/build -name '*.ipa' | head -1)" out/C-14-Lab-Study-iPhone-unsigned.ipa
-          mkdir /tmp/look && unzip -q out/*.ipa -d /tmp/look && ls -la /tmp/look/Payload/*.app && plutil -p /tmp/look/Payload/*.app/Info.plist; codesign -dv /tmp/look/Payload/*.app 2>&1 || true
-      - uses: actions/upload-artifact@v7
-        with: { name: iphone, path: out }
-      - name: Try a copy on the simulator
-        run: |
-          SITE_URL=http://localhost:4173/ npx tauri ios build --ci --target aarch64-sim --config tests/iphone/native.conf.json
-          app="$(find src-tauri/gen/apple/build -name '*.app' -path '*sim*' | head -1)"; [ -n "$app" ] || app="$(find src-tauri/gen/apple/build -name '*.app' -not -path '*xcarchive*' | head -1)"; echo "app: $app"
-          node tests/iphone/run.mjs "$app"
+      - run: xcodebuild -version; xcrun simctl list runtimes; node tests/iphone/run.mjs
       - if: always()
         run: |
-          mkdir -p shots; cd shots && ls && git init -q -b pictures-iphone && for f in *.png; do sips -Z 1300 "$f" >/dev/null; done; git add . && git -c user.name=pictures -c user.email=pictures@example.invalid commit -qm pictures
+          cd shots && ls && git init -q -b pictures-iphone && for f in *.png; do sips -Z 1300 "$f" >/dev/null; done && git add . && git -c user.name=pictures -c user.email=pictures@example.invalid commit -qm pictures
           git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" pictures-iphone
+  engine:
+    if: inputs.apps == 'all' || inputs.apps == 'engine'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with: { node-version: 24, cache: npm }
+      - run: npm ci && npx vite build
+      - run: npx playwright install --with-deps webkit
+      - run: npx playwright test --project iphone -g "offline|video|share|progress|exam|about"
+        env: { WEBKIT: '1' }
