@@ -130,7 +130,8 @@ test('video: right shape, plays, moves on, counts as watched', async ({ page }, 
   expect(await v.evaluate((e: HTMLVideoElement) => e.videoHeight > e.videoWidth)).toBe(phone);
   await v.evaluate((e: HTMLVideoElement) => { e.currentTime = e.duration - 1; }); await expect(page.getByRole('button', { name: 'Next video' }).last()).toBeVisible();
   await page.locator('.after .btn.quiet').click(); await expect(page.locator('.feedbar p')).toContainText('4.2');
-  await expect(page.locator('video').nth(1)).toHaveAttribute('src', new RegExp(`4\\.2-${shape}\\.mp4`)); await expect(v).not.toHaveAttribute('src', /./);
+  await expect(page.locator('.slides section').nth(1).locator('video')).toHaveAttribute('src', new RegExp(`4\\.2-${shape}\\.mp4`)); await expect(page.locator('video')).toHaveCount(1); // the same element, so an iPhone keeps the sound on
+  await expect.poll(() => v.evaluate((e: HTMLVideoElement) => e.currentTime)).toBeGreaterThan(0.5); expect(await v.evaluate((e: HTMLVideoElement) => e.muted)).toBe(false);
   await page.goto('/#ch4'); await expect(page.getByText('Watched', { exact: true })).toHaveCount(1);
 });
 
@@ -138,7 +139,7 @@ test('video: swiping shows the next one, turning the phone swaps the version', a
   test.skip(info.project.name === 'computer'); await page.goto('/#watch-4-2');
   await page.locator('.slides').evaluate(e => e.scrollBy({ top: innerHeight })); await expect(page.locator('.feedbar p')).toContainText('4.3');
   await page.setViewportSize({ width: 844, height: 390 }); await expect(page.locator('.feedbar p')).toContainText('4.3');
-  await expect(page.locator('video').nth(2)).toHaveAttribute('src', /4\.3-landscape\.mp4/);
+  await expect(page.locator('.slides section').nth(2).locator('video')).toHaveAttribute('src', /4\.3-landscape\.mp4/);
 });
 
 test('progress: survives a restart, exports, imports, resets', async ({ page, context, browser }) => {
@@ -174,7 +175,7 @@ test('offline: the app opens, and saved videos play', async ({ page, context, br
   await page.getByRole('button', { name: /^Save 6 videos/ }).click(); await expect(page.getByText('All 6 videos are saved on this device.')).toBeVisible({ timeout: 30_000 });
   await disconnect(); await page.goto(`${at}/#lesson-4-3`); await page.reload(); await expect(page.locator('h1')).toContainText('4.3');
   await pick(page, bank.review['4.3'][0].id, 0); await expect(page.locator('.why').first()).toBeVisible();
-  await page.goto(`${at}/#watch-4-5`); const v = page.locator('video').nth(4); await expect(v).toHaveAttribute('src', /^blob:/);
+  await page.goto(`${at}/#watch-4-5`); const v = page.locator('.slides section').nth(4).locator('video'); await expect(v).toHaveAttribute('src', /^blob:/);
   await expect.poll(() => v.evaluate((e: HTMLVideoElement) => e.currentTime)).toBeGreaterThan(0.5);
 });
 

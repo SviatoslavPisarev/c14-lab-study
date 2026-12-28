@@ -1,0 +1,9 @@
+# A tiny app with one UI test, which taps the simulator's screen for run.mjs. XcodeGen turns this file into a project.
+name: Finger
+options: { bundleIdPrefix: test.finger, deploymentTarget: { iOS: "17.0" } }
+settings: { SWIFT_VERSION: "5.0", CODE_SIGN_IDENTITY: "-", GENERATE_INFOPLIST_FILE: YES }
+targets:
+  Host: { type: application, platform: iOS, sources: [Host.swift] }
+  Finger: { type: bundle.ui-testing, platform: iOS, sources: [Finger.swift], dependencies: [{ target: Host }] }
+schemes:
+  Finger: { build: { targets: { Host: all, Finger: all } }, test: { targets: [Finger] } }

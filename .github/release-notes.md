@@ -1,4 +1,4 @@
-Unofficial study course for the FDNY C-14 exam. Not affiliated with, endorsed by or approved by the FDNY or the City of New York.
+Unofficial study course for the FDNY C-14 exam. It was built with Claude, an AI made by Anthropic, so it may contain inaccurate information. It is not affiliated with, endorsed by or approved by the FDNY or the City of New York. Everyone who uses it should consult the [official FDNY booklet](https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-c14-noe-study-materials.pdf).
 
 | Your device | File |
 |---|---|

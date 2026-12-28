@@ -18,7 +18,7 @@ const start = async () => { adb('shell', 'am', 'start', '-W', '-n', `${ID}/.Main
 adb('install', '-r', process.argv[2]); const site = process.env.SITE_URL && spawn('npx', ['vite', 'preview', '--port', '4173', '--strictPort'], { stdio: 'ignore' }); if (site) adb('reverse', 'tcp:4173', 'tcp:4173');
 await start(); shot('home'); const bar = await find(/^Progress$/); console.log('bottom bar at', bar.box);
 await tap(/^(Start|Continue)/); shot('lesson'); await tap(/^Mark as read$/, { scroll: 25 }); await find(/Marked as read/); shot('read');
-await tap(/^Progress$/); await find(/\d+%/); await tap(/^Share progress$/); shot('share-card'); await tap(/^Share$/); await wait(2500); shot('share-menu'); adb('shell', 'input', 'keyevent', 'BACK'); await wait(1500); await tap(/^Close$/);
+await tap(/^Progress$/); await find(/\d+%/); await tap(/^Share progress$/, { scroll: 10 }); shot('share-card'); await tap(/^Share$/); await wait(2500); shot('share-menu'); adb('shell', 'input', 'keyevent', 'BACK'); await wait(1500); await tap(/^Close$/);
 if (site) { await tap(/^Course$/); await tap(/Lab classes and limits/, { scroll: 10 }); await tap(/^Save \d+ videos/, { scroll: 12 }); await find(/are saved on this device/, { tries: 60 }); shot('videos-saved'); }
 await tap(/^Videos$/); await wait(4000); shot('video');
 adb('shell', 'am', 'force-stop', ID); await wait(1000); await start(); await tap(/^Progress$/); shot('after-restart');

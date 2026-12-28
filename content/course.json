@@ -1,7 +1,7 @@
 {
   "title": "C-14 Lab Study",
   "subtitle": "Supervising non-production chemical laboratories",
-  "disclaimer": "Unofficial study aid. Not affiliated with, endorsed by or approved by the FDNY or the City of New York. Always check the official booklet.",
+  "disclaimer": "Unofficial study aid, built with Claude, an AI made by Anthropic. It may contain inaccurate information. It is not affiliated with, endorsed by or approved by the FDNY or the City of New York. Consult the official FDNY booklet for accurate information.",
   "source": {
     "name": "FDNY C-14 study material, revised January 2026",
     "url": "https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-c14-noe-study-materials.pdf",

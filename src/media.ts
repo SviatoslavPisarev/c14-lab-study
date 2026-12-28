@@ -20,15 +20,14 @@ export function useFormat() {
 export const canStore = () => { try { return isApp || ('caches' in window && !!window.caches); } catch { return false; } };
 
 // A saved copy plays from memory, which works offline in every browser. Otherwise stream it.
-export async function resolveVideo(c: Chapter, id: string, f: Format): Promise<{ src: string; format: Format; free: () => void }> {
+export interface Source { src: string; format: Format; free: () => void }
+export async function savedVideo(c: Chapter, id: string, formats: Format[]): Promise<Source | null> {
   if (canStore()) try {
-    for (const k of navigator.onLine ? [f] : [f, otherFormat(f)]) {
-      const hit = await shelf.read(mediaUrl(c, id, k));
-      if (hit) { const src = URL.createObjectURL(hit); return { src, format: k, free: () => URL.revokeObjectURL(src) }; }
-    }
+    for (const format of formats) { const hit = await shelf.read(mediaUrl(c, id, format)); if (hit) { const src = URL.createObjectURL(hit); return { src, format, free: () => URL.revokeObjectURL(src) }; } }
   } catch { /* storage blocked: stream instead */ }
-  return { src: mediaUrl(c, id, f), format: f, free: () => {} };
+  return null;
 }
+export const resolveVideo = async (c: Chapter, id: string, f: Format): Promise<Source> => (await savedVideo(c, id, navigator.onLine ? [f] : [f, otherFormat(f)])) ?? { src: mediaUrl(c, id, f), format: f, free: () => {} };
 
 export const chapterBytes = (c: Chapter, f: Format) => c.lessons.reduce((s, l) => s + c.media[l.video][f].bytes, 0);
 export const mb = (b: number) => `${Math.round(b / 1e6)} MB`;

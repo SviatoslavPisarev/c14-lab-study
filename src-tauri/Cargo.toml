@@ -1,7 +1,7 @@
 [package]
 name = "c14-lab-study"
 version = "0.1.0"
-description = "Unofficial study course for the FDNY C-14 exam. Not affiliated with FDNY."
+description = "Unofficial study course for the FDNY C-14 exam. Built with Claude (Anthropic AI), so it may contain mistakes. Not affiliated with FDNY or the City of New York."
 edition = "2021"
 publish = false
 

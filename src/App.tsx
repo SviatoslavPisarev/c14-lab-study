@@ -3,7 +3,7 @@ import { chapterOf, chapters, course, deeper, lessonById, lessons, minutes, pass
 import { canStore, chapterBytes, hasVideo, mb, removeChapter, saveChapter, savedCount, useFormat } from './media';
 import { answerReview, canSave, chapterDone, chapterFraction, courseFraction, EXAM, examBest, examPassed, getProgress, lessonDone, lessonParts, markRead, merge, parse, percent, resetAll, retryReview, useProgress, type Progress } from './progress';
 import { ExamPage, MissedPage, QuizPage } from './quiz';
-import { copyText, saveFile } from './device';
+import { copyText, inIosBrowser, saveFile } from './device';
 import { ShareDialog } from './share';
 import { Bar, BlockView, Dialog, EraTag, Icon, Meta, OpenTables, QuestionView, TablesPanel, useTables } from './ui';
 import { Feed, Player } from './watch';
@@ -55,6 +55,16 @@ function Flask({ value }: { value: number }) {
   return <svg className="flask" viewBox="0 0 100 100" aria-hidden="true"><clipPath id="fl"><path d="M41 12V39L18 80Q14 90 25 90H75Q86 90 82 80L59 39V12Z" /></clipPath><g clipPath="url(#fl)"><rect width="100" height="100" className="glass" /><path className="liquid" d={`M0 ${top}q12.500 -4 25 0t25 0t25 0t25 0V100H0Z`} /></g><path className="rim" d="M41 12V39L18 80Q14 90 25 90H75Q86 90 82 80L59 39V12M35 12H65" /></svg>;
 }
 
+// On an iPhone, the Home Screen app and Safari keep separate progress, so this comes before anything else.
+const HINT = 'c14-home-hint';
+function HomeScreenHint() {
+  const [show, setShow] = useState(() => { try { return inIosBrowser && !localStorage.getItem(HINT); } catch { return false; } });
+  return show && <section className="callout install" aria-label="Add to Home Screen"><strong>Put this app on your Home Screen first</strong>
+    <p>It then opens full screen, works offline and keeps your progress. Progress made in the browser stays in the browser.</p>
+    <ol><li>Tap <b>Share</b>. If you don't see it, tap <b>•••</b> first.</li><li>Tap <b>Add to Home Screen</b>, and then <b>Add</b>.</li><li>Open <b>C-14 Study</b> from your Home Screen.</li></ol>
+    <button className="link" onClick={() => { try { localStorage.setItem(HINT, '1'); } catch { /* asks again next time */ } setShow(false); }}>Not now</button></section>;
+}
+
 function Home() {
   const p = useProgress(), pct = percent(courseFraction(p)), next = nextStep(p), best = examBest(p), missed = Object.keys(p.missed).length, [share, setShare] = useState(false);
   return <main>
@@ -63,6 +73,8 @@ function Home() {
       <div className="row">{next ? <a className="btn big" href={next.href}>{next.text}<small>{next.sub}</small></a> : <a className="btn big" href="#progress">See your progress<small>The whole course is complete</small></a>}<button className="btn quiet" onClick={() => setShare(true)}>Share progress</button></div></div>
       <Flask value={pct} /></div></header>
     <div className="page">
+      <p className="note">Built with AI, so it may contain mistakes. Check the <a href={course.source.url} target="_blank" rel="noopener">official FDNY booklet</a>.</p>
+      <HomeScreenHint />
       {course.notice && <p className="callout watch"><strong>{course.notice.title}</strong>{course.notice.text}</p>}
       {missed > 0 && <a className="card missed" href="#missed"><div><h3>{missed} missed {missed === 1 ? 'question' : 'questions'}</h3><p>Try {missed === 1 ? 'it' : 'them'} again. A right answer clears it from the list.</p></div><Icon name="right" /></a>}
       <h2>Chapters</h2>
@@ -143,7 +155,7 @@ function ProgressPage() {
     <details><summary>Paste progress as text</summary><label className="field">Copied progress<textarea id="import-text" rows={4} value={paste} onChange={e => setPaste(e.target.value)} /></label><button className="btn quiet" disabled={!paste.trim()} onClick={() => take(paste)}>Import text</button></details>
     <p className="note" role="status">{note}</p>
     <h2>Start over</h2><button className="btn quiet danger" onClick={() => setAsk(true)}>Erase progress on this device</button>
-    <h2>About</h2><p>{course.disclaimer}</p><p>Every lesson and question links to its page in <a href={course.source.url} target="_blank" rel="noopener">{course.source.name}</a>. If the app and the booklet differ, follow the booklet.</p>
+    <h2>About</h2><p>{course.disclaimer}</p><p>The app is free to use and share, but not to sell.</p><p>Every lesson and question links to its page in <a href={course.source.url} target="_blank" rel="noopener">{course.source.name}</a>. If the app and the booklet differ, follow the booklet.</p>
     <p>The narration is a computer voice, <a href="https://huggingface.co/hexgrad/Kokoro-82M" target="_blank" rel="noopener">Kokoro</a> (Apache 2.0). The lettering is <a href="https://github.com/jpt/barlow" target="_blank" rel="noopener">Barlow</a> (SIL Open Font License). Some icons are from <a href="https://pictogrammers.com/library/mdi/" target="_blank" rel="noopener">Material Design Icons</a> (Apache 2.0). Diagrams and questions were made for this app.</p>
     <Licenses />
     {share && <ShareDialog onClose={() => setShare(false)} />}

@@ -1,46 +1,57 @@
 // The video feed. Phones swipe up and down between vertical videos; computers get landscape versions.
 import { useEffect, useRef, useState } from 'react';
 import { chapterOf, lessonById, slug, type Chapter, type Format, type Lesson } from './data';
-import { posterUrl, resolveVideo, useFormat } from './media';
+import { otherFormat, posterUrl, resolveVideo, savedVideo, useFormat, type Source } from './media';
 import { markWatched } from './progress';
 import { Icon } from './ui';
 
 let soundOn = true; // remembered while the app is open
 
+// One video element plays everything. An iPhone starts a video with sound only after a tap, and remembers the tap for
+// that element alone. So the element moves from video to video, and the first tap anywhere in the app prepares it.
+const film = document.createElement('video'); film.playsInline = true; film.preload = 'auto';
+addEventListener('click', () => { if (!film.getAttribute('src')) film.load(); }, true);
+
 export function Player({ chapter, lesson, format, active, feed, onNext }: { chapter: Chapter; lesson: Lesson; format: Format; active: boolean; feed?: boolean; onNext?: () => void }) {
-  const ref = useRef<HTMLVideoElement>(null), resume = useRef(0), [src, setSrc] = useState(''), [shown, setShown] = useState(format);
-  const [playing, setPlaying] = useState(false), [muted, setMuted] = useState(!soundOn), [at, setAt] = useState(0), [ended, setEnded] = useState(false), [error, setError] = useState(false), [wanted, setWanted] = useState(false);
+  const box = useRef<HTMLDivElement>(null), resume = useRef(0), wanted = useRef(!!feed), [shown, setShown] = useState(format);
+  const [playing, setPlaying] = useState(false), [muted, setMuted] = useState(!soundOn), [at, setAt] = useState(0), [total, setTotal] = useState(0), [ended, setEnded] = useState(false), [error, setError] = useState(false);
   const script = chapter.videos.find(v => v.id === lesson.video)!;
+
+  const play = async () => {
+    wanted.current = true; film.muted = !soundOn;
+    try { await film.play(); } catch (e) { // Browsers block sound until the first tap: start silent, captions still show.
+      if ((e as Error).name !== 'NotAllowedError' || !box.current?.contains(film)) return; film.muted = true; film.play().catch(() => { /* waits for a tap */ });
+    }
+  };
+  const toggle = () => { if (film.paused) { if (film.ended) film.currentTime = 0; soundOn = !film.muted || !film.currentTime; void play(); } else { film.pause(); wanted.current = false; } };
+  const sound = () => { film.muted = !film.muted; soundOn = !film.muted; };
 
   // Load only the video on screen. Turning the phone keeps the place.
   useEffect(() => {
-    if (!active) return; let off = false, free = () => {}; setError(false);
-    resolveVideo(chapter, lesson.video, format).then(r => { if (off) return r.free(); free = r.free; setShown(r.format); setSrc(r.src); });
-    return () => { off = true; resume.current = ref.current?.ended ? 0 : ref.current?.currentTime ?? 0; free(); setSrc(''); setPlaying(false); };
+    if (!active) return;
+    let free = () => {}, tried = false; const show = (r: Source) => { free(); free = r.free; setShown(r.format); film.src = r.src; if (wanted.current) void play(); };
+    const stop = new AbortController(), on = (name: string, f: () => void) => film.addEventListener(name, f, { signal: stop.signal });
+    on('loadedmetadata', () => { setTotal(film.duration); if (resume.current) film.currentTime = resume.current; });
+    on('play', () => { setPlaying(true); setEnded(false); }); on('pause', () => setPlaying(false)); on('volumechange', () => setMuted(film.muted)); on('click', toggle);
+    on('timeupdate', () => { setAt(film.currentTime); if (film.duration && film.currentTime > film.duration * 0.9) markWatched(lesson.id); });
+    on('ended', () => { setEnded(true); wanted.current = false; markWatched(lesson.id); }); 
+    on('error', async () => { // no connection: a saved copy in the other shape is better than nothing
+      if (!film.getAttribute('src')) return; const r = tried ? null : await savedVideo(chapter, lesson.video, [otherFormat(format)]); tried = true;
+      if (stop.signal.aborted) r?.free(); else if (r) show(r); else setError(true);
+    });
+    setError(false); setMuted(film.muted); film.setAttribute('aria-label', `Video: ${script.title}`); box.current!.append(film);
+    resolveVideo(chapter, lesson.video, format).then(r => { if (stop.signal.aborted) r.free(); else show(r); });
+    return () => { stop.abort(); resume.current = film.ended ? 0 : film.currentTime; film.pause(); film.removeAttribute('src'); film.load(); film.remove(); free(); setPlaying(false); wanted.current ||= !!feed; };
   }, [active, chapter, lesson, format]);
 
-  const play = async () => {
-    const v = ref.current; if (!v) return; setWanted(true); v.muted = !soundOn;
-    try { await v.play(); } catch { // Browsers block sound until the first tap: start silent, captions still show.
-      if (!v.isConnected) return; v.muted = true; setMuted(true); try { await v.play(); } catch { /* waits for a tap */ }
-    }
-  };
-  const toggle = () => { const v = ref.current!; if (v.paused) { if (v.ended) v.currentTime = 0; soundOn = !muted || !v.currentTime; void play(); } else { v.pause(); setWanted(false); } };
-  const sound = () => { const v = ref.current!; v.muted = !v.muted; soundOn = !v.muted; setMuted(v.muted); };
-  const total = ref.current?.duration || 0;
-
   return <div className={`player ${shown}`}>
-    <video ref={ref} src={src || undefined} poster={posterUrl(chapter, lesson.video, shown)} playsInline preload="auto" aria-label={`Video: ${script.title}`}
-      onLoadedMetadata={e => { if (resume.current) e.currentTarget.currentTime = resume.current; if (feed || wanted) void play(); }}
-      onPlay={() => { setPlaying(true); setEnded(false); }} onPause={() => setPlaying(false)} onVolumeChange={e => setMuted(e.currentTarget.muted)}
-      onTimeUpdate={e => { const v = e.currentTarget; setAt(v.currentTime); if (v.duration && v.currentTime > v.duration * 0.9) markWatched(lesson.id); }}
-      onEnded={() => { setEnded(true); setWanted(false); markWatched(lesson.id); }} onError={() => { if (src) setError(true); }} onClick={toggle} />
+    <div className="film" ref={box}><img src={posterUrl(chapter, lesson.video, shown)} alt="" loading="lazy" /></div>
     {error && <div className="overlay"><p>This video can't load. If you're offline, save the chapter's videos first while you have a connection.</p></div>}
     {!error && !playing && !(feed && ended) && <button className="bigplay" onClick={toggle} aria-label={ended ? 'Play again' : 'Play video'}><Icon name="play" /></button>}
     {playing && muted && <button className="unmute" onClick={sound}><Icon name="mute" />Tap for sound</button>}
     <div className="controls">
       <button className="round" onClick={toggle} aria-label={playing ? 'Pause' : ended ? 'Play again' : 'Play'}><Icon name={playing ? 'pause' : 'play'} /></button>
-      <input type="range" min={0} max={total || 1} step={0.1} value={Math.min(at, total || 1)} aria-label="Position in video" onChange={e => { const v = ref.current!; v.currentTime = +e.target.value; setAt(+e.target.value); }} />
+      <input type="range" min={0} max={total || 1} step={0.1} value={Math.min(at, total || 1)} aria-label="Position in video" onChange={e => { film.currentTime = +e.target.value; setAt(+e.target.value); }} />
       <button className="round" onClick={sound} aria-label={muted ? 'Turn sound on' : 'Turn sound off'}><Icon name={muted ? 'mute' : 'sound'} /></button>
     </div>
     {feed && ended && <div className="after"><a className="btn" href={`#lesson-${slug(lesson.id)}`}>Read and answer</a>{onNext && <button className="btn quiet" onClick={onNext}>Next video</button>}</div>}

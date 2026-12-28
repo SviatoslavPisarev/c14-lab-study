@@ -1,6 +1,9 @@
 // The installed apps for Windows, Mac and Android show the same pages as the website. This file holds what they do
 // through the device instead of the browser: saving files, copying, sharing and keeping videos.
 export const isApp = '__TAURI_INTERNALS__' in window;
+export const ios = /iPhone|iPad|iPod/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1); // an iPad says it is a Mac
+/** True in Safari and other iPhone browsers, and false once the app is opened from the Home Screen. */
+export const inIosBrowser = ios && !isApp && window.top === window && !matchMedia('(display-mode: standalone)').matches;
 const inFolder = async () => ({ baseDir: (await import('@tauri-apps/api/path')).BaseDirectory.AppLocalData });
 
 /** Says where the file went, or null if the person changed their mind. */
@@ -10,6 +13,8 @@ export async function saveFile(blob: Blob, name: string): Promise<'saved' | 'bro
     const path = await save({ defaultPath: name, filters: [{ name: ext.toUpperCase(), extensions: [ext] }] }); if (!path) return null;
     await writeFile(path, new Uint8Array(await blob.arrayBuffer())); return 'saved';
   }
+  const file = new File([blob], name, { type: blob.type });
+  if (ios && canShare(file)) { await shareFile(file); return null; } // an iPhone saves through its share menu: Save to Files, or Save Image
   const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 60000); return 'browser';
 }
 export async function copyText(text: string) {
@@ -20,8 +25,8 @@ export async function copyText(text: string) {
 const windows = /Windows/.test(navigator.userAgent), linux = /Linux/.test(navigator.userAgent) && !/Android/.test(navigator.userAgent); // Linux has no share menu
 const byPage = !isApp || windows; // on Windows, the page itself can open the share menu
 export const canShare = (file: File) => { try { return byPage ? !!navigator.canShare?.({ files: [file] }) : !linux; } catch { return false; } };
-export async function shareFile(file: File, text: string, title: string): Promise<string> {
-  if (byPage) { try { await navigator.share({ files: [file], text, title }); } catch (e) { if ((e as Error).name !== 'AbortError') throw e; } return ''; }
+export async function shareFile(file: File, text = '', title = ''): Promise<string> {
+  if (byPage) { try { await navigator.share({ files: [file], ...(text && { text, title }) }); } catch (e) { if ((e as Error).name !== 'AbortError') throw e; } return ''; }
   const [{ invoke }, { writeFile, mkdir }, { appLocalDataDir, join }] = await Promise.all([import('@tauri-apps/api/core'), import('@tauri-apps/plugin-fs'), import('@tauri-apps/api/path')]);
   const at = await inFolder(); await mkdir('share', { ...at, recursive: true }); await writeFile(`share/${file.name}`, new Uint8Array(await file.arrayBuffer()), at);
   const copied = await copyText(text);

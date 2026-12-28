@@ -2,7 +2,14 @@
 
 A free study app for the FDNY C-14 Certificate of Fitness exam (supervising chemicals in non-production laboratories). It has 54 short lessons, each with a narrated video and review questions, a quiz for every chapter, and a timed 50-question practice exam. It works offline, needs no account, and keeps your progress on your own device.
 
-**This is an unofficial study aid. It is not affiliated with, endorsed by or approved by the FDNY or the City of New York.** All exam facts come from the [FDNY C-14 study material](https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-c14-noe-study-materials.pdf), revised January 2026. The booklet is FDNY's copyright, so it is linked here and not included. If the app and the booklet differ, follow the booklet. All questions are original.
+> [!IMPORTANT]
+> **This app was built with Claude, an AI made by Anthropic, so it may contain inaccurate information.**
+>
+> **It is not affiliated with, endorsed by or approved by the FDNY or the City of New York.**
+>
+> **Everyone who uses this app should consult the official FDNY booklet for accurate information:** [FDNY C-14 study material](https://www.nyc.gov/assets/fdny/downloads/pdf/business/cof-c14-noe-study-materials.pdf). If the app and the booklet differ, follow the booklet.
+
+The lessons and questions are based on the edition of that booklet revised in January 2026, and each one shows its booklet page. The booklet is FDNY's copyright, so it is linked here and not included. All questions were written for this app. None are real exam questions.
 
 ## Install it
 
@@ -126,6 +133,10 @@ If you copy this project to another account, change `homepage` in `package.json`
 ### A native iPhone app
 
 The project is ready for one, but Apple only allows installing it with an [Apple Developer account](https://developer.apple.com/programs/). On a Mac with Xcode, run `npx tauri ios init` once, set your team as `bundle.iOS.developmentTeam` in `src-tauri/tauri.conf.json`, and then run `npx tauri ios build`. The icons are already in `src-tauri/icons/ios`.
+
+### License
+
+You may use, copy, change and share this app free of charge, also at work or at school. You may not sell it. The full terms are in [LICENSE](LICENSE): the MIT License, limited by the Commons Clause. The parts made by others keep their own licenses.
 
 ### Credits
 
