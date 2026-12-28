@@ -1,0 +1,330 @@
+{
+ "id": "4.4",
+ "title": "What a second hour buys you",
+ "era": "new",
+ "duration": 48.45,
+ "scenes": [
+  {
+   "id": "hook",
+   "pages": [
+    33
+   ],
+   "start": 0,
+   "lines": [
+    {
+     "start": 0.12,
+     "end": 4.085,
+     "phrases": [
+      {
+       "cap": "Half a pound.",
+       "say": "Half a pound.",
+       "start": 0.12,
+       "end": 1.2325416666666666
+      },
+      {
+       "cap": "That's all the pyrophoric material",
+       "say": "That's all the pyrophoric material",
+       "start": 1.2325416666666666,
+       "end": 3.0272083333333333
+      },
+      {
+       "cap": "this lab may hold.",
+       "say": "this lab may hold.",
+       "start": 3.0272083333333333,
+       "end": 4.085
+      }
+     ]
+    }
+   ],
+   "end": 4.237
+  },
+  {
+   "id": "setup",
+   "pages": [
+    33
+   ],
+   "start": 4.237,
+   "lines": [
+    {
+     "start": 4.465,
+     "end": 7.24,
+     "phrases": [
+      {
+       "cap": "It's a new Fire Code lab",
+       "say": "It's a new Fire Code lab",
+       "start": 4.465,
+       "end": 6.108375
+      },
+      {
+       "cap": "with a 1-hour rating.",
+       "say": "with a one-hour rating.",
+       "start": 6.108375,
+       "end": 7.24
+      }
+     ]
+    },
+    {
+     "start": 7.44,
+     "end": 9.855,
+     "phrases": [
+      {
+       "cap": "With a 2-hour rating,",
+       "say": "With a two-hour rating,",
+       "start": 7.44,
+       "end": 8.773166666666667
+      },
+      {
+       "cap": "some limits go up.",
+       "say": "some limits go up.",
+       "start": 8.773166666666667,
+       "end": 9.855
+      }
+     ]
+    }
+   ],
+   "end": 10.007000000000001
+  },
+  {
+   "id": "doubles",
+   "pages": [
+    33
+   ],
+   "start": 10.007000000000001,
+   "lines": [
+    {
+     "start": 10.235000000000001,
+     "end": 13.39,
+     "phrases": [
+      {
+       "cap": "Three of them double.",
+       "say": "Three of them double.",
+       "start": 10.235000000000001,
+       "end": 11.411833333333334
+      },
+      {
+       "cap": "Pyrophoric: 0.5 pounds to 1.",
+       "say": "Pyrophoric: half a pound to one.",
+       "start": 11.411833333333334,
+       "end": 13.39
+      }
+     ]
+    },
+    {
+     "start": 13.59,
+     "end": 15.969999999999999,
+     "phrases": [
+      {
+       "cap": "Water-reactive:",
+       "say": "Water-reactive:",
+       "start": 13.59,
+       "end": 14.660416666666666
+      },
+      {
+       "cap": "2.5 to 5.",
+       "say": "two point five to five.",
+       "start": 14.660416666666666,
+       "end": 15.969999999999999
+      }
+     ]
+    },
+    {
+     "start": 16.169999999999998,
+     "end": 18.58,
+     "phrases": [
+      {
+       "cap": "Unstable reactive:",
+       "say": "Unstable reactive:",
+       "start": 16.169999999999998,
+       "end": 17.636833333333332
+      },
+      {
+       "cap": "6 to 12.",
+       "say": "six to twelve.",
+       "start": 17.636833333333332,
+       "end": 18.58
+      }
+     ]
+    }
+   ],
+   "end": 18.731999999999996
+  },
+  {
+   "id": "little",
+   "pages": [
+    33
+   ],
+   "start": 18.731999999999996,
+   "lines": [
+    {
+     "start": 18.959999999999997,
+     "end": 22.275,
+     "phrases": [
+      {
+       "cap": "Two rise a little.",
+       "say": "Two rise a little.",
+       "start": 18.959999999999997,
+       "end": 20.265249999999998
+      },
+      {
+       "cap": "Flammable solids, 10 to 15.",
+       "say": "Flammable solids, ten to fifteen.",
+       "start": 20.265249999999998,
+       "end": 22.275
+      }
+     ]
+    },
+    {
+     "start": 22.474999999999998,
+     "end": 25.88,
+     "phrases": [
+      {
+       "cap": "Oxidizers and organic peroxides,",
+       "say": "Oxidizers and organic peroxides,",
+       "start": 22.474999999999998,
+       "end": 25.059416666666664
+      },
+      {
+       "cap": "40 to 50.",
+       "say": "forty to fifty.",
+       "start": 25.059416666666664,
+       "end": 25.88
+      }
+     ]
+    }
+   ],
+   "end": 26.031999999999996
+  },
+  {
+   "id": "same",
+   "pages": [
+    33
+   ],
+   "start": 26.031999999999996,
+   "lines": [
+    {
+     "start": 26.259999999999998,
+     "end": 29.435,
+     "phrases": [
+      {
+       "cap": "And three never move.",
+       "say": "And three never move.",
+       "start": 26.259999999999998,
+       "end": 27.662291666666665
+      },
+      {
+       "cap": "Highly toxic, 5 pounds.",
+       "say": "Highly toxic, five pounds.",
+       "start": 27.662291666666665,
+       "end": 29.435
+      }
+     ]
+    },
+    {
+     "start": 29.634999999999998,
+     "end": 34.065,
+     "phrases": [
+      {
+       "cap": "Toxic, 250 pounds.",
+       "say": "Toxic, two hundred fifty pounds.",
+       "start": 29.634999999999998,
+       "end": 31.93195833333333
+      },
+      {
+       "cap": "Corrosive, 250 gallons.",
+       "say": "Corrosive, two hundred fifty gallons.",
+       "start": 31.93195833333333,
+       "end": 34.065
+      }
+     ]
+    }
+   ],
+   "end": 34.217
+  },
+  {
+   "id": "caps",
+   "pages": [
+    33
+   ],
+   "start": 34.217,
+   "lines": [
+    {
+     "start": 34.445,
+     "end": 38.355000000000004,
+     "phrases": [
+      {
+       "cap": "Watch the footnotes.",
+       "say": "Watch the footnotes.",
+       "start": 34.445,
+       "end": 35.801458333333336
+      },
+      {
+       "cap": "Class 3 oxidizers, 2 pounds at most.",
+       "say": "Class three oxidizers, two pounds at most.",
+       "start": 35.801458333333336,
+       "end": 38.355000000000004
+      }
+     ]
+    },
+    {
+     "start": 38.55500000000001,
+     "end": 43.825,
+     "phrases": [
+      {
+       "cap": "Class I organic peroxides,",
+       "say": "Class one organic peroxides,",
+       "start": 38.55500000000001,
+       "end": 40.724875000000004
+      },
+      {
+       "cap": "and Class 3 unstable reactives,",
+       "say": "and Class three unstable reactives,",
+       "start": 40.724875000000004,
+       "end": 42.89662500000001
+      },
+      {
+       "cap": "1 pound each.",
+       "say": "one pound each.",
+       "start": 42.89662500000001,
+       "end": 43.825
+      }
+     ]
+    }
+   ],
+   "end": 43.977000000000004
+  },
+  {
+   "id": "remember",
+   "pages": [
+    33
+   ],
+   "start": 43.977000000000004,
+   "lines": [
+    {
+     "start": 44.205000000000005,
+     "end": 47.150000000000006,
+     "phrases": [
+      {
+       "cap": "Remember:",
+       "say": "Remember:",
+       "start": 44.205000000000005,
+       "end": 44.900000000000006
+      },
+      {
+       "cap": "check the fire rating,",
+       "say": "check the fire rating,",
+       "start": 44.900000000000006,
+       "end": 46.00208333333334
+      },
+      {
+       "cap": "then check the footnotes.",
+       "say": "then check the footnotes.",
+       "start": 46.00208333333334,
+       "end": 47.150000000000006
+      }
+     ]
+    }
+   ],
+   "end": 48.45
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+node_modules/
+dist/
+dist-app/
+.tools/
+test-results/
+playwright-report/
+# Rebuilt by the video scripts
+video/build/sheets/
+# FDNY's booklet is copyrighted. Never commit it, its page images or its extracted text.
+source-booklet/
+*.pdf
+# Signing keys and passwords
+*.keystore
+*.jks
+*.p12
+*.pfx
+.env*
+# Native build output
+src-tauri/target/
+src-tauri/gen/schemas/
+src-tauri/gen/android/keystore.properties
+# About 4 MB each. video/voice.mjs makes them again
+video/build/voice/*.wav

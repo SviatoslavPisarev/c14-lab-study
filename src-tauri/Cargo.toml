@@ -1,0 +1,28 @@
+[package]
+name = "c14-lab-study"
+version = "0.1.0"
+description = "Unofficial study course for the FDNY C-14 exam. Not affiliated with FDNY."
+edition = "2021"
+publish = false
+
+[lib]
+name = "c14_lab_study"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-clipboard-manager = "=2.5.0"
+tauri-plugin-dialog = "=2.9.0"
+tauri-plugin-fs = "=2.8.0"
+tauri-plugin-opener = "=2.7.3"
+tauri-plugin-sharekit = "=0.3.1"
+tauri-plugin-upload = "=2.5.0"
+
+[profile.release]
+codegen-units = 1
+lto = true
+opt-level = "s"
+strip = true

@@ -1,0 +1,135 @@
+[
+  {
+    "id": "4.1", "title": "Pre-existing labs: Types I to IV", "tagline": "Two features set the type. The type sets the gallons.", "pages": [19, 31], "era": "pre", "video": "4.1",
+    "blocks": [
+      { "type": "p", "era": "pre", "pages": [9], "text": "Start every limits question by asking how old the lab is. A lab the Fire Department approved **before July 1, 2008** is a pre-existing lab. It keeps the design and installation rules that applied when it was set up, so its limits come from different tables than a newer lab's." },
+      { "type": "h", "text": "Two features decide the type" },
+      { "type": "p", "era": "pre", "pages": [19], "text": "Pre-existing labs come in four types. The booklet sorts them by two things only: their **fire rating**, which is 1 hour or 2 hours, and **whether an automatic sprinkler system is installed**. The size of the room and what it is used for do not change the type." },
+      { "type": "diagram", "kind": "quad", "era": "pre", "pages": [19], "title": "Find the type from two answers", "data": { "cols": ["2-hour rating", "1-hour rating"], "rows": ["Sprinklers", "No sprinklers"], "cells": [["Type I", "Type II"], ["Type III", "Type IV"]] } },
+      { "type": "p", "era": "pre", "pages": [19], "text": "A quick way to rebuild this grid: the first two types have sprinklers and the last two do not. Inside each pair, the 2-hour lab comes first." },
+      { "type": "table", "table": "I-1" },
+      { "type": "h", "text": "The type sets the flammable liquid limit" },
+      { "type": "p", "era": "pre", "pages": [31], "text": "Each step down in protection costs 5 gallons. Type I may hold **30 gallons** of flammable liquid, Type II **25**, Type III **20** and Type IV **15**. These are totals for one laboratory unit, and they leave out what is kept in storage rooms." },
+      { "type": "diagram", "kind": "bars", "era": "pre", "pages": [31], "title": "Flammable liquid limit per pre-existing lab unit", "data": { "unit": "gal", "max": 30, "items": [{ "label": "Type I", "value": 30 }, { "label": "Type II", "value": 25 }, { "label": "Type III", "value": 20 }, { "label": "Type IV", "value": 15 }] } },
+      { "type": "p", "era": "pre", "pages": [19], "text": "For a pre-existing lab there are only two groups of liquid. A **flammable liquid** has a flash point below 100°F. A **combustible liquid** has a flash point at or above 100°F. The finer classes, such as IA or IIIA, belong to the new Fire Code." },
+      { "type": "h", "text": "Schools, K through 12" },
+      { "type": "p", "era": "pre", "pages": [31], "text": "Pre-existing school labs from kindergarten through 12th grade have their own row. They may hold **20 gallons** of flammable liquid and **5 gallons** of combustible liquid. Those figures are the same with a 1-hour or 2-hour rating, and with or without sprinklers. Appendix C then sets limits for individual chemicals." },
+      { "type": "table", "table": "II-2" },
+      { "type": "callout", "kind": "watch", "era": "pre", "pages": [31], "text": "For Types I to IV, the booklet sends you to \"table 2703.1.1(1)\" for combustible liquids but does not include that table. This course will not ask you for that number." },
+      { "type": "h", "text": "Work an example" },
+      { "type": "p", "era": "pre", "pages": [19, 31], "text": "A pre-existing lab has a 2-hour fire rating and no sprinklers. No sprinklers means Type III or IV. The 2-hour rating makes it Type III. Type III may hold 20 gallons of flammable liquid. If you find 24 gallons in that lab, outside any storage room, it is 4 gallons over." },
+      { "type": "callout", "kind": "key", "era": "pre", "pages": [19, 31], "text": "More protection, more gallons. Types I, II, III, IV: 30, 25, 20, 15." }
+    ]
+  },
+  {
+    "id": "4.2", "title": "New Fire Code labs: Class B and Class D", "tagline": "B is dense but small. D is spread out but large.", "pages": [19, 32], "era": "new", "video": "4.2",
+    "blocks": [
+      { "type": "p", "era": "new", "pages": [9, 19], "text": "A non-production lab established on or after July 1, 2008 follows the new Fire Code. It is not a Type I, II, III or IV. It is either **Class B** or **Class D**." },
+      { "type": "h", "text": "What both classes share" },
+      { "type": "list", "era": "new", "pages": [19, 32], "items": ["Both need automatic sprinklers throughout the laboratory unit.", "Both can have a 1-hour or a 2-hour fire rating.", "Both must be separated from non-laboratory areas by construction rated for at least 1 hour."] },
+      { "type": "h", "text": "Density and total are two separate limits" },
+      { "type": "p", "era": "new", "pages": [19], "text": "**Density** is how much liquid is allowed for each 100 square feet of lab. The **total** is the most the whole lab unit may ever hold. A lab has to stay within both, so the lower result is the one that counts." },
+      { "type": "p", "era": "new", "pages": [19], "text": "Class B has the higher density, up to **20 gallons per 100 square feet**, but a small total of up to **30 gallons**. Class D has a low density, up to **2 gallons per 100 square feet**, but a large lab can reach **200 gallons**." },
+      { "type": "diagram", "kind": "density", "era": "new", "pages": [19], "title": "Dense and small, or spread out and large", "data": { "items": [{ "label": "Class B", "density": 20, "total": 30 }, { "label": "Class D", "density": 2, "total": 200 }], "densityUnit": "gal per 100 sq ft", "totalUnit": "gal at most" } },
+      { "type": "h", "text": "The fire rating changes the total" },
+      { "type": "p", "era": "new", "pages": [32], "text": "Those top figures need a 2-hour rating. Counting what is in storage cabinets and safety cans, a Class B lab stops at **25 gallons** with a 1-hour rating and **30 gallons** with a 2-hour rating. A Class D lab stops at **150 gallons** with a 1-hour rating. It can reach **200 gallons** with a 2-hour rating, but only if it is not a teaching or health care lab." },
+      { "type": "h", "text": "Inside or outside the cabinet" },
+      { "type": "p", "era": "new", "pages": [32], "text": "Table II-3 has two halves. One **excludes** liquid in storage cabinets or safety cans, so it limits what is out in the lab. The other **includes** it, so it limits everything in the unit. The amount allowed out in the lab is lower." },
+      { "type": "table", "table": "II-3" },
+      { "type": "h", "text": "Teaching and health care labs" },
+      { "type": "p", "era": "new", "pages": [32], "text": "Educational labs, instructional labs and labs in health care occupancies must follow **Class D only**. They also do not get the higher Class D totals. They stay at 75 gallons excluding cabinets and safety cans, and 150 gallons including them, even with a 2-hour rating." },
+      { "type": "p", "era": "all", "pages": [14, 15], "text": "The booklet uses two words for teaching labs. **Educational** means for students through 12th grade. **Instructional** means for students beyond 12th grade. A lab used for graduate or postgraduate research is not an instructional lab." },
+      { "type": "callout", "kind": "watch", "era": "new", "pages": [32], "text": "New Fire Code labs that teach students through 12th grade are limited to 50 percent of the flammable and combustible liquid quantity." },
+      { "type": "callout", "kind": "key", "era": "new", "pages": [19, 32], "text": "B is dense but small: 20 gallons per 100 square feet, 30 at most. D is spread out but large: 2 gallons per 100 square feet, 200 at most." }
+    ]
+  },
+  {
+    "id": "4.3", "title": "Using the Appendix D tables", "tagline": "Four questions lead you to one cell.", "pages": [32, 34, 101], "era": "new", "video": "4.3",
+    "blocks": [
+      { "type": "callout", "kind": "exam", "era": "all", "pages": [11, 34], "text": "You do not have to memorize the quantity tables. You do need to know how to use the ones in Appendix D and E. The booklet says its tables are provided when you take the test." },
+      { "type": "p", "era": "new", "pages": [32], "text": "Appendix D has already done the arithmetic from Table II-3 for common lab sizes. It covers flammable and combustible liquids in **new Fire Code labs** only. Working out roughly how much a lab may store or use, from its class and size, is the Certificate of Fitness holder's job." },
+      { "type": "h", "text": "Ask four questions, in order" },
+      { "type": "diagram", "kind": "path", "era": "new", "pages": [101], "title": "From a lab description to one cell", "data": { "steps": [{ "q": "Which class?", "a": "Class D: Table D1. Class B: Table D2." }, { "q": "Cabinets counted?", "a": "Exclude cabinet, or include cabinet." }, { "q": "Which column?", "a": "D1: teaching lab or other, then fire rating. D2: fire rating, then Class I alone or the total." }, { "q": "What size?", "a": "Go down to the row for the lab's square feet." }] } },
+      { "type": "p", "era": "new", "pages": [101], "text": "The heading matters as much as the number. In the exclude half, you are reading how much may be outside the cabinet. In the include half, you are reading the total for the lab unit." },
+      { "type": "h", "text": "Table D1, for Class D labs" },
+      { "type": "p", "era": "new", "pages": [101], "text": "Every column in Table D1 is the total of Class I, II and IIIA liquids. Choose a column below, then tap a row to read the limit." },
+      { "type": "table", "table": "D1" },
+      { "type": "p", "era": "new", "pages": [101], "text": "Look at what happens after 7,500 square feet. Up to that size, the teaching and non-teaching columns match. From 8,000 square feet, the teaching columns stop at 75 and 150 gallons. The 1-hour column also stops at 150. Only the 2-hour column for other Class D labs keeps rising, to 200." },
+      { "type": "h", "text": "Table D2, for Class B labs" },
+      { "type": "p", "era": "new", "pages": [101], "text": "Table D2 adds one more choice. It gives **Class I liquid alone** and the **total of Class I, II and IIIA** in separate columns. A lab has to stay within both." },
+      { "type": "table", "table": "D2" },
+      { "type": "h", "text": "Work two examples" },
+      { "type": "p", "era": "new", "pages": [101], "text": "**Example 1.** A Class D research lab has a 2-hour rating and 8,000 square feet. What is the limit including cabinets? Class D means Table D1. Take the include half, then the 2-hour column for other Class D labs, then the 8,000 row. The answer is **160 gallons**. With a 1-hour rating the same lab would stop at 150." },
+      { "type": "p", "era": "new", "pages": [101], "text": "**Example 2.** A Class B lab has a 1-hour rating and 200 square feet. How much Class I liquid may it hold, including cabinets? Class B means Table D2. Take the 1-hour include columns, then Class I alone, then the 200 row. The answer is **20 gallons**. The total for all three classes is 25." },
+      { "type": "callout", "kind": "watch", "era": "new", "pages": [101], "text": "The tables print only certain sizes. The booklet does not say how to treat a size between two rows, so this course uses only the sizes printed." },
+      { "type": "callout", "kind": "key", "era": "new", "pages": [101], "text": "Table, side, column, row. Read the headings before you read the number." }
+    ]
+  },
+  {
+    "id": "4.4", "title": "Other hazardous materials", "tagline": "Rating raises some limits and leaves others alone.", "pages": [32, 33], "era": "all", "video": "4.4",
+    "blocks": [
+      { "type": "p", "era": "all", "pages": [32], "text": "Liquids that burn are not the only materials with a ceiling. Flammable solids, oxidizers, reactive materials, toxics and corrosives have limits too. These limits are separate from anything kept in an approved chemical storage room." },
+      { "type": "h", "text": "Pre-existing labs: look up the type" },
+      { "type": "p", "era": "pre", "pages": [33], "text": "Table II-4 uses the same Types I to IV as the liquid limits. The pattern is the same as well: the better protected the lab, the more it may hold. For flammable solids, Type I may hold **15 pounds** and Type IV only **3**. For oxidizing material, the range runs from **50 pounds** down to **20**." },
+      { "type": "table", "table": "II-4" },
+      { "type": "p", "era": "pre", "pages": [33], "text": "The K-12 school column has larger figures than Type I. That is how the booklet prints it. Appendix C then limits individual chemicals in those schools, often to a pound or two." },
+      { "type": "h", "text": "New Fire Code labs: look up the fire rating" },
+      { "type": "p", "era": "new", "pages": [33], "text": "Table II-6 does not ask whether the lab is Class B or Class D. It asks only for the **fire rating**. Moving from 1 hour to 2 hours does one of three things." },
+      { "type": "diagram", "kind": "pairs", "era": "new", "pages": [33], "title": "From a 1-hour lab to a 2-hour lab", "data": { "groups": [{ "label": "Doubles", "items": [{ "label": "Pyrophoric", "a": "0.5 lb", "b": "1 lb" }, { "label": "Water-reactive", "a": "2.5 lb", "b": "5 lb" }, { "label": "Unstable reactive", "a": "6 lb", "b": "12 lb" }] }, { "label": "Rises a little", "items": [{ "label": "Flammable solids", "a": "10 lb", "b": "15 lb" }, { "label": "Oxidizers and organic peroxides", "a": "40 lb", "b": "50 lb" }] }, { "label": "Stays the same", "items": [{ "label": "Highly toxic", "a": "5 lb", "b": "5 lb" }, { "label": "Toxic", "a": "250 lb", "b": "250 lb" }, { "label": "Corrosive", "a": "250 gal", "b": "250 gal" }] }] } },
+      { "type": "p", "era": "all", "pages": [17], "text": "Pyrophoric material has the smallest limit for a reason. It is so unstable that it may ignite by itself at or below 130°F." },
+      { "type": "table", "table": "II-6" },
+      { "type": "h", "text": "Smaller caps inside the big ones" },
+      { "type": "p", "era": "new", "pages": [33], "text": "Two rows have footnotes, and they are easy to miss. Inside the oxidizer and organic peroxide limit, no more than **2 pounds** may be Class 3 oxidizers and no more than **1 pound** may be Class I organic peroxides. Inside the unstable reactive limit, no more than **1 pound** may be Class 3." },
+      { "type": "p", "era": "all", "pages": [20], "text": "Notice that the two numbering systems run in opposite directions. With ordinary numerals, used for oxidizers and unstable reactives, **4 is the highest hazard**. With Roman numerals, used for organic peroxides, **I is the highest hazard**." },
+      { "type": "h", "text": "Work an example" },
+      { "type": "p", "era": "new", "pages": [33], "text": "A new Fire Code lab has a 1-hour rating and holds 30 pounds of oxidizers. That is under 40 pounds, so it looks fine. But 5 of those pounds are Class 3 oxidizers. The cap for Class 3 is 2 pounds, so the lab is over the limit." },
+      { "type": "callout", "kind": "key", "era": "all", "pages": [33], "text": "Pre-existing: look up the type. New Fire Code: look up the fire rating, then check the footnotes." }
+    ]
+  },
+  {
+    "id": "4.5", "title": "Gas limits and Appendix E", "tagline": "Start at 500 square feet, then add for each extra 100.", "pages": [33, 34, 102], "era": "all", "video": "4.5",
+    "blocks": [
+      { "type": "h", "text": "What the cubic feet measure" },
+      { "type": "p", "era": "all", "pages": [33, 34, 76], "text": "Most gas limits are in cubic feet of **water container capacity**. The booklet's cylinder table lists this as the container's internal volume, or water volume. For example, a 9 by 55 inch cylinder is 1.54 cubic feet. To check a lab, add up the internal volumes of its containers." },
+      { "type": "h", "text": "Pre-existing labs: growth with a ceiling" },
+      { "type": "p", "era": "pre", "pages": [33], "text": "A pre-existing lab up to 500 square feet may have **9.24 cubic feet** of flammable gas. Each additional 100 square feet adds **1.54**. Growth stops at **15.4 cubic feet**, however large the lab is." },
+      { "type": "table", "table": "E1" },
+      { "type": "h", "text": "New labs: growth with no maximum listed" },
+      { "type": "p", "era": "new", "pages": [34], "text": "A new Fire Code lab that is not a teaching lab starts at **12 cubic feet** of flammable gas for up to 500 square feet, and adds **2.4** for each additional 100. Oxidizing gases have the same figures. The table marks the maximum as \"Not applicable\", so the limit keeps rising with the size of the lab." },
+      { "type": "diagram", "kind": "growth", "era": "all", "pages": [102], "title": "Flammable gas limit as the lab gets bigger (cu ft)", "data": { "x": [500, 600, 700, 800, 900, 1000], "series": [{ "label": "New, not teaching", "era": "new", "y": [12, 14.4, 16.8, 19.2, 21.6, 24] }, { "label": "Pre-existing", "era": "pre", "y": [9.24, 10.78, 12.32, 13.86, 15.4, 15.4] }] } },
+      { "type": "p", "era": "new", "pages": [34], "text": "Liquefied flammable gases start much lower, at 2.4 cubic feet and 0.36 for each extra 100 square feet. Gases with a health hazard rating of 3 or 4 start at 0.3 and add 0.06." },
+      { "type": "table", "table": "E2" },
+      { "type": "h", "text": "New teaching labs: one flat number" },
+      { "type": "p", "era": "new", "pages": [34], "text": "New educational and instructional labs do not grow with size at all. The limit is **6 cubic feet** each for flammable and oxidizing gases, and **1.2** for liquefied flammable gases. Health hazard 3 or 4 gases and other hazard gases are limited to **20 SCF**." },
+      { "type": "table", "table": "II-8" },
+      { "type": "callout", "kind": "watch", "era": "new", "pages": [17, 34], "text": "SCF and cubic feet of water capacity are different units. SCF counts the gas itself at 70°F and 1 atmosphere. The booklet says 20 SCF is about 0.10 cubic feet." },
+      { "type": "h", "text": "Lecture bottles are counted, not measured" },
+      { "type": "p", "era": "new", "pages": [33], "text": "In new Fire Code labs, lecture bottle-sized containers have a limit by number. A lab may have **25** of any type in total. An educational or instructional lab may have **10**. The cubic foot tables are for containers other than lecture bottles." },
+      { "type": "h", "text": "Work an example" },
+      { "type": "p", "era": "all", "pages": [102], "text": "Two research labs each have 1,000 square feet. The pre-existing one uses Table E1. At 900 square feet or more, its flammable gas limit is **15.4 cubic feet**. The new one uses Table E2, and the 1,000 row gives **24 cubic feet**. The rooms are the same size, but the limits differ because the labs follow different rules." },
+      { "type": "callout", "kind": "key", "era": "all", "pages": [33, 34], "text": "Up to 500 square feet, then add for each 100. Pre-existing stops at 15.4. New non-teaching labs have no maximum listed. New teaching labs stay flat." }
+    ]
+  },
+  {
+    "id": "4.6", "title": "Prohibited materials", "tagline": "For some materials, the limit is zero.", "pages": [35], "era": "all", "video": "4.6",
+    "blocks": [
+      { "type": "p", "era": "all", "pages": [35], "text": "The earlier lessons were about how much a lab may hold. This one is about what it may not have at all. The rules cover **every non-production lab**, and also **storage rooms** used for laboratory chemicals. No fire rating, sprinkler system or small quantity makes them allowed." },
+      { "type": "h", "text": "The list for every lab" },
+      { "type": "p", "era": "all", "pages": [35], "text": "It is unlawful to store, handle or use any of these:" },
+      { "type": "diagram", "kind": "zero", "era": "all", "pages": [35], "title": "Limit: zero, in every non-production lab", "data": { "groups": [{ "label": "Explosives", "items": ["Any explosive"] }, { "label": "Anything detonable", "items": ["Unclassified detonable organic peroxide", "Detonable pyrophoric material", "Detonable unstable (reactive) material", "Detonable water-reactive material"] }, { "label": "Class 4", "items": ["Class 4 unstable (reactive) material", "Class 4 oxidizing material"] }, { "label": "Below grade", "items": ["Any flammable gas"] }] } },
+      { "type": "p", "era": "all", "pages": [35], "text": "Eight items are easier to hold as four ideas: **explosives**, **anything detonable**, **Class 4**, and **flammable gas below grade**." },
+      { "type": "h", "text": "Why Class 4 and not Class 3" },
+      { "type": "p", "era": "all", "pages": [20, 33], "text": "For oxidizers and unstable reactives, 4 is the highest hazard class. Class 3 is still dangerous, but it is limited, not banned. In a new Fire Code lab, up to 2 pounds of Class 3 oxidizers and 1 pound of Class 3 unstable reactive material are allowed. Class 4 is banned in any amount." },
+      { "type": "h", "text": "Location can make a gas unlawful" },
+      { "type": "p", "era": "all", "pages": [35], "text": "Flammable gas is allowed in labs within the limits you saw in the last lesson. The same cylinder is unlawful **below grade**. This rule is about where the gas is, so the amount does not matter." },
+      { "type": "h", "text": "No open flame for heating flammables" },
+      { "type": "p", "era": "all", "pages": [35], "text": "The same rule bans an action. You may not use an **open flame to heat or distill** a flammable solid, a flammable liquid or a flammable gas." },
+      { "type": "h", "text": "Pre-existing schools, K through 12" },
+      { "type": "p", "era": "pre", "pages": [35], "text": "Pre-existing labs in schools from kindergarten through 12th grade have a further list of things that may not be made or stored in the school." },
+      { "type": "list", "era": "pre", "pages": [35], "items": ["Gunpowder in any form, smokeless powder, blasting powder and flashlight powders", "Guncotton, picrates, and fulminates such as fulminate of mercury", "Copper acetylide or any other metallic acetylide", "Amide or amine explosives, and chloride of nitrogen", "Colored fire in any form", "Liquid acetylene and liquefied chlorine", "Nitroglycerine, except the medicinal forms the booklet describes", "Potassium chlorate mixed with organic substances, phosphorus or sulphur, except medicinal tablets", "Cymogene, or other volatile petroleum or coal tar products that boil below 60°F, except rhigoline"] },
+      { "type": "p", "era": "pre", "pages": [35], "text": "These schools also have two amount limits on the same page: no more than **5 gallons** of volatile flammable oils made from petroleum, shale oil or coal tar at any one time, and no more than **25 pounds** of potassium chlorate, sodium chlorate or both." },
+      { "type": "callout", "kind": "watch", "era": "pre", "pages": [35, 99], "text": "Appendix C lists a lower figure, 15 pounds, for potassium chlorate in these schools. The booklet does not explain how the two fit together, so this course shows both and does not test them." },
+      { "type": "callout", "kind": "key", "era": "all", "pages": [35], "text": "Explosive, detonable, Class 4, or flammable gas below grade: the answer is always zero." }
+    ]
+  }
+]

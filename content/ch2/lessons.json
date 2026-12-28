@@ -1,0 +1,123 @@
+[
+  {
+    "id": "2.1", "title": "Lab words and who supervises", "tagline": "The booklet uses everyday words in exact ways.", "pages": [13, 14, 15, 16, 17], "era": "all", "video": "2.1",
+    "blocks": [
+      {"type": "p", "era": "all", "pages": [13], "text": "Rules only work if everybody means the same thing by the same word. The booklet opens with definitions, and exam questions lean on them. This lesson groups the ones you will meet most."},
+      {"type": "h", "text": "What counts as a laboratory"},
+      {"type": "p", "era": "all", "pages": [16], "text": "A **non-production laboratory** is a building, or part of one, where chemicals or gases are stored, handled or used for testing, research, experiments or teaching. \"Non-production\" means that nothing is being manufactured there."},
+      {"type": "p", "era": "all", "pages": [16], "text": "Its basic piece is the **laboratory unit**: an enclosed space with at least **1-hour** fire-rated construction. One unit can contain several work areas, along with connected storage rooms, offices and bathrooms. Quantity limits are set per laboratory unit, so it matters where a unit begins and ends."},
+      {"type": "diagram", "kind": "defs", "era": "all", "pages": [14, 15, 16], "title": "Three kinds of space", "data": {"items": [{"term": "Laboratory unit", "text": "The whole fire-rated space, with its work areas, storage rooms and offices"}, {"term": "Educational laboratory unit", "text": "Used to teach students through 12th grade"}, {"term": "Instructional laboratory unit", "text": "Used to teach students beyond 12th grade. Graduate and postgraduate research is not included"}]}},
+      {"type": "h", "text": "What counts as a chemical and a container"},
+      {"type": "p", "era": "all", "pages": [15], "text": "A **laboratory chemical** is a material ranked **2, 3 or 4** for health, flammability or instability on the NFPA 704 scale, which you will learn in this chapter."},
+      {"type": "p", "era": "all", "pages": [13, 17], "text": "Two vessels have a size built into their names. A **container** for solids and liquids holds **60 gallons or less**. A **safety can** holds no more than **5 gallons**, and has a spring-closing lid and a spout cover that relieves pressure in a fire."},
+      {"type": "diagram", "kind": "facts", "era": "all", "pages": [13, 17], "title": "Largest size allowed by the definition", "data": {"items": [{"big": "60 gal", "text": "container, for solids and liquids"}, {"big": "5 gal", "text": "safety can"}]}},
+      {"type": "p", "era": "all", "pages": [13, 15], "text": "**Handling** means moving a material in its container, or taking it out. **Dispensing** means pouring or transferring a material in a way that would release vapors, dusts or fumes. Dispensing is the riskier one, so it has extra rules in Chapter 6."},
+      {"type": "h", "text": "Who supervises"},
+      {"type": "diagram", "kind": "compare", "era": "all", "pages": [15, 17], "title": "Two kinds of supervision", "data": {"cols": [{"label": "Personal", "items": ["The holder must be present on the premises", "While performing the duties that need the certificate"]}, {"label": "General", "items": ["The holder is responsible", "Does not need to be there at all times"]}]}},
+      {"type": "p", "era": "all", "pages": [15], "text": "Storing hazardous materials in amounts that need a permit has to be under the **general supervision** of a Certificate of Fitness holder."},
+      {"type": "h", "text": "When a fire system is down"},
+      {"type": "p", "era": "all", "pages": [15, 17], "text": "A sprinkler system or alarm that is impaired, or not fully working, is **out of service**. The building owner names an **impairment coordinator**, who makes sure that the right people are notified and safety precautions are taken until it works again."},
+      {"type": "h", "text": "Work an example"},
+      {"type": "p", "era": "all", "pages": [15, 16], "text": "A college has two lab units. In one, first-year students learn titration. In the other, doctoral students do research. The first is an instructional laboratory unit. The second is not, because graduate research is left out of that definition. In Chapter 4 the difference changes how much each may hold."},
+      {"type": "callout", "kind": "key", "era": "all", "pages": [15, 17], "text": "Personal supervision means present. General supervision means responsible, but not always there."}
+    ]
+  },
+  {
+    "id": "2.2", "title": "Flash point and liquid classes", "tagline": "The lower the flash point, the easier the liquid lights.", "pages": [13, 14, 19, 20], "era": "all", "video": "2.2",
+    "blocks": [
+      {"type": "p", "era": "all", "pages": [14], "text": "A liquid doesn't burn. Its vapor does. The **flash point** is the lowest temperature at which a liquid gives off enough vapor to form an ignitable mixture with air near its surface. At that temperature it can flash, but it will not keep burning."},
+      {"type": "p", "era": "all", "pages": [13, 14], "text": "So a low flash point is bad news. If a liquid's flash point is below room temperature, its vapor is ready to ignite while the bottle sits on your bench."},
+      {"type": "h", "text": "The line at 100°F"},
+      {"type": "p", "era": "all", "pages": [13, 14], "text": "Every lab uses the same first split. A **flammable liquid** has a flash point **below 100°F**. A **combustible liquid** has a flash point **at or above 100°F**."},
+      {"type": "p", "era": "pre", "pages": [19], "text": "For a pre-existing lab, those two groups are the whole system."},
+      {"type": "h", "text": "Classes in the new Fire Code"},
+      {"type": "p", "era": "new", "pages": [19, 20], "text": "The new Fire Code divides each group again. Flammable liquids are Classes IA, IB and IC. Combustible liquids are Classes II, IIIA and IIIB."},
+      {"type": "diagram", "kind": "ladder", "era": "new", "pages": [20], "title": "Flash point decides the class", "data": {"items": [{"label": "Class IA and IB", "text": "below 73°F", "level": 5}, {"label": "Class IC", "text": "73°F to below 100°F", "level": 4}, {"label": "Class II", "text": "100°F to below 140°F", "level": 3}, {"label": "Class IIIA", "text": "140°F to below 200°F", "level": 2}, {"label": "Class IIIB", "text": "200°F and above", "level": 1}], "top": "Lights most easily", "bottom": "Needs the most heat"}},
+      {"type": "p", "era": "new", "pages": [20], "text": "Classes IA and IB share the same flash point range, so a second number separates them: the **boiling point**. A Class IA liquid boils below 100°F, which means it gives off vapor very fast. A Class IB liquid boils at 100°F or above. Boiling point is not used for any other class."},
+      {"type": "table", "table": "I-3"},
+      {"type": "h", "text": "Name the class in two steps"},
+      {"type": "diagram", "kind": "path", "era": "new", "pages": [20], "title": "From two temperatures to a class", "data": {"steps": [{"q": "What is the flash point?", "a": "73, 100, 140 and 200°F are the lines."}, {"q": "Is it below 73°F?", "a": "Then look at the boiling point. Below 100°F is IA. 100°F or above is IB."}]}},
+      {"type": "p", "era": "new", "pages": [20], "text": "Try it. Liquid X has a flash point of 60°F and boils at 170°F. The flash point is below 73°F, so it is IA or IB. It boils above 100°F, so it is **Class IB**, like ethanol and acetone."},
+      {"type": "p", "era": "new", "pages": [20], "text": "Now liquid Y, with a flash point of exactly 100°F. The line belongs to the higher side, so Y is **Class II**, a combustible liquid. A value that sits on a line always goes to the class that starts there."},
+      {"type": "callout", "kind": "exam", "era": "new", "pages": [20], "text": "Learn one or two examples for each class. Gasoline and ethyl ether are IA. Acetone, ethanol and toluene are IB. Xylene is IC."},
+      {"type": "h", "text": "Why classes matter"},
+      {"type": "p", "era": "new", "pages": [19, 20], "text": "The class of a liquid decides how much of it a lab may hold, and where. Table D2 in Chapter 4, for example, has one column for Class I alone and another for Classes I, II and IIIA together. If you name the class wrong, you read the wrong column."},
+      {"type": "p", "era": "new", "pages": [20], "text": "It is also why the same shelf can be treated in two ways. A bottle of pentane, Class IA, and a bottle of propylene glycol, Class IIIB, are both clear liquids. The first gives off ignitable vapor below 73°F. The second has to reach 200°F."},
+      {"type": "callout", "kind": "key", "era": "all", "pages": [13, 14], "text": "Below 100°F is flammable. At or above 100°F is combustible."}
+    ]
+  },
+  {
+    "id": "2.3", "title": "Which class number is worse?", "tagline": "Arabic numbers climb. Roman numerals fall.", "pages": [17, 18, 20, 22, 23], "era": "all", "video": "2.3",
+    "blocks": [
+      {"type": "p", "era": "all", "pages": [20], "text": "Is a Class 1 material more dangerous than a Class 4? It depends on how the number is written. The booklet has one general rule for both styles."},
+      {"type": "diagram", "kind": "compare", "era": "all", "pages": [20], "title": "Two scales that run in opposite directions", "data": {"cols": [{"label": "Arabic: 0 to 4", "items": ["4 is the highest hazard", "0 is the lowest hazard"]}, {"label": "Roman: I to V", "items": ["I is the highest hazard", "V is the lowest hazard"]}]}},
+      {"type": "h", "text": "Arabic numbers: 4 is worst"},
+      {"type": "p", "era": "all", "pages": [20], "text": "**Oxidizers** and **unstable (reactive) materials** are Class 1 to 4. **Water-reactive** solids and liquids are Class 1 to 3. In each group the hazard grows with the number."},
+      {"type": "diagram", "kind": "scale", "era": "all", "pages": [23], "title": "Oxidizers: effect on burning", "data": {"levels": [{"n": "4", "text": "Can explode from contamination, heat or shock, and causes a severe increase in burning"}, {"n": "3", "text": "Severe increase in burning rate"}, {"n": "2", "text": "Moderate increase in burning rate"}, {"n": "1", "text": "Does not moderately increase the burning rate"}]}},
+      {"type": "diagram", "kind": "scale", "era": "all", "pages": [22, 23], "title": "Water-reactive materials", "data": {"levels": [{"n": "3", "text": "React explosively with water, without heat or confinement"}, {"n": "2", "text": "React violently, can boil water, or give off flammable or toxic gas"}, {"n": "1", "text": "React vigorously, but not violently"}]}},
+      {"type": "h", "text": "Roman numerals: I is worst"},
+      {"type": "p", "era": "all", "pages": [17, 20], "text": "**Organic peroxides** use Roman numerals, from I to V. The hazard falls as the number rises. Above Class I sits one more group, **unclassified detonable**, which is the most dangerous of all."},
+      {"type": "diagram", "kind": "scale", "era": "all", "pages": [23], "title": "Organic peroxides", "data": {"levels": [{"n": "UD", "text": "Unclassified detonable: can detonate, with an extremely high explosion hazard"}, {"n": "I", "text": "Can deflagrate, but not detonate"}, {"n": "II", "text": "Burns very rapidly, severe reactivity hazard"}, {"n": "III", "text": "Burns rapidly, moderate reactivity hazard"}, {"n": "IV", "text": "Burns like ordinary combustibles, minimal reactivity hazard"}, {"n": "V", "text": "Burns with less intensity, or doesn't keep burning. No reactivity hazard"}]}},
+      {"type": "p", "era": "all", "pages": [20], "text": "Flammable and combustible liquids follow the same pattern. Class I liquids light more easily than Class II, and Class II more easily than Class III."},
+      {"type": "h", "text": "Two words worth knowing"},
+      {"type": "p", "era": "all", "pages": [17, 23], "text": "**Deflagration** and **detonation** are both violent reactions. For peroxides, the booklet ranks detonation as the worse of the two. A peroxide that can detonate does not even get a class number."},
+      {"type": "h", "text": "Work an example"},
+      {"type": "p", "era": "all", "pages": [20, 23], "text": "A cabinet holds a Class 3 oxidizer and a Class III organic peroxide. Which is nearer the top of its own scale? The oxidizer. Class 3 is one step below the worst on a scale of four. Class III is the middle of a scale of five."},
+      {"type": "callout", "kind": "watch", "era": "all", "pages": [20], "text": "Always check the style of the number before you judge it. Class 1 and Class I are at opposite ends."},
+      {"type": "h", "text": "Where you will use this"},
+      {"type": "p", "era": "new", "pages": [20], "text": "Quantity limits are written by class. In Chapter 4 you will see limits for Class 3 oxidizers and a ban on Class 4. If you read the scale backward, you would allow the most dangerous material and restrict the safest."},
+      {"type": "p", "era": "all", "pages": [17, 18], "text": "Oxidizers, unstable materials and water-reactives each have a sentence in the definitions that says the hazard **increases** with the class. The one for organic peroxides says it **decreases**. When you forget the rule, that contrast is the thing to remember."},
+      {"type": "p", "era": "all", "pages": [20], "text": "The booklet's chart starts the Arabic scale at 0, the lowest hazard. You will meet the 0 on the NFPA diamond in the next lesson."},
+      {"type": "callout", "kind": "key", "era": "all", "pages": [20], "text": "Arabic: a higher number is worse. Roman: a lower number is worse."}
+    ]
+  },
+  {
+    "id": "2.4", "title": "Reading the NFPA diamond", "tagline": "Four colors, four numbers, one glance.", "pages": [21, 22, 23], "era": "all", "video": "2.4",
+    "blocks": [
+      {"type": "p", "era": "all", "pages": [21], "text": "You will see this diamond on lab doors, tanks and bottles. It tells a firefighter what a material can do before anyone opens the door. It takes two things to read it: which **color** means what, and that numbers run from **0**, minimal, to **4**, severe."},
+      {"type": "diagram", "kind": "diamond", "era": "all", "pages": [21], "title": "The NFPA diamond", "data": {"health": "3", "fire": "4", "instability": "1", "special": "W", "labels": true}},
+      {"type": "list", "era": "all", "pages": [21], "items": ["**Blue**, on the left: health", "**Red**, at the top: flammability", "**Yellow**, on the right: instability, also called reactivity", "**White**, at the bottom: special hazards"]},
+      {"type": "h", "text": "Blue: what it does to people"},
+      {"type": "diagram", "kind": "scale", "era": "all", "pages": [21], "title": "Health hazard, under emergency conditions", "data": {"color": "health", "levels": [{"n": "4", "text": "Can be lethal"}, {"n": "3", "text": "Serious or permanent injury"}, {"n": "2", "text": "Temporary incapacitation or residual injury"}, {"n": "1", "text": "Significant irritation"}, {"n": "0", "text": "No more hazard than ordinary combustible material"}]}},
+      {"type": "h", "text": "Red: how easily it burns"},
+      {"type": "diagram", "kind": "scale", "era": "all", "pages": [21, 22], "title": "Flammability hazard", "data": {"color": "fire", "levels": [{"n": "4", "text": "Vaporizes quickly at normal temperature and burns readily"}, {"n": "3", "text": "Can be ignited at almost any ambient temperature"}, {"n": "2", "text": "Has to be moderately heated first"}, {"n": "1", "text": "Has to be preheated considerably"}, {"n": "0", "text": "Will not burn in a typical fire, such as concrete or sand"}]}},
+      {"type": "h", "text": "Yellow: how likely it is to explode"},
+      {"type": "diagram", "kind": "scale", "era": "all", "pages": [22], "title": "Instability hazard", "data": {"color": "instability", "levels": [{"n": "4", "text": "Can detonate at normal temperature and pressure"}, {"n": "3", "text": "Can detonate, but needs a strong trigger or heating under confinement"}, {"n": "2", "text": "Changes violently at elevated temperature and pressure"}, {"n": "1", "text": "Normally stable, but can become unstable when hot and under pressure"}, {"n": "0", "text": "Stable, even in a fire"}]}},
+      {"type": "h", "text": "White: the special symbols"},
+      {"type": "p", "era": "all", "pages": [21, 22], "text": "Two symbols are used here. A **W with a line through it** marks unusual reactivity with water, so be careful about using water on a fire or a spill. **OX** marks an oxidizer."},
+      {"type": "p", "era": "all", "pages": [22, 23], "text": "The W goes on materials with a water reactivity rating of **2 or 3**. An oxidizer's class can be added to its symbol. A Class 2 oxidizer may read **OX 2**."},
+      {"type": "p", "era": "all", "pages": [23], "text": "If a container has no rating, work it out from the manufacturer's Safety Data Sheet."},
+      {"type": "h", "text": "Work an example"},
+      {"type": "p", "era": "all", "pages": [21, 22], "text": "Look at the diamond at the top of this lesson again. Blue 3: it can cause serious or permanent injury. Red 4: it vaporizes quickly and burns readily. Yellow 1: it is normally stable, but heat and pressure can change that. White W: be careful with water."},
+      {"type": "p", "era": "all", "pages": [21, 22], "text": "What would worry you most? The red 4 and the W together. There could be a fast fire, and the usual answer to a fire, water, may make it worse. That is the reason the sign exists: responders can choose a different approach before they go in."},
+      {"type": "h", "text": "Rows people mix up"},
+      {"type": "p", "era": "all", "pages": [21, 22], "text": "**Red 3 and red 4** both ignite at normal temperatures. A 4 also vaporizes rapidly or completely. **Yellow 3 and yellow 4** can both detonate. A 3 needs a strong trigger, or heat while confined. A 4 does not."},
+      {"type": "p", "era": "all", "pages": [21], "text": "The numbers for health describe **emergency conditions**, such as a fire or a spill. They are not a guide to everyday handling. For that, use the Safety Data Sheet."},
+      {"type": "callout", "kind": "key", "era": "all", "pages": [21], "text": "Blue health, red fire, yellow instability, white special. Four is always the worst."}
+    ]
+  },
+  {
+    "id": "2.5", "title": "Material types and toxicity", "tagline": "What each hazard word promises to do to you.", "pages": [13, 14, 15, 16, 17, 18], "era": "all", "video": "2.5",
+    "blocks": [
+      {"type": "p", "era": "all", "pages": [15, 17], "text": "The booklet sorts hazardous materials into two families. A **health hazard** harms the body: it includes toxic, highly toxic and corrosive materials. A **physical hazard** burns, explodes or reacts. Many chemicals belong to both."},
+      {"type": "h", "text": "Physical hazards"},
+      {"type": "diagram", "kind": "defs", "era": "all", "pages": [14, 17, 18], "title": "What each word means", "data": {"items": [{"term": "Pyrophoric", "text": "May ignite by itself at or below 130°F"}, {"term": "Water-reactive", "text": "Reacts dangerously with water. It may explode, give off gas or get hot enough to ignite"}, {"term": "Oxidizer", "text": "Gives off oxygen or another oxidizing gas, or helps other things burn"}, {"term": "Organic peroxide", "text": "Has a double oxygen in its structure. Can be shock sensitive and can break down over time"}, {"term": "Unstable (reactive)", "text": "Can react violently by itself when exposed to heat, friction, shock or contamination"}, {"term": "Flammable solid", "text": "Can catch fire through friction, moisture or heat, or ignites below 212°F"}]}},
+      {"type": "p", "era": "all", "pages": [14], "text": "Flammable solids include magnesium, sulfur, matches, camphor and aluminum powder. Picric acid is on the list when it is wetted with at least 10 percent water."},
+      {"type": "p", "era": "all", "pages": [14, 16], "text": "A **flammable gas** is a gas at normal temperature and pressure that burns when mixed with the right proportion of air. The smallest concentration that can burn is the **lower flammable limit**, or LFL. It is also called the lower explosive limit, LEL."},
+      {"type": "h", "text": "Corrosives"},
+      {"type": "p", "era": "all", "pages": [13], "text": "A **corrosive** permanently damages skin on contact. A liquid also counts as corrosive if it can eat through **1/4 inch of steel or aluminum within a year**."},
+      {"type": "h", "text": "Two numbers for poison"},
+      {"type": "p", "era": "all", "pages": [16], "text": "Toxicity is measured by how much of a material kills half of a group of test animals in one dose. A smaller number means that less is needed, so the material is **more** poisonous."},
+      {"type": "diagram", "kind": "compare", "era": "all", "pages": [16], "title": "LD50 and LC50", "data": {"cols": [{"label": "LD50: lethal dose", "items": ["Solids and liquids", "By weight, such as 5 mg for each kg of body weight"]}, {"label": "LC50: lethal concentration", "items": ["Gases, dusts and mists", "A one-hour test with rats in the Fire Code"]}]}},
+      {"type": "p", "era": "all", "pages": [16], "text": "Read an example: \"LD50 (oral, rat) 5 mg/kg\". Rats swallowed the chemical, and 5 milligrams for each kilogram of body weight killed half of them."},
+      {"type": "h", "text": "Work an example"},
+      {"type": "p", "era": "all", "pages": [16], "text": "Chemical A has an oral LD50 of 5 mg/kg. Chemical B has an oral LD50 of 300 mg/kg. Which one is more toxic? **A**, because a much smaller dose does the same harm."},
+      {"type": "p", "era": "all", "pages": [15], "text": "One more pair is easy to mix up. **Incompatible** materials are safe apart but dangerous together: mixing them could cause an explosion, heat or a harmful gas. You will separate them in Chapter 3."},
+      {"type": "h", "text": "How to tell similar words apart"},
+      {"type": "list", "era": "all", "pages": [17, 18], "items": ["**Pyrophoric or water-reactive?** The first may ignite by itself at a normal temperature. The second needs water.", "**Oxidizer or flammable?** An oxidizer feeds a fire. A flammable material is the fuel.", "**Unstable or explosive?** Unstable materials can explode, but the booklet defines them as materials other than explosives."]},
+      {"type": "p", "era": "all", "pages": [17], "text": "**Organic peroxides** deserve extra attention because they change with time. A bottle that was safe when it arrived can become unstable on the shelf. That is why Chapter 6 covers dating containers."},
+      {"type": "p", "era": "all", "pages": [17], "text": "A **cryogenic liquid** also counts as a physical hazard. Its danger comes from extreme cold and from the gas it turns into. Chapter 10 has a lesson on it."},
+      {"type": "callout", "kind": "key", "era": "all", "pages": [16], "text": "LD is for a dose of solid or liquid. LC is for a concentration in air. Lower means more poisonous."}
+    ]
+  }
+]

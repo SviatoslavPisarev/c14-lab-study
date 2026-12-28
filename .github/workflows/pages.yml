@@ -1,0 +1,29 @@
+name: Publish the web app
+
+# GitHub Pages is free only for public repositories, so this waits until the repository is public.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['content/**', 'public/**', 'src/**', 'index.html', 'vite.config.ts', 'package-lock.json', '.github/workflows/pages.yml']
+
+permissions: { contents: read, pages: write, id-token: write }
+concurrency: { group: pages }
+
+jobs:
+  web:
+    if: ${{ !github.event.repository.private }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment: { name: github-pages, url: '${{ steps.deployment.outputs.page_url }}' }
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with: { node-version: 24, cache: npm }
+      - run: npm ci
+      - run: npm run build
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with: { path: dist }
+      - id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,36 @@
+{
+  "name": "c14-study-app",
+  "private": true,
+  "version": "0.1.0",
+  "homepage": "https://sviatoslavpisarev.github.io/c14-lab-study/",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "node tools/check-content.mjs && tsc --noEmit && vite build",
+    "preview": "vite preview --port 4173 --strictPort",
+    "check": "node tools/check-content.mjs",
+    "test": "playwright test --trace off",
+    "build:app": "vite build --mode app",
+    "tauri": "tauri"
+  },
+  "dependencies": {
+    "@fontsource/barlow": "^6.0.1",
+    "@fontsource/barlow-condensed": "^6.0.1",
+    "@tauri-apps/api": "2.13.0",
+    "@tauri-apps/plugin-clipboard-manager": "2.5.0",
+    "@tauri-apps/plugin-dialog": "2.9.0",
+    "@tauri-apps/plugin-fs": "2.8.0",
+    "@tauri-apps/plugin-upload": "2.5.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@tauri-apps/cli": "^2.13.1",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  }
+}

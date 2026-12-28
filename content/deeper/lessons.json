@@ -1,0 +1,160 @@
+[
+  {
+    "id": "A.1", "title": "Flammable solids and water-reactive materials", "tagline": "When water is the wrong answer.", "pages": [81, 86, 87], "era": "all", "video": "",
+    "blocks": [
+      {"type": "p", "era": "all", "pages": [81], "text": "When something burns, most people reach for water. With many flammable solids, that makes things worse. They **may react violently or explosively with water**, and that includes the water from an extinguisher."},
+      {"type": "h", "text": "Flammable solids"},
+      {"type": "diagram", "kind": "defs", "era": "all", "pages": [81], "title": "What makes them dangerous", "data": {"items": [{"term": "Easy to start", "text": "Friction, heat, sparks or flame can ignite them"}, {"term": "Very hot", "text": "Some burn with intense heat"}, {"term": "Dust and fumes", "text": "They may form explosive mixtures in air"}, {"term": "Containers", "text": "They may explode when heated"}, {"term": "Not over when it looks over", "text": "The material may ignite again after the fire is out"}]}},
+      {"type": "p", "era": "all", "pages": [81], "text": "Many flammable solids are **metals**. The oxides from a burning metal are a severe health hazard. These fires may also give off gases that are irritating, corrosive or toxic."},
+      {"type": "p", "era": "all", "pages": [81], "text": "Your own work can start the fire. The booklet's example is **titanium tubing**: cutting it with a torch makes enough heat to ignite it."},
+      {"type": "callout", "kind": "note", "era": "all", "pages": [81], "text": "**Dry sand** can usually smother a fire that involves flammable solids. Keep a container of it near the work area."},
+      {"type": "h", "text": "Water-reactive materials"},
+      {"type": "p", "era": "all", "pages": [86], "text": "Water-reactive materials are often **elemental metals**, whole or as a powder. Potassium, calcium and sodium are the booklet's examples. When they touch water, the reaction gives off heat, and what it produces may catch fire."},
+      {"type": "diagram", "kind": "path", "era": "all", "pages": [86, 87], "title": "What happens when potassium meets water", "data": {"steps": [{"q": "They react", "a": "Potassium and water make potassium hydroxide and hydrogen gas."}, {"q": "It gets hot", "a": "The heat of the reaction ignites the hydrogen."}, {"q": "It burns", "a": "You see a bright flame."}], "plain": true}},
+      {"type": "p", "era": "all", "pages": [87], "text": "They come in **Classes 1 to 3**, and Class 3 is the most hazardous. To find the class, read the SDS or call the manufacturer."},
+      {"type": "h", "text": "Storing and using them"},
+      {"type": "diagram", "kind": "compare", "era": "all", "pages": [87], "title": "Water-reactive materials", "data": {"cols": [{"label": "Do", "mark": "yes", "items": ["Keep them away from water, heat and fuel", "Keep solids under mineral oil or solvent, or handle them in an inert atmosphere glove box", "Seal them in airtight containers when you stop, even inside the glove box"]}, {"label": "Don't", "mark": "no", "items": ["Store them beside incompatible materials", "Work in open air when the SDS or manufacturer asks for a dry or inert atmosphere"]}]}},
+      {"type": "h", "text": "Work an example"},
+      {"type": "p", "era": "all", "pages": [87], "text": "A piece of sodium has been taken out of its mineral oil. It's on an open bench, next to the sink. Two things are wrong. Without its oil, it should be inside an inert atmosphere glove box. And it must be kept away from water."},
+      {"type": "callout", "kind": "key", "era": "all", "pages": [81, 87], "text": "No water. Dry sand near flammable solids. Oil or a glove box for water-reactive solids."}
+    ]
+  },
+  {
+    "id": "A.2", "title": "Toxic and highly toxic", "tagline": "Where the line is, and who has to prove it.", "pages": [81, 82], "era": "all", "video": "",
+    "blocks": [
+      {"type": "p", "era": "all", "pages": [81], "text": "A **toxic** chemical can injure or kill when it's inhaled, swallowed or absorbed through the skin. The harm can be acute or chronic. The Fire Code looks only at **acute lethality**. How deadly an exposure is depends on the dose and on how long it lasts."},
+      {"type": "diagram", "kind": "defs", "era": "all", "pages": [81], "title": "Three ways into the body", "data": {"items": [{"term": "Inhalation", "text": "You breathe it in"}, {"term": "Ingestion", "text": "You swallow it"}, {"term": "Contact", "text": "It touches your skin or eyes"}]}},
+      {"type": "h", "text": "The dividing lines"},
+      {"type": "p", "era": "all", "pages": [82], "text": "You met LD50 and LC50 in Lesson 2.5: the lower the number, the more poisonous. Appendix A adds the numbers that separate toxic from highly toxic. There is a separate line for each way in."},
+      {"type": "table", "table": "toxicity"},
+      {"type": "h", "text": "Read the table"},
+      {"type": "p", "era": "all", "pages": [82], "text": "Find the row first, and then compare. A solid has an oral LD50 of **40 mg/kg** in rats. The oral row says that anything below 50 is **highly toxic**."},
+      {"type": "p", "era": "all", "pages": [82], "text": "The row matters. Take **150 mg/kg**. By mouth it falls between 50 and 500, so it's toxic. On the skin it is below 200, so it's highly toxic."},
+      {"type": "h", "text": "Watering it down"},
+      {"type": "p", "era": "all", "pages": [82], "text": "Enough water can make a toxic material less toxic, and even take it out of the category. For the Fire Code, that isn't enough. A mixture with **any amount** of a toxic or highly toxic material is presumed to be one, unless the **manufacturer certified and labeled** it otherwise."},
+      {"type": "h", "text": "You need proof"},
+      {"type": "p", "era": "all", "pages": [82], "text": "The facility that stores, handles or uses the chemical must know its toxicity. It must be able to show an inspector that the material is classified and handled correctly. The proof is generally the **SDS**."},
+      {"type": "callout", "kind": "watch", "era": "all", "pages": [82], "text": "If you switch to another vendor, check the new SDS. Its information may be different."},
+      {"type": "h", "text": "More than one rule can apply"},
+      {"type": "p", "era": "all", "pages": [82], "text": "Toxic compressed gases follow the gas rules, which are in Chapter 10 of this course. A toxic material that's also flammable, oxidizing or pyrophoric has to follow the rules for that hazard as well."},
+      {"type": "callout", "kind": "key", "era": "all", "pages": [82], "text": "Row first, then the number. Any amount in a mixture counts, unless the manufacturer certifies otherwise."}
+    ]
+  },
+  {
+    "id": "A.3", "title": "Unstable reactives and oxidizers", "tagline": "Keep them cool, clean and away from fuel.", "pages": [83, 84, 85], "era": "all", "video": "",
+    "blocks": [
+      {"type": "p", "era": "all", "pages": [83], "text": "With an **unstable reactive** material, the wrong neighbor or the wrong conditions can be enough to cause a reaction. Heat is one of the things to keep away. So most of the safety is in how you store it."},
+      {"type": "h", "text": "Watch the temperature"},
+      {"type": "p", "era": "all", "pages": [83], "text": "Temperature-sensitive materials need temperature controls. If the manufacturer or the SDS gives a highest or lowest storage temperature, the storage area must also have an **emergency alarm**."},
+      {"type": "diagram", "kind": "path", "era": "all", "pages": [83], "title": "The storage area gets too warm", "data": {"steps": [{"q": "The temperature passes the set point", "a": "The alarm notifies personnel. It does the same if the temperature falls too low."}, {"q": "Personnel respond", "a": "They must make sure that the Fire Department is notified."}], "plain": true}},
+      {"type": "h", "text": "Two questions for the SDS"},
+      {"type": "diagram", "kind": "defs", "era": "all", "pages": [83], "title": "Ask these before you choose a place for it", "data": {"items": [{"term": "Is it deflagrating?", "text": "Deflagrating and non-deflagrating materials have different storage considerations"}, {"term": "Which class is it?", "text": "Class 4 must be handled more carefully than Class 1"}]}},
+      {"type": "p", "era": "all", "pages": [83], "text": "The answers are in the SDS. If they aren't, ask the chemical manufacturer."},
+      {"type": "h", "text": "Oxidizers feed a fire"},
+      {"type": "p", "era": "all", "pages": [83, 84], "text": "An **oxidizer** releases large amounts of oxygen. An inorganic oxidizer makes a fire around flammable or combustible materials more dangerous. An organic oxidizer is flammable itself, and some can explode from heat, shock or friction."},
+      {"type": "p", "era": "all", "pages": [85], "text": "The fundamental rule is to keep **fuel** and **sources of ignition** away from it. Fuel is a longer list than most people expect:"},
+      {"type": "diagram", "kind": "chips", "era": "all", "pages": [85], "title": "All of these count as fuel", "data": {"items": ["Wood", "Paper", "Cardboard", "Flammable liquids", "Flammable gases", "Metals"]}},
+      {"type": "diagram", "kind": "compare", "era": "all", "pages": [84, 85], "title": "Around oxidizers", "data": {"cols": [{"label": "Do", "mark": "yes", "items": ["Post \"No smoking\" signs prominently", "Wear adequate safety glasses at all times", "Check everything nearby for compatibility, including acids"]}, {"label": "Don't", "mark": "no", "items": ["Allow open flames, such as those of boilers and water heaters", "Heat a strong oxidizer, such as perchloric acid, with a gas flame or an oil bath", "Rely on ordinary glasses"]}]}},
+      {"type": "p", "era": "all", "pages": [84, 85], "text": "One chemical can have several hazards. **Chlorine** is an oxidizer that is also corrosive and toxic. Most oxidizers are corrosive, and they can irritate the skin or lungs."},
+      {"type": "callout", "kind": "watch", "era": "all", "pages": [83, 85], "text": "After an uncontrolled spill or release of an unstable or oxidizing material, **evacuate the area** and notify **911** as soon as possible."},
+      {"type": "callout", "kind": "key", "era": "all", "pages": [83, 85], "text": "Control the temperature. Keep fuel and flames away. The higher the class number, the more care it needs."}
+    ]
+  },
+  {
+    "id": "A.4", "title": "Peroxides and the chemicals that form them", "tagline": "Why the date on the bottle matters.", "pages": [84, 85, 86], "era": "all", "video": "",
+    "blocks": [
+      {"type": "p", "era": "all", "pages": [84], "text": "An **organic peroxide** has two oxygen atoms bonded to each other. That bond holds a lot of energy and is sensitive to heat. So an organic peroxide can break down by itself, and sometimes it explodes."},
+      {"type": "diagram", "kind": "facts", "era": "all", "pages": [84], "title": "How little it takes", "data": {"items": [{"big": "100 ppm", "text": "of peroxides in one liter of liquid"}, {"big": "Distilled dry", "text": "until only the residue is left, which then explodes"}, {"big": ".22 caliber", "text": "The energy is roughly that of a bullet charge"}]}},
+      {"type": "h", "text": "Keeping organic peroxides safe"},
+      {"type": "p", "era": "all", "pages": [85], "text": "The most important thing is **temperature**. Every organic peroxide has a Self-Accelerating Decomposition Temperature. Stay below it, and most uncontrollable reactions are avoided."},
+      {"type": "p", "era": "all", "pages": [85], "text": "The second is **contamination**, which can also make them decompose quickly. That's why they stay in their **original DOT shipping containers**."},
+      {"type": "p", "era": "all", "pages": [85], "text": "Some have to be kept warmer or colder than the room. Then the storage needs limit switches as well as its normal temperature controls. The switches set off an alarm in a **supervised area**, so that it's reported to the Fire Department."},
+      {"type": "diagram", "kind": "compare", "era": "all", "pages": [84], "title": "Which class needs more care?", "data": {"cols": [{"label": "Oxidizers", "items": ["Class 4 needs more care than Class 1"]}, {"label": "Organic peroxides", "items": ["Class I needs more care than Class IV"]}]}},
+      {"type": "h", "text": "Ordinary chemicals that form peroxides"},
+      {"type": "p", "era": "all", "pages": [85], "text": "Some laboratory chemicals aren't peroxides when you buy them, but they **form** peroxides later. They are sorted into three groups."},
+      {"type": "diagram", "kind": "defs", "era": "all", "pages": [85], "title": "The three groups", "data": {"items": [{"term": "Group A", "text": "Can form explosive levels even in an unopened container. All of them have caused deaths"}, {"term": "Group B", "text": "Become a peroxide hazard when they are concentrated"}, {"term": "Group C", "text": "Peroxides can start autopolymerization, which means that the chemical polymerizes by itself"}]}},
+      {"type": "table", "table": "peroxides"},
+      {"type": "p", "era": "all", "pages": [85, 86], "text": "Three names are in two groups: **butadiene, chloroprene and tetrafluoroethylene**. They belong to Group A when they're stored as a liquid monomer. In Group C, the danger is also greater for the liquids."},
+      {"type": "h", "text": "Three dates on the label"},
+      {"type": "diagram", "kind": "chips", "era": "all", "pages": [85], "title": "Write these on every container of a peroxide-forming compound", "data": {"items": ["Date received", "Date opened", "Expiration date"]}},
+      {"type": "h", "text": "Work an example"},
+      {"type": "p", "era": "all", "pages": [80, 85, 86], "text": "You find an unopened can of isopropyl ether at the back of a cabinet. Unopened sounds safe. But isopropyl ether is in **Group A**, so explosive levels can form in an unopened container too. Check the dates, not the seal. After the expiration date, the booklet's checklist wants it tested."},
+      {"type": "callout", "kind": "key", "era": "all", "pages": [85], "text": "Peroxides: cool and clean, in their original containers. Peroxide formers: three dates on the label."}
+    ]
+  },
+  {
+    "id": "A.5", "title": "Pyrophoric materials", "tagline": "They can light themselves.", "pages": [81, 88, 89], "era": "all", "video": "",
+    "blocks": [
+      {"type": "p", "era": "all", "pages": [81, 89], "text": "A **pyrophoric** material reacts with the oxygen in air and can ignite by itself. It doesn't need a match. The booklet's examples are **diethylaluminum chloride, lithium metal and silane gases**."},
+      {"type": "h", "text": "Who may handle them"},
+      {"type": "diagram", "kind": "compare", "era": "all", "pages": [88], "title": "People and pyrophorics", "data": {"cols": [{"label": "May handle them", "mark": "yes", "items": ["Someone with experience in their hazards and properties", "Someone under close, direct supervision by a person with that experience"]}, {"label": "Not allowed", "mark": "no", "items": ["Working alone during transfer or cleanup"]}]}},
+      {"type": "h", "text": "Keep the air out"},
+      {"type": "diagram", "kind": "path", "era": "all", "pages": [88], "title": "Before, during and after", "data": {"steps": [{"q": "Before", "a": "Clean leftover moisture and contamination from vessels, glassware and needles. Purge the equipment with high-purity dry inert gas."}, {"q": "During", "a": "Dispense solids in an inert atmosphere glove box. The same goes for open dispensing of liquids. As you take reagent out, fill the space at the top of the container with dry inert gas."}, {"q": "After", "a": "Seal the containers so that they are airtight. Store used needles, spatulas, wipes and tools in an inert atmosphere, or neutralize them as the manufacturer says."}], "plain": true}},
+      {"type": "callout", "kind": "watch", "era": "all", "pages": [88], "text": "A **wipe or a needle** that touched the reagent is still part of the hazard. It doesn't go into the trash as it is."},
+      {"type": "h", "text": "Pyrophoric gases"},
+      {"type": "p", "era": "all", "pages": [88], "text": "A compressed pyrophoric gas system needs approved **emergency shutoff valves**. It must be possible to operate them at **each point of use and each source**."},
+      {"type": "h", "text": "If something goes wrong"},
+      {"type": "p", "era": "all", "pages": [88], "text": "The right fire extinguishing equipment must be in each area where these materials are handled. For metal fires, the booklet names a **Class D extinguisher and Metal X**. After an uncontrolled spill or release, evacuate and notify 911 as soon as possible."},
+      {"type": "callout", "kind": "note", "era": "all", "pages": [88], "text": "**Detonable** pyrophoric materials are prohibited in most cases. You saw the same ban in Lesson 4.6."},
+      {"type": "h", "text": "Work an example"},
+      {"type": "p", "era": "all", "pages": [88], "text": "A new student wants to stay late and move a pyrophoric liquid into a smaller bottle. The student has never done this before. The answer is no, for two reasons. A person without experience needs close, direct supervision. And nobody works alone during a transfer."},
+      {"type": "callout", "kind": "key", "era": "all", "pages": [88], "text": "Experience or close supervision, never alone, and no air."}
+    ]
+  },
+  {
+    "id": "B.1", "title": "Reading a Safety Data Sheet", "tagline": "Sixteen sections, and what each one is good for.", "pages": [90, 91, 92, 93, 96], "era": "all", "video": "",
+    "blocks": [
+      {"type": "p", "era": "all", "pages": [90, 91], "text": "Lesson 3.4 explained when to reach for an SDS. This lesson opens the sample in Appendix B. It's for a cleaning solution that is **90 to 99% water**. The signal word on it is still **\"Danger\"**."},
+      {"type": "h", "text": "The sixteen sections"},
+      {"type": "table", "table": "sds"},
+      {"type": "h", "text": "Start with Section 2"},
+      {"type": "p", "era": "all", "pages": [91], "text": "It's the summary. The **signal word** comes first. The **hazard statements** say what can happen: this product is harmful if swallowed, causes severe skin burns and eye damage, and may cause an allergic skin reaction."},
+      {"type": "p", "era": "all", "pages": [91], "text": "The **precautionary statements** say what to do about it. They are in four parts: prevention, response, storage and disposal."},
+      {"type": "h", "text": "Section 4 is for the first minutes"},
+      {"type": "diagram", "kind": "defs", "era": "all", "pages": [91], "title": "First aid on the sample sheet", "data": {"items": [{"term": "Swallowed", "text": "Rinse the mouth. Do not induce vomiting"}, {"term": "On the skin", "text": "Take off contaminated clothing immediately. Rinse the skin with water or a shower"}, {"term": "In the eyes", "text": "Rinse with water for several minutes. Remove contact lenses if it's easy, and keep rinsing"}, {"term": "Inhaled", "text": "Move the person to fresh air and keep them at rest"}]}},
+      {"type": "p", "era": "all", "pages": [91], "text": "All four end the same way: call a **poison center or doctor immediately**."},
+      {"type": "h", "text": "Things you wouldn't guess"},
+      {"type": "diagram", "kind": "path", "era": "all", "pages": [92, 93], "title": "Four surprises on the sample sheet", "data": {"steps": [{"q": "Section 5, fire", "a": "The fire hazard is negligible, but high-pressure water streams must not be used."}, {"q": "Section 6, spills", "a": "The spilled product is slippery. Keep it out of drains and sewers."}, {"q": "Section 7, storage", "a": "Do not store it below 40°F."}, {"q": "Section 8, protection", "a": "Natural rubber (latex) gloves are not recommended."}], "plain": true}},
+      {"type": "p", "era": "all", "pages": [96], "text": "Section 16 of the sample gives the **NFPA ratings**: health 1, fire 0 and reactivity 0. That's useful when a container has no diamond on it."},
+      {"type": "h", "text": "Work an example"},
+      {"type": "p", "era": "all", "pages": [92, 93], "text": "A bottle of this cleaner breaks beside a shelf of acids. Where do you look? **Section 6** tells you how to contain the spill, and it sends you to **Section 8** for protective equipment. **Section 7** lists what it must not touch, and strong acids are on that list."},
+      {"type": "callout", "kind": "key", "era": "all", "pages": [91, 92, 93], "text": "2 for hazards, 4 for first aid, 5 for fire, 6 for spills, 7 for storage, 8 for protection."}
+    ]
+  },
+  {
+    "id": "C.1", "title": "Limits for schools through twelfth grade", "tagline": "Small amounts, in vented metal cabinets.", "pages": [31, 33, 98, 99, 100], "era": "pre", "video": "",
+    "blocks": [
+      {"type": "p", "era": "pre", "pages": [31, 33, 98], "text": "Appendix C is for **[public high] schools through the twelfth grade**. The booklet sends you there from its tables for pre-existing labs, Tables II-2 and II-4. It sets a maximum for almost 70 materials, one by one."},
+      {"type": "h", "text": "The cabinet"},
+      {"type": "diagram", "kind": "defs", "era": "pre", "pages": [98], "title": "Where the chemicals are kept", "data": {"items": [{"term": "Metal, with vents", "text": "Dangerous chemicals and volatile flammable oils and liquids go in metal cabinets that are vented at the top and the bottom"}, {"term": "A cardholder", "text": "It shows a record of the contents and the maximum amount stored inside"}, {"term": "A caution sign, if it applies", "text": "\"In case of fire do not use water.\""}]}},
+      {"type": "h", "text": "How to read the list"},
+      {"type": "p", "era": "pre", "pages": [98, 99], "text": "Look at the **unit** before you look at the number. Some limits are in pounds, others in gallons. Hydrochloric, sulfuric and nitric acid may each be up to 12 **gallons**. Hydrofluoric acid is limited to 1 **pound**."},
+      {"type": "p", "era": "pre", "pages": [98], "text": "Many of the names are old. The list says carbon bisulphide for carbon disulfide, and sulphuric ether for ethyl ether. Toluol and xylol are toluene and xylene."},
+      {"type": "table", "table": "C"},
+      {"type": "h", "text": "Work an example"},
+      {"type": "p", "era": "pre", "pages": [98, 100], "text": "A high school's cabinet holds 3/4 pound of metallic sodium and 4 gallons of methyl alcohol. The limit for metallic sodium is 1/2 pound, so there is **too much sodium**. The limit for methyl alcohol is 5 gallons, so that's fine."},
+      {"type": "h", "text": "Where it doesn't match page 35"},
+      {"type": "p", "era": "pre", "pages": [35, 98, 99], "text": "Page 35 has its own bans and limits for these schools, which you saw in Lesson 4.6. The two don't always agree. Potassium chlorate is 15 pounds here. Page 35 allows 25 pounds of potassium and sodium chlorate. Picric acid is on this list, although page 35 bans explosives in every lab. The booklet doesn't explain the difference."},
+      {"type": "callout", "kind": "watch", "era": "pre", "pages": [35, 98, 99], "text": "In a real school lab, keep to the stricter rule and ask the Fire Department when the two pages differ."},
+      {"type": "callout", "kind": "key", "era": "pre", "pages": [98], "text": "Vented metal cabinets, a record on the door, and one maximum for each material."}
+    ]
+  },
+  {
+    "id": "F.1", "title": "Your lab's quantity worksheet", "tagline": "One page that shows if you are over a limit.", "pages": [34, 103], "era": "all", "video": "",
+    "blocks": [
+      {"type": "p", "era": "all", "pages": [34, 103], "text": "Appendix F is a blank form. The booklet says that a C-14 holder can use it to keep track of hazardous materials and stay within the code. For each kind of material it has two boxes: **maximum allowance** and **current inventory**."},
+      {"type": "p", "era": "all", "pages": [34, 103], "text": "The first number comes from the booklet's tables. The second comes from counting what's in your lab. If the inventory is higher than the allowance, the lab is over its limit."},
+      {"type": "h", "text": "Choose the right half"},
+      {"type": "diagram", "kind": "compare", "era": "all", "pages": [103], "title": "The form has two parts", "data": {"cols": [{"label": "Pre-existing lab", "items": ["Fill in the lab type and the lab size", "5 kinds of material", "Flammable liquids are one box"]}, {"label": "New Fire Code lab", "items": ["Fill in the lab class, fire rating and lab size", "16 boxes", "Liquids are split by class, and by whether cabinets are counted", "A separate part for the storage room"]}]}},
+      {"type": "h", "text": "Where each number comes from"},
+      {"type": "table", "table": "worksheet"},
+      {"type": "p", "era": "all", "pages": [103], "text": "Watch the units. Liquids are in **gallons**, solids are in **pounds**, and the form counts gases in **SCF**."},
+      {"type": "callout", "kind": "watch", "era": "all", "pages": [34, 102, 103], "text": "Tables E1 and E2 are in cubic feet of **water container capacity**, not SCF. The booklet doesn't say how to convert them for the form. Write the unit that you used beside the number."},
+      {"type": "h", "text": "The storage room"},
+      {"type": "p", "era": "new", "pages": [47, 103], "text": "The storage room limits are already printed on the form: **300 gallons** of chemicals in total, **5 gallons for each square foot**, and **2,500 SCF** of flammable gas."},
+      {"type": "h", "text": "Work an example"},
+      {"type": "p", "era": "pre", "pages": [31, 33], "text": "Your pre-existing lab is Type III. Table II-2 allows 20 gallons of flammable liquids, and Table II-4 allows 6 pounds of flammable solids. You count 14 gallons and 7 pounds. The liquids are within the limit. The solids are **1 pound over**, so some have to go."},
+      {"type": "callout", "kind": "key", "era": "all", "pages": [34, 103], "text": "Allowance from the tables, inventory from the shelves. Compare them line by line."}
+    ]
+  }
+]

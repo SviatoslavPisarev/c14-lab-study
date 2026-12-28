@@ -1,0 +1,292 @@
+{
+ "id": "4.5",
+ "title": "Same size, different gas limit",
+ "era": "all",
+ "duration": 47.155,
+ "scenes": [
+  {
+   "id": "hook",
+   "pages": [
+    102
+   ],
+   "start": 0,
+   "lines": [
+    {
+     "start": 0.12,
+     "end": 3.515,
+     "phrases": [
+      {
+       "cap": "Two labs, the same size.",
+       "say": "Two labs, the same size.",
+       "start": 0.12,
+       "end": 1.9752083333333332
+      },
+      {
+       "cap": "This one may hold far more gas.",
+       "say": "This one may hold far more gas.",
+       "start": 1.9752083333333332,
+       "end": 3.515
+      }
+     ]
+    }
+   ],
+   "end": 3.667
+  },
+  {
+   "id": "start",
+   "pages": [
+    33,
+    34
+   ],
+   "start": 3.667,
+   "lines": [
+    {
+     "start": 3.895,
+     "end": 10.825,
+     "phrases": [
+      {
+       "cap": "Up to 500 square feet,",
+       "say": "Up to five hundred square feet,",
+       "start": 3.895,
+       "end": 5.850833333333333
+      },
+      {
+       "cap": "a pre-existing lab may have",
+       "say": "a pre-existing lab may have",
+       "start": 5.850833333333333,
+       "end": 7.425
+      },
+      {
+       "cap": "9.24 cubic feet of flammable gas.",
+       "say": "nine point two four cubic feet of flammable gas.",
+       "start": 7.425,
+       "end": 10.825
+      }
+     ]
+    },
+    {
+     "start": 11.024999999999999,
+     "end": 12.895,
+     "phrases": [
+      {
+       "cap": "A new research lab?",
+       "say": "A new research lab?",
+       "start": 11.024999999999999,
+       "end": 12.346333333333332
+      },
+      {
+       "cap": "12.",
+       "say": "Twelve.",
+       "start": 12.346333333333332,
+       "end": 12.895
+      }
+     ]
+    }
+   ],
+   "end": 13.047
+  },
+  {
+   "id": "growth",
+   "pages": [
+    33,
+    34,
+    102
+   ],
+   "start": 13.047,
+   "lines": [
+    {
+     "start": 13.275,
+     "end": 18.425,
+     "phrases": [
+      {
+       "cap": "Every extra 100 square feet adds more.",
+       "say": "Every extra hundred square feet adds more.",
+       "start": 13.275,
+       "end": 16.047083333333333
+      },
+      {
+       "cap": "1.54, or 2.4.",
+       "say": "One point five four, or two point four.",
+       "start": 16.047083333333333,
+       "end": 18.425
+      }
+     ]
+    },
+    {
+     "start": 18.625,
+     "end": 23.455,
+     "phrases": [
+      {
+       "cap": "But at 900 square feet,",
+       "say": "But at nine hundred square feet,",
+       "start": 18.625,
+       "end": 20.3575
+      },
+      {
+       "cap": "the pre-existing lab stops.",
+       "say": "the pre-existing lab stops.",
+       "start": 20.3575,
+       "end": 22.3375
+      },
+      {
+       "cap": "15.4.",
+       "say": "Fifteen point four.",
+       "start": 22.3375,
+       "end": 23.455
+      }
+     ]
+    },
+    {
+     "start": 23.654999999999998,
+     "end": 27.089999999999996,
+     "phrases": [
+      {
+       "cap": "The new lab keeps climbing.",
+       "say": "The new lab keeps climbing.",
+       "start": 23.654999999999998,
+       "end": 25.300375
+      },
+      {
+       "cap": "Its table lists no maximum.",
+       "say": "Its table lists no maximum.",
+       "start": 25.300375,
+       "end": 27.089999999999996
+      }
+     ]
+    }
+   ],
+   "end": 27.241999999999994
+  },
+  {
+   "id": "teaching",
+   "pages": [
+    33,
+    34
+   ],
+   "start": 27.241999999999994,
+   "lines": [
+    {
+     "start": 27.469999999999995,
+     "end": 32.644999999999996,
+     "phrases": [
+      {
+       "cap": "New teaching labs are different.",
+       "say": "New teaching labs are different.",
+       "start": 27.469999999999995,
+       "end": 29.497499999999995
+      },
+      {
+       "cap": "6 cubic feet of flammable gas,",
+       "say": "Six cubic feet of flammable gas,",
+       "start": 29.497499999999995,
+       "end": 31.627499999999994
+      },
+      {
+       "cap": "whatever the size.",
+       "say": "whatever the size.",
+       "start": 31.627499999999994,
+       "end": 32.644999999999996
+      }
+     ]
+    },
+    {
+     "start": 32.845,
+     "end": 36.985,
+     "phrases": [
+      {
+       "cap": "And no more than 10 lecture bottles.",
+       "say": "And no more than ten lecture bottles.",
+       "start": 32.845,
+       "end": 35.06858333333333
+      },
+      {
+       "cap": "Other new labs may have 25.",
+       "say": "Other new labs may have twenty-five.",
+       "start": 35.06858333333333,
+       "end": 36.985
+      }
+     ]
+    }
+   ],
+   "end": 37.137
+  },
+  {
+   "id": "volume",
+   "pages": [
+    33,
+    34,
+    76
+   ],
+   "start": 37.137,
+   "lines": [
+    {
+     "start": 37.365,
+     "end": 40.295,
+     "phrases": [
+      {
+       "cap": "These cubic feet measure",
+       "say": "These cubic feet measure",
+       "start": 37.365,
+       "end": 38.725
+      },
+      {
+       "cap": "the space inside the cylinder.",
+       "say": "the space inside the cylinder.",
+       "start": 38.725,
+       "end": 40.295
+      }
+     ]
+    }
+   ],
+   "end": 40.447
+  },
+  {
+   "id": "remember",
+   "pages": [
+    33,
+    34,
+    102
+   ],
+   "start": 40.447,
+   "lines": [
+    {
+     "start": 40.675000000000004,
+     "end": 43.895,
+     "phrases": [
+      {
+       "cap": "Remember:",
+       "say": "Remember:",
+       "start": 40.675000000000004,
+       "end": 41.300000000000004
+      },
+      {
+       "cap": "start at 500,",
+       "say": "start at five hundred,",
+       "start": 41.300000000000004,
+       "end": 42.325
+      },
+      {
+       "cap": "then add for each 100.",
+       "say": "then add for each hundred.",
+       "start": 42.325,
+       "end": 43.895
+      }
+     ]
+    },
+    {
+     "start": 44.095000000000006,
+     "end": 45.855000000000004,
+     "phrases": [
+      {
+       "cap": "Appendix E has it worked out.",
+       "say": "Appendix E has it worked out.",
+       "start": 44.095000000000006,
+       "end": 45.855000000000004
+      }
+     ]
+    }
+   ],
+   "end": 47.155
+  }
+ ]
+}

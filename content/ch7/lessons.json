@@ -1,0 +1,102 @@
+[
+  {
+    "id": "7.1", "title": "Alarms, sprinklers and standpipes", "tagline": "You don't maintain them. You do have to report them.", "pages": [55, 56], "era": "all", "video": "7.1",
+    "blocks": [
+      {"type": "p", "era": "all", "pages": [55], "text": "A C-14 holder is **not responsible** for supervising the maintenance of fire protection systems. But you walk past them every day, and you may be the first to notice that one is broken. This lesson is about what they do and whom to tell."},
+      {"type": "h", "text": "The impairment coordinator"},
+      {"type": "p", "era": "all", "pages": [55], "text": "The owner, managing agent or tenant must name an **impairment coordinator** for the building. If you become aware that a fire protection system needs repair or service, notify that person. **Find out now who it is in your building.**"},
+      {"type": "diagram", "kind": "path", "era": "all", "pages": [55], "title": "When a system is out of service", "data": {"steps": [{"q": "You", "a": "Notify the impairment coordinator."}, {"q": "The impairment coordinator", "a": "Takes immediate steps to notify the FDNY."}, {"q": "Then makes sure of", "a": "A fire guard detail, notice to people on site, and out of service signs."}], "plain": true}},
+      {"type": "h", "text": "Fire alarm systems"},
+      {"type": "p", "era": "all", "pages": [55], "text": "A fire alarm system does two things. It **warns the people** in the building, with sirens, bells, speakers, horns or flashing lights. And it **signals the Fire Department**, through an approved central station company. It can be automatic, for example with smoke detectors, manual, with a pull station, or both."},
+      {"type": "p", "era": "all", "pages": [56], "text": "The person who inspects a fire alarm system and makes sure that it is maintained holds a different certificate, the **S-95**."},
+      {"type": "h", "text": "Sprinklers"},
+      {"type": "p", "era": "all", "pages": [56], "text": "Many people think that sprinklers put fires out. Their purpose is to **control or suppress** the fire. They limit its heat, so the building doesn't collapse, and they wet nearby materials, so the fire doesn't spread. The fire is only out when the fuel is used up or firefighters finish the job."},
+      {"type": "h", "text": "Standpipes"},
+      {"type": "p", "era": "all", "pages": [56], "text": "A standpipe is like a **fire hydrant inside the building**. It gives quick access to water on every floor where it has a connection. You find standpipes mostly in tall, large or highly specialized buildings. They can be combined with sprinklers."},
+      {"type": "diagram", "kind": "compare", "era": "all", "pages": [56], "title": "Two kinds of standpipe", "data": {"cols": [{"label": "Dry", "items": ["Pipes are empty until they are needed", "Firefighters bring the water when they use it"]}, {"label": "Wet", "items": ["Pipes are always filled with water", "Also described as \"charged\""]}]}},
+      {"type": "h", "text": "Water isn't always your friend"},
+      {"type": "p", "era": "all", "pages": [56], "text": "**Water reactive substances** can be a special risk where there are sprinklers or standpipes. If your lab has sodium or another water reactive material, protect it so that water from a fire upstairs or a leaking pipe can't reach it."},
+      {"type": "h", "text": "Work an example"},
+      {"type": "p", "era": "all", "pages": [55], "text": "You see a sprinkler pipe with a closed valve and a tag that says \"repair\". Nobody in the lab knows about it. You don't have to fix it, and you shouldn't try. Call the impairment coordinator. If the sprinklers are off, the building needs a fire guard until they are back on."},
+      {"type": "callout", "kind": "exam", "era": "all", "pages": [55], "text": "\"The C-14 holder must maintain the sprinkler system\" is a wrong answer. \"Notify the impairment coordinator\" is the right one."},
+      {"type": "p", "era": "all", "pages": [55], "text": "Fire alarm systems are required in many buildings. The new Fire Code expanded the list, which includes hospitals and universities. That is why most C-14 holders work in a building that has one."},
+      {"type": "p", "era": "all", "pages": [56], "text": "Dry or wet, the standpipe is for hoses and firefighters. If you see something stored in front of a connection, treat it like a blocked exit and have it moved."},
+      {"type": "callout", "kind": "key", "era": "all", "pages": [55, 56], "text": "You notice and report. Sprinklers control a fire, and firefighters put it out."}
+    ]
+  },
+  {
+    "id": "7.2", "title": "Fire classes and extinguishers", "tagline": "Five letters. The wrong choice can make it worse.", "pages": [56, 57, 58], "era": "all", "video": "7.2",
+    "blocks": [
+      {"type": "p", "era": "all", "pages": [56, 57], "text": "An extinguisher that is perfect for a burning box can spread a solvent fire or shock you at a power supply. So the first question is always: **what is burning?**"},
+      {"type": "table", "table": "fire-classes"},
+      {"type": "h", "text": "Why the match matters"},
+      {"type": "list", "era": "all", "pages": [57], "items": ["**Class A:** water cools the fuel and quenches the flame.", "**Class B:** the flame has to be **smothered**. Use CO₂, dry chemical or foam. Don't use a water type.", "**Class C:** the danger is electricity. Never use **water or foam** while the equipment is on. Once the power is off, treat it as a Class A or B fire.", "**Class D:** burning metal can react with water, foam or CO₂ and make flammable gas that explodes. Use only an extinguisher made for Class D.", "**Class K:** burning cooking oil needs one that is listed and labeled for Class K."]},
+      {"type": "h", "text": "In a lab"},
+      {"type": "p", "era": "all", "pages": [56, 57], "text": "Labs and storage areas generally have **dry chemical** extinguishers. Every lab needs a rating of at least **20-B**. The Fire Commissioner may require another type for unusual chemicals."},
+      {"type": "h", "text": "Two warnings for chemists"},
+      {"type": "p", "era": "all", "pages": [57], "text": "**Oxidizers and organic peroxides:** CO₂ and dry chemical are likely to be **ineffective**. They work by keeping oxygen from the fire, and these materials bring their own."},
+      {"type": "p", "era": "all", "pages": [58], "text": "**Chlorine-based oxidizers:** never use an **ammonium-based dry chemical**. The reaction may produce an **explosive compound**, NCl₃."},
+      {"type": "h", "text": "Read the symbols"},
+      {"type": "p", "era": "all", "pages": [58], "text": "Extinguishers are marked with letters or pictures. The letters come in shapes: a green triangle for A, a red square for B, a blue circle for C and a yellow star for D. If a picture has a shaded background and a **slash through it, do not use** the extinguisher on that type of fire."},
+      {"type": "callout", "kind": "exam", "era": "all", "pages": [57], "text": "\"Foam\" is right for Class B and wrong for Class C and Class D. Watch the letter in the question."},
+      {"type": "h", "text": "Choose in three steps"},
+      {"type": "diagram", "kind": "path", "era": "all", "pages": [56, 57, 58], "title": "Which extinguisher?", "data": {"steps": [{"q": "What is burning?", "a": "Find the class, A to K."}, {"q": "Is anything special involved?", "a": "Live power, a metal, an oxidizer or a chlorine-based oxidizer changes the answer."}, {"q": "Does the label allow it?", "a": "Look for the letter, and for a slash."}], "plain": true}},
+      {"type": "h", "text": "Work an example"},
+      {"type": "p", "era": "all", "pages": [57], "text": "A hot plate shorts out and lights a small puddle of ethanol. Two things are wrong at once: live electricity and a flammable liquid. Water and foam are out while the power is on. CO₂ and dry chemical fit both classes. If you can safely cut the power, do that first. Then it's a Class B fire."},
+      {"type": "p", "era": "all", "pages": [56, 57], "text": "This is why labs usually have dry chemical extinguishers. Many are marked BC or ABC, so one unit covers the most likely fires. None of these cover Class D. If your lab uses sodium, lithium or magnesium, it needs a separate Class D extinguisher close to the work."},
+      {"type": "p", "era": "all", "pages": [57], "text": "Pyrophoric materials follow the same rule as metals: no water, no foam and no CO₂."},
+      {"type": "callout", "kind": "key", "era": "all", "pages": [57], "text": "A is ordinary, B is liquid, C is electrical, D is metal, K is kitchen. Never water on B, C or D."}
+    ]
+  },
+  {
+    "id": "7.3", "title": "Placing, using and checking extinguishers", "tagline": "Where it hangs, how it works and who looks at it.", "pages": [56, 57, 59, 60, 61], "era": "all", "video": "7.3",
+    "blocks": [
+      {"type": "p", "era": "all", "pages": [56], "text": "Extinguishers are for **small** fires. They keep a small fire from becoming a catastrophe, but they are not meant for large or spreading ones. If the fire is bigger than that, leave."},
+      {"type": "h", "text": "Where it goes"},
+      {"type": "diagram", "kind": "facts", "era": "all", "pages": [56, 57], "title": "Mounting and distance", "data": {"items": [{"big": "5 ft", "text": "the highest the top may be above the floor"}, {"big": "4 in.", "text": "the least space between the bottom and the floor"}, {"big": "50 ft", "text": "the farthest you should have to walk to one"}]}},
+      {"type": "p", "era": "all", "pages": [56], "text": "Every lab and every storage area needs one. It must be easy to see and easy to reach, so no coats and no boxes in front of it."},
+      {"type": "h", "text": "How to use it"},
+      {"type": "diagram", "kind": "path", "era": "all", "pages": [59], "title": "The instructions on the label", "data": {"steps": [{"q": "1. Hold it upright", "a": "Pull the ring pin."}, {"q": "2. Start back 20 feet", "a": "Aim at the base of the fire."}, {"q": "3. Squeeze the lever", "a": "Sweep side to side."}], "plain": true}},
+      {"type": "p", "era": "all", "pages": [56], "text": "Aim at the **base**, where the fuel is. Spraying the top of the flames wastes the extinguisher."},
+      {"type": "h", "text": "Two kinds of inspection"},
+      {"type": "diagram", "kind": "compare", "era": "all", "pages": [60, 61], "title": "Monthly and annual", "data": {"cols": [{"label": "Every month: quick check", "items": ["By a person the building owner chooses", "It may or may not be the C-14 holder", "Date and name or initials go on the back of the tag, or in an approved electronic record"]}, {"label": "Every year: full check", "items": ["By a W-96 certificate holder from an FDNY-approved company", "The tag is replaced with a new one"]}]}},
+      {"type": "p", "era": "all", "pages": [60, 61], "text": "The quick check asks four questions. Is it fully **charged**? Is it in its **place**? Has anybody **used or tampered** with it? Is there any **damage** that would stop it from working?"},
+      {"type": "h", "text": "The tag"},
+      {"type": "p", "era": "all", "pages": [59], "text": "Every installed extinguisher needs an FDNY standard **PFE tag** (portable fire extinguisher). An extinguisher without a proper tag can bring a violation. The booklet gives two ways to check if a tag is real:"},
+      {"type": "list", "era": "all", "pages": [59], "items": ["**Hologram:** a real strip is **3 inches long and 1/4 inch wide**, and it changes color as you move it in the light.", "**QR code:** it should open the FDNY's current list of approved extinguisher companies."]},
+      {"type": "p", "era": "all", "pages": [59], "text": "If you can't verify the tag, tell your supervisor. If you suspect that it's counterfeit, contact the FDNY immediately. The booklet lists an email address for this."},
+      {"type": "callout", "kind": "note", "era": "all", "pages": [59, 60], "text": "Tag colors and years change every few years for security, so the tag in your building may look different from the one in the booklet."},
+      {"type": "h", "text": "Work an example"},
+      {"type": "p", "era": "all", "pages": [56, 57, 60], "text": "You walk through a lab with a tape measure. The extinguisher by the door hangs with its top at 5 feet 6 inches. A stool stands in front of it. The last date on the back of the tag is ten weeks ago. That is three problems: it's too high, it isn't readily accessible, and at least one monthly check was missed."},
+      {"type": "p", "era": "all", "pages": [56], "text": "The C-14 holder must know which extinguishers are in the lab, how to use them, and which one fits which fire. Learn that on a quiet day. Reading the label for the first time with a fire in front of you takes too long."},
+      {"type": "p", "era": "all", "pages": [59], "text": "Start from **20 feet back**, and move only as far as you need to."},
+      {"type": "callout", "kind": "key", "era": "all", "pages": [56, 57, 60, 61], "text": "Top at 5 feet or lower, no more than 50 feet away, checked monthly and serviced yearly."}
+    ]
+  },
+  {
+    "id": "7.4", "title": "Lithium-ion batteries", "tagline": "They can explode, spread and catch fire again days later.", "pages": [61, 62, 63, 64], "era": "all", "video": "7.4",
+    "blocks": [
+      {"type": "p", "era": "all", "pages": [61], "text": "Lithium-ion batteries are in e-bikes, scooters, laptops, tablets and phones. Their fires have caused deaths and serious injuries around the city, which is why the booklet gives them their own section."},
+      {"type": "h", "text": "Stop when you see a warning sign"},
+      {"type": "p", "era": "all", "pages": [61], "text": "**Stop using or charging the battery and call 911** if you notice any of these:"},
+      {"type": "diagram", "kind": "chips", "era": "all", "pages": [61], "title": "Warning signs", "data": {"items": ["Fire or smoke", "Overheating", "Change in color or shape", "Odd noises", "Leaking", "Strange smell"]}},
+      {"type": "h", "text": "Charging"},
+      {"type": "diagram", "kind": "compare", "era": "all", "pages": [62], "title": "Always and never", "data": {"cols": [{"label": "Always", "mark": "yes", "items": ["Buy devices certified by a recognized testing laboratory", "Plug directly into a wall outlet", "Keep batteries at room temperature", "Keep the exit path clear"]}, {"label": "Never", "mark": "no", "items": ["Use aftermarket batteries or chargers", "Use a power strip", "Charge overnight or unattended", "Charge under a pillow, on a bed or near a couch", "Block the way out with an e-bike"]}]}},
+      {"type": "p", "era": "all", "pages": [62], "text": "Batteries don't have to be fully charged. A **partial charge** is the most suitable. Use only a charger that is compatible with the battery, because the wrong pair may not stop at 100%."},
+      {"type": "h", "text": "Many batteries in one place"},
+      {"type": "diagram", "kind": "facts", "era": "all", "pages": [62], "title": "Charging personal mobility devices", "data": {"items": [{"big": "More than 5", "text": "need a dedicated room with ventilation and a self-closing door"}, {"big": "2 ft", "text": "between charging batteries at 20 kWh in total"}, {"big": "3 ft", "text": "between charging batteries up to 50 kWh in total"}]}},
+      {"type": "h", "text": "If one catches fire"},
+      {"type": "p", "era": "all", "pages": [62, 63], "text": "**Leave, close the door, and call 911** once you are in a safe place. Don't fight it. The booklet says in large red letters that **fire extinguishers do not work** on lithium-ion battery fires. Water may not stop it either."},
+      {"type": "p", "era": "all", "pages": [63, 64], "text": "The cells can explode and spread the fire to other batteries. **Reignition is common**. A battery can catch fire again minutes, hours or even **days** after the flames are out, because it keeps making heat inside."},
+      {"type": "h", "text": "Throwing it away"},
+      {"type": "p", "era": "all", "pages": [62], "text": "It is **illegal** to put these batteries in the trash or the recycling bin. Bring them to an NYC Battery Recycling Center."},
+      {"type": "callout", "kind": "exam", "era": "all", "pages": [57, 63], "text": "Lithium **metal** is a Class D fire. A lithium-**ion** battery fire is not something you fight with any extinguisher. Read the question for the word \"ion\"."},
+      {"type": "h", "text": "Why they behave this way"},
+      {"type": "p", "era": "all", "pages": [64], "text": "A damaged or overcharged battery can go into an **uncontrolled, self-heating state**. It makes its own heat and gas, so taking away air or adding a little water doesn't stop it. That explains almost every rule here. Certified equipment prevents overcharging. A clear exit lets you get out. Distance between batteries keeps one failure from becoming ten."},
+      {"type": "h", "text": "Work an example"},
+      {"type": "p", "era": "all", "pages": [61, 62], "text": "A student charges an e-bike in the corridor outside the lab, with an extension power strip and a charger bought online. You notice that the battery case looks swollen. Count the problems: the exit path is blocked, a power strip is used, the charger isn't the original one, and the shape has changed. The last one means that charging must stop immediately and you must call 911."},
+      {"type": "p", "era": "all", "pages": [62], "text": "Keep all lithium-ion devices, including laptops, away from flammable materials and heat. In a lab, that means not on the solvent bench."},
+      {"type": "callout", "kind": "key", "era": "all", "pages": [62, 63], "text": "See a warning sign, stop. See a fire, leave, close the door and call 911."}
+    ]
+  }
+]

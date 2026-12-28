@@ -1,0 +1,335 @@
+{
+ "id": "4.1",
+ "title": "Same rules, half the gallons",
+ "era": "pre",
+ "duration": 46.830000000000005,
+ "scenes": [
+  {
+   "id": "hook",
+   "pages": [
+    31
+   ],
+   "start": 0,
+   "lines": [
+    {
+     "start": 0.12,
+     "end": 3.92,
+     "phrases": [
+      {
+       "cap": "This lab can hold 30 gallons.",
+       "say": "This lab can hold thirty gallons.",
+       "start": 0.12,
+       "end": 2.248625
+      },
+      {
+       "cap": "The one next door, only 15.",
+       "say": "The one next door, only fifteen.",
+       "start": 2.248625,
+       "end": 3.92
+      }
+     ]
+    }
+   ],
+   "end": 4.072
+  },
+  {
+   "id": "why",
+   "pages": [
+    9,
+    19
+   ],
+   "start": 4.072,
+   "lines": [
+    {
+     "start": 4.3,
+     "end": 8.99,
+     "phrases": [
+      {
+       "cap": "Both are pre-existing labs,",
+       "say": "Both are pre-existing labs,",
+       "start": 4.3,
+       "end": 6.300625
+      },
+      {
+       "cap": "approved before July 1, 2008.",
+       "say": "approved before July first, two thousand eight.",
+       "start": 6.300625,
+       "end": 8.99
+      }
+     ]
+    },
+    {
+     "start": 9.19,
+     "end": 12.625,
+     "phrases": [
+      {
+       "cap": "Two things set them apart:",
+       "say": "Two things set them apart:",
+       "start": 9.19,
+       "end": 10.818041666666666
+      },
+      {
+       "cap": "the fire rating,",
+       "say": "the fire rating,",
+       "start": 10.818041666666666,
+       "end": 11.71
+      },
+      {
+       "cap": "and the sprinklers.",
+       "say": "and the sprinklers.",
+       "start": 11.71,
+       "end": 12.625
+      }
+     ]
+    }
+   ],
+   "end": 12.777000000000001
+  },
+  {
+   "id": "grid",
+   "pages": [
+    19
+   ],
+   "start": 12.777000000000001,
+   "lines": [
+    {
+     "start": 13.005,
+     "end": 15.675,
+     "phrases": [
+      {
+       "cap": "Sprinklers and a 2-hour rating?",
+       "say": "Sprinklers and a two-hour rating?",
+       "start": 13.005,
+       "end": 15.033291666666667
+      },
+      {
+       "cap": "Type I.",
+       "say": "Type one.",
+       "start": 15.033291666666667,
+       "end": 15.675
+      }
+     ]
+    },
+    {
+     "start": 15.875,
+     "end": 18.02,
+     "phrases": [
+      {
+       "cap": "Sprinklers and 1 hour?",
+       "say": "Sprinklers and one hour?",
+       "start": 15.875,
+       "end": 17.337625
+      },
+      {
+       "cap": "Type II.",
+       "say": "Type two.",
+       "start": 17.337625,
+       "end": 18.02
+      }
+     ]
+    },
+    {
+     "start": 18.22,
+     "end": 20.535,
+     "phrases": [
+      {
+       "cap": "No sprinklers, 2 hours?",
+       "say": "No sprinklers, two hours?",
+       "start": 18.22,
+       "end": 19.855958333333334
+      },
+      {
+       "cap": "Type III.",
+       "say": "Type three.",
+       "start": 19.855958333333334,
+       "end": 20.535
+      }
+     ]
+    },
+    {
+     "start": 20.735,
+     "end": 22.97,
+     "phrases": [
+      {
+       "cap": "No sprinklers, 1 hour?",
+       "say": "No sprinklers, one hour?",
+       "start": 20.735,
+       "end": 22.283625
+      },
+      {
+       "cap": "Type IV.",
+       "say": "Type four.",
+       "start": 22.283625,
+       "end": 22.97
+      }
+     ]
+    }
+   ],
+   "end": 23.121999999999996
+  },
+  {
+   "id": "bars",
+   "pages": [
+    31
+   ],
+   "start": 23.121999999999996,
+   "lines": [
+    {
+     "start": 23.349999999999998,
+     "end": 27.349999999999998,
+     "phrases": [
+      {
+       "cap": "Now the flammable liquid limit.",
+       "say": "Now the flammable liquid limit.",
+       "start": 23.349999999999998,
+       "end": 25.41833333333333
+      },
+      {
+       "cap": "It drops 5 gallons at each step.",
+       "say": "It drops five gallons at each step.",
+       "start": 25.41833333333333,
+       "end": 27.349999999999998
+      }
+     ]
+    },
+    {
+     "start": 27.549999999999997,
+     "end": 30.275,
+     "phrases": [
+      {
+       "cap": "Type I, 30.",
+       "say": "Type one, thirty.",
+       "start": 27.549999999999997,
+       "end": 28.901666666666664
+      },
+      {
+       "cap": "Type II, 25.",
+       "say": "Type two, twenty-five.",
+       "start": 28.901666666666664,
+       "end": 30.275
+      }
+     ]
+    },
+    {
+     "start": 30.474999999999998,
+     "end": 32.86,
+     "phrases": [
+      {
+       "cap": "Type III, 20.",
+       "say": "Type three, twenty.",
+       "start": 30.474999999999998,
+       "end": 31.73475
+      },
+      {
+       "cap": "Type IV, 15.",
+       "say": "Type four, fifteen.",
+       "start": 31.73475,
+       "end": 32.86
+      }
+     ]
+    }
+   ],
+   "end": 33.012
+  },
+  {
+   "id": "example",
+   "pages": [
+    19,
+    31
+   ],
+   "start": 33.012,
+   "lines": [
+    {
+     "start": 33.24,
+     "end": 35.795,
+     "phrases": [
+      {
+       "cap": "Try one.",
+       "say": "Try one.",
+       "start": 33.24,
+       "end": 34.1115
+      },
+      {
+       "cap": "2-hour rating, no sprinklers.",
+       "say": "Two-hour rating, no sprinklers.",
+       "start": 34.1115,
+       "end": 35.795
+      }
+     ]
+    },
+    {
+     "start": 35.995000000000005,
+     "end": 40.675000000000004,
+     "phrases": [
+      {
+       "cap": "That's Type III,",
+       "say": "That's Type three,",
+       "start": 35.995000000000005,
+       "end": 37.14570833333334
+      },
+      {
+       "cap": "so 20 gallons for the lab unit,",
+       "say": "so twenty gallons for the lab unit,",
+       "start": 37.14570833333334,
+       "end": 39.13283333333334
+      },
+      {
+       "cap": "not counting storage rooms.",
+       "say": "not counting storage rooms.",
+       "start": 39.13283333333334,
+       "end": 40.675000000000004
+      }
+     ]
+    }
+   ],
+   "end": 40.827000000000005
+  },
+  {
+   "id": "remember",
+   "pages": [
+    19,
+    31
+   ],
+   "start": 40.827000000000005,
+   "lines": [
+    {
+     "start": 41.05500000000001,
+     "end": 43.22500000000001,
+     "phrases": [
+      {
+       "cap": "Remember:",
+       "say": "Remember:",
+       "start": 41.05500000000001,
+       "end": 41.73500000000001
+      },
+      {
+       "cap": "more protection, more gallons.",
+       "say": "more protection, more gallons.",
+       "start": 41.73500000000001,
+       "end": 43.22500000000001
+      }
+     ]
+    },
+    {
+     "start": 43.42500000000001,
+     "end": 45.53000000000001,
+     "phrases": [
+      {
+       "cap": "30, 25,",
+       "say": "Thirty, twenty-five,",
+       "start": 43.42500000000001,
+       "end": 44.495
+      },
+      {
+       "cap": "20, 15.",
+       "say": "twenty, fifteen.",
+       "start": 44.495,
+       "end": 45.53000000000001
+      }
+     ]
+    }
+   ],
+   "end": 46.830000000000005
+  }
+ ]
+}

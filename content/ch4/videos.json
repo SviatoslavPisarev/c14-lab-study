@@ -1,0 +1,141 @@
+[
+  {
+    "id": "4.1", "title": "Same rules, half the gallons", "era": "pre", "pages": [9, 19, 31],
+    "scenes": [
+      { "id": "hook", "pages": [31], "lines": [
+        { "say": "This lab can hold thirty gallons.|The one next door, only fifteen.", "cap": "This lab can hold 30 gallons.|The one next door, only 15." } ] },
+      { "id": "why", "pages": [9, 19], "lines": [
+        { "say": "Both are pre-existing labs,|approved before July first, two thousand eight.", "cap": "Both are pre-existing labs,|approved before July 1, 2008." },
+        { "say": "Two things set them apart:|the fire rating,|and the sprinklers.", "cap": "Two things set them apart:|the fire rating,|and the sprinklers." } ] },
+      { "id": "grid", "pages": [19], "lines": [
+        { "say": "Sprinklers and a two-hour rating?|Type one.", "cap": "Sprinklers and a 2-hour rating?|Type I." },
+        { "say": "Sprinklers and one hour?|Type two.", "cap": "Sprinklers and 1 hour?|Type II." },
+        { "say": "No sprinklers, two hours?|Type three.", "cap": "No sprinklers, 2 hours?|Type III." },
+        { "say": "No sprinklers, one hour?|Type four.", "cap": "No sprinklers, 1 hour?|Type IV." } ] },
+      { "id": "bars", "pages": [31], "lines": [
+        { "say": "Now the flammable liquid limit.|It drops five gallons at each step.", "cap": "Now the flammable liquid limit.|It drops 5 gallons at each step." },
+        { "say": "Type one, thirty.|Type two, twenty-five.", "cap": "Type I, 30.|Type II, 25." },
+        { "say": "Type three, twenty.|Type four, fifteen.", "cap": "Type III, 20.|Type IV, 15." } ] },
+      { "id": "example", "pages": [19, 31], "lines": [
+        { "say": "Try one.|Two-hour rating, no sprinklers.", "cap": "Try one.|2-hour rating, no sprinklers." },
+        { "say": "That's Type three,|so twenty gallons for the lab unit,|not counting storage rooms.", "cap": "That's Type III,|so 20 gallons for the lab unit,|not counting storage rooms." } ] },
+      { "id": "remember", "pages": [19, 31], "lines": [
+        { "say": "Remember:|more protection, more gallons.", "cap": "Remember:|more protection, more gallons." },
+        { "say": "Thirty, twenty-five,|twenty, fifteen.", "cap": "30, 25,|20, 15." } ] }
+    ]
+  },
+  {
+    "id": "4.2", "title": "Class B or Class D?", "era": "new", "pages": [19, 32],
+    "scenes": [
+      { "id": "hook", "pages": [19], "lines": [
+        { "say": "This lab stops at thirty gallons.|This one can reach two hundred.", "cap": "This lab stops at 30 gallons.|This one can reach 200." } ] },
+      { "id": "twist", "pages": [19], "lines": [
+        { "say": "Here's the twist.|The small one is allowed ten times the density.", "cap": "Here's the twist.|The small one is allowed 10 times the density." },
+        { "say": "Under the new Fire Code,|labs are Class B or Class D.|Both need sprinklers.", "cap": "Under the new Fire Code,|labs are Class B or Class D.|Both need sprinklers." } ] },
+      { "id": "classB", "pages": [19, 32], "lines": [
+        { "say": "Class B is dense.|Up to twenty gallons|for every hundred square feet.", "cap": "Class B is dense.|Up to 20 gallons|for every 100 square feet." },
+        { "say": "But the total stops at twenty-five gallons,|or thirty with a two-hour rating.", "cap": "But the total stops at 25 gallons,|or 30 with a 2-hour rating." } ] },
+      { "id": "classD", "pages": [19, 32], "lines": [
+        { "say": "Class D is spread out.|Only two gallons|for every hundred square feet.", "cap": "Class D is spread out.|Only 2 gallons|for every 100 square feet." },
+        { "say": "But a big lab can reach one hundred fifty,|or two hundred with a two-hour rating.", "cap": "But a big lab can reach 150,|or 200 with a 2-hour rating." },
+        { "say": "Those totals count what's in cabinets|and safety cans.", "cap": "Those totals count what's in cabinets|and safety cans." } ] },
+      { "id": "teaching", "pages": [32], "lines": [
+        { "say": "Teaching labs and health care labs?|Class D only.", "cap": "Teaching labs and health care labs?|Class D only." },
+        { "say": "And they stay at one hundred fifty,|even with a two-hour rating.", "cap": "And they stay at 150,|even with a 2-hour rating." } ] },
+      { "id": "remember", "pages": [19, 32], "lines": [
+        { "say": "Remember:|B is dense, but small.|D is spread out, but large.", "cap": "Remember:|B is dense, but small.|D is spread out, but large." } ] }
+    ]
+  },
+  {
+    "id": "4.3", "title": "Four choices, one number", "era": "new", "pages": [34, 101],
+    "scenes": [
+      { "id": "hook", "pages": [34], "lines": [
+        { "say": "Don't memorize this table.|Learn how to use it.", "cap": "Don't memorize this table.|Learn how to use it." } ] },
+      { "id": "steps", "pages": [101], "lines": [
+        { "say": "Appendix D takes four choices.", "cap": "Appendix D takes four choices." },
+        { "say": "One, the class.|Class D is Table D one.|Class B is Table D two.", "cap": "One, the class.|Class D is Table D1.|Class B is Table D2." },
+        { "say": "Two, the side.|Cabinets excluded, or included.", "cap": "Two, the side.|Cabinets excluded, or included." },
+        { "say": "Three, the column.|For Class D: teaching lab or not,|then the fire rating.", "cap": "Three, the column.|For Class D: teaching lab or not,|then the fire rating." },
+        { "say": "Four, the lab size.", "cap": "Four, the lab size." } ] },
+      { "id": "example", "pages": [101], "lines": [
+        { "say": "Try one.|A Class D research lab.|Two-hour rating, eight thousand square feet,|cabinets included.", "cap": "Try one.|A Class D research lab.|2-hour rating, 8,000 square feet,|cabinets included." },
+        { "say": "Take the include side,|the two-hour column,|and the eight thousand row.", "cap": "Take the include side,|the 2-hour column,|and the 8,000 row." },
+        { "say": "One hundred sixty gallons.", "cap": "160 gallons." } ] },
+      { "id": "changes", "pages": [101], "lines": [
+        { "say": "Same lab, one-hour rating?|One hundred fifty.", "cap": "Same lab, 1-hour rating?|150." },
+        { "say": "Only what's outside the cabinets?|Eighty.", "cap": "Only what's outside the cabinets?|80." },
+        { "say": "What if it's a teaching lab?|Cabinets included, one hundred fifty.", "cap": "What if it's a teaching lab?|Cabinets included, 150." } ] },
+      { "id": "remember", "pages": [101], "lines": [
+        { "say": "Remember:|table, side, column, row.|Then read the number.", "cap": "Remember:|table, side, column, row.|Then read the number." } ] }
+    ]
+  },
+  {
+    "id": "4.4", "title": "What a second hour buys you", "era": "new", "pages": [33],
+    "scenes": [
+      { "id": "hook", "pages": [33], "lines": [
+        { "say": "Half a pound.|That's all the pyrophoric material|this lab may hold.", "cap": "Half a pound.|That's all the pyrophoric material|this lab may hold." } ] },
+      { "id": "setup", "pages": [33], "lines": [
+        { "say": "It's a new Fire Code lab|with a one-hour rating.", "cap": "It's a new Fire Code lab|with a 1-hour rating." },
+        { "say": "With a two-hour rating,|some limits go up.", "cap": "With a 2-hour rating,|some limits go up." } ] },
+      { "id": "doubles", "pages": [33], "lines": [
+        { "say": "Three of them double.|Pyrophoric: half a pound to one.", "cap": "Three of them double.|Pyrophoric: 0.5 pounds to 1." },
+        { "say": "Water-reactive:|two point five to five.", "cap": "Water-reactive:|2.5 to 5." },
+        { "say": "Unstable reactive:|six to twelve.", "cap": "Unstable reactive:|6 to 12." } ] },
+      { "id": "little", "pages": [33], "lines": [
+        { "say": "Two rise a little.|Flammable solids, ten to fifteen.", "cap": "Two rise a little.|Flammable solids, 10 to 15." },
+        { "say": "Oxidizers and organic peroxides,|forty to fifty.", "cap": "Oxidizers and organic peroxides,|40 to 50." } ] },
+      { "id": "same", "pages": [33], "lines": [
+        { "say": "And three never move.|Highly toxic, five pounds.", "cap": "And three never move.|Highly toxic, 5 pounds." },
+        { "say": "Toxic, two hundred fifty pounds.|Corrosive, two hundred fifty gallons.", "cap": "Toxic, 250 pounds.|Corrosive, 250 gallons." } ] },
+      { "id": "caps", "pages": [33], "lines": [
+        { "say": "Watch the footnotes.|Class three oxidizers, two pounds at most.", "cap": "Watch the footnotes.|Class 3 oxidizers, 2 pounds at most." },
+        { "say": "Class one organic peroxides,|and Class three unstable reactives,|one pound each.", "cap": "Class I organic peroxides,|and Class 3 unstable reactives,|1 pound each." } ] },
+      { "id": "remember", "pages": [33], "lines": [
+        { "say": "Remember:|check the fire rating,|then check the footnotes.", "cap": "Remember:|check the fire rating,|then check the footnotes." } ] }
+    ]
+  },
+  {
+    "id": "4.5", "title": "Same size, different gas limit", "era": "all", "pages": [33, 34, 76, 102],
+    "scenes": [
+      { "id": "hook", "pages": [102], "lines": [
+        { "say": "Two labs, the same size.|This one may hold far more gas.", "cap": "Two labs, the same size.|This one may hold far more gas." } ] },
+      { "id": "start", "pages": [33, 34], "lines": [
+        { "say": "Up to five hundred square feet,|a pre-existing lab may have|nine point two four cubic feet of flammable gas.", "cap": "Up to 500 square feet,|a pre-existing lab may have|9.24 cubic feet of flammable gas." },
+        { "say": "A new research lab?|Twelve.", "cap": "A new research lab?|12." } ] },
+      { "id": "growth", "pages": [33, 34, 102], "lines": [
+        { "say": "Every extra hundred square feet adds more.|One point five four, or two point four.", "cap": "Every extra 100 square feet adds more.|1.54, or 2.4." },
+        { "say": "But at nine hundred square feet,|the pre-existing lab stops.|Fifteen point four.", "cap": "But at 900 square feet,|the pre-existing lab stops.|15.4." },
+        { "say": "The new lab keeps climbing.|Its table lists no maximum.", "cap": "The new lab keeps climbing.|Its table lists no maximum." } ] },
+      { "id": "teaching", "era": "new", "pages": [33, 34], "lines": [
+        { "say": "New teaching labs are different.|Six cubic feet of flammable gas,|whatever the size.", "cap": "New teaching labs are different.|6 cubic feet of flammable gas,|whatever the size." },
+        { "say": "And no more than ten lecture bottles.|Other new labs may have twenty-five.", "cap": "And no more than 10 lecture bottles.|Other new labs may have 25." } ] },
+      { "id": "volume", "pages": [33, 34, 76], "lines": [
+        { "say": "These cubic feet measure|the space inside the cylinder.", "cap": "These cubic feet measure|the space inside the cylinder." } ] },
+      { "id": "remember", "pages": [33, 34, 102], "lines": [
+        { "say": "Remember:|start at five hundred,|then add for each hundred.", "cap": "Remember:|start at 500,|then add for each 100." },
+        { "say": "Appendix E has it worked out.", "cap": "Appendix E has it worked out." } ] }
+    ]
+  },
+  {
+    "id": "4.6", "title": "When the limit is zero", "era": "all", "pages": [33, 35],
+    "scenes": [
+      { "id": "hook", "pages": [35], "lines": [
+        { "say": "For some materials,|the limit is zero.", "cap": "For some materials,|the limit is zero." } ] },
+      { "id": "scope", "pages": [35], "lines": [
+        { "say": "In every non-production lab,|and its chemical storage rooms,|four groups are banned.", "cap": "In every non-production lab,|and its chemical storage rooms,|four groups are banned." } ] },
+      { "id": "list", "pages": [33, 35], "lines": [
+        { "say": "One: explosives.", "cap": "One: explosives." },
+        { "say": "Two: detonable materials.|Certain organic peroxides, pyrophorics,|unstable reactives, and water-reactives.", "cap": "Two: detonable materials.|Certain organic peroxides, pyrophorics,|unstable reactives, and water-reactives." },
+        { "say": "Three: Class four.|That's oxidizers,|and unstable reactives.", "cap": "Three: Class 4.|That's oxidizers,|and unstable reactives." },
+        { "say": "Class three is limited.|Class four is zero.", "cap": "Class 3 is limited.|Class 4 is zero." },
+        { "say": "Four: any flammable gas|below grade.", "cap": "Four: any flammable gas|below grade." } ] },
+      { "id": "flame", "pages": [35], "lines": [
+        { "say": "One action is banned too.|Never use an open flame|to heat or distill|a flammable solid, liquid or gas.", "cap": "One action is banned too.|Never use an open flame|to heat or distill|a flammable solid, liquid or gas." } ] },
+      { "id": "schools", "era": "pre", "pages": [35], "lines": [
+        { "say": "Pre-existing K through twelve schools|have a longer list.|Guncotton and picrates are on it.", "cap": "Pre-existing K-12 schools|have a longer list.|Guncotton and picrates are on it." } ] },
+      { "id": "remember", "pages": [35], "lines": [
+        { "say": "Remember:|explosive, detonable, Class four,|or flammable gas below grade.", "cap": "Remember:|explosive, detonable, Class 4,|or flammable gas below grade." },
+        { "say": "The answer is always zero.", "cap": "The answer is always zero." } ] }
+    ]
+  }
+]

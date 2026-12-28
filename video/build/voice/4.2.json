@@ -1,0 +1,293 @@
+{
+ "id": "4.2",
+ "title": "Class B or Class D?",
+ "era": "new",
+ "duration": 47.400000000000006,
+ "scenes": [
+  {
+   "id": "hook",
+   "pages": [
+    19
+   ],
+   "start": 0,
+   "lines": [
+    {
+     "start": 0.12,
+     "end": 3.74,
+     "phrases": [
+      {
+       "cap": "This lab stops at 30 gallons.",
+       "say": "This lab stops at thirty gallons.",
+       "start": 0.12,
+       "end": 2.3154583333333334
+      },
+      {
+       "cap": "This one can reach 200.",
+       "say": "This one can reach two hundred.",
+       "start": 2.3154583333333334,
+       "end": 3.74
+      }
+     ]
+    }
+   ],
+   "end": 3.8920000000000003
+  },
+  {
+   "id": "twist",
+   "pages": [
+    19
+   ],
+   "start": 3.8920000000000003,
+   "lines": [
+    {
+     "start": 4.12,
+     "end": 7.955,
+     "phrases": [
+      {
+       "cap": "Here's the twist.",
+       "say": "Here's the twist.",
+       "start": 4.12,
+       "end": 5.468041666666666
+      },
+      {
+       "cap": "The small one is allowed 10 times the density.",
+       "say": "The small one is allowed ten times the density.",
+       "start": 5.468041666666666,
+       "end": 7.955
+      }
+     ]
+    },
+    {
+     "start": 8.155,
+     "end": 13.004999999999999,
+     "phrases": [
+      {
+       "cap": "Under the new Fire Code,",
+       "say": "Under the new Fire Code,",
+       "start": 8.155,
+       "end": 9.513041666666666
+      },
+      {
+       "cap": "labs are Class B or Class D.",
+       "say": "labs are Class B or Class D.",
+       "start": 9.513041666666666,
+       "end": 11.75225
+      },
+      {
+       "cap": "Both need sprinklers.",
+       "say": "Both need sprinklers.",
+       "start": 11.75225,
+       "end": 13.004999999999999
+      }
+     ]
+    }
+   ],
+   "end": 13.157
+  },
+  {
+   "id": "classB",
+   "pages": [
+    19,
+    32
+   ],
+   "start": 13.157,
+   "lines": [
+    {
+     "start": 13.385,
+     "end": 17.495,
+     "phrases": [
+      {
+       "cap": "Class B is dense.",
+       "say": "Class B is dense.",
+       "start": 13.385,
+       "end": 14.9975
+      },
+      {
+       "cap": "Up to 20 gallons",
+       "say": "Up to twenty gallons",
+       "start": 14.9975,
+       "end": 16.066125
+      },
+      {
+       "cap": "for every 100 square feet.",
+       "say": "for every hundred square feet.",
+       "start": 16.066125,
+       "end": 17.495
+      }
+     ]
+    },
+    {
+     "start": 17.695,
+     "end": 22.060000000000002,
+     "phrases": [
+      {
+       "cap": "But the total stops at 25 gallons,",
+       "say": "But the total stops at twenty-five gallons,",
+       "start": 17.695,
+       "end": 20.18625
+      },
+      {
+       "cap": "or 30 with a 2-hour rating.",
+       "say": "or thirty with a two-hour rating.",
+       "start": 20.18625,
+       "end": 22.060000000000002
+      }
+     ]
+    }
+   ],
+   "end": 22.212
+  },
+  {
+   "id": "classD",
+   "pages": [
+    19,
+    32
+   ],
+   "start": 22.212,
+   "lines": [
+    {
+     "start": 22.44,
+     "end": 26.545,
+     "phrases": [
+      {
+       "cap": "Class D is spread out.",
+       "say": "Class D is spread out.",
+       "start": 22.44,
+       "end": 24.061625000000003
+      },
+      {
+       "cap": "Only 2 gallons",
+       "say": "Only two gallons",
+       "start": 24.061625000000003,
+       "end": 25.08291666666667
+      },
+      {
+       "cap": "for every 100 square feet.",
+       "say": "for every hundred square feet.",
+       "start": 25.08291666666667,
+       "end": 26.545
+      }
+     ]
+    },
+    {
+     "start": 26.745,
+     "end": 31.3,
+     "phrases": [
+      {
+       "cap": "But a big lab can reach 150,",
+       "say": "But a big lab can reach one hundred fifty,",
+       "start": 26.745,
+       "end": 29.305541666666667
+      },
+      {
+       "cap": "or 200 with a 2-hour rating.",
+       "say": "or two hundred with a two-hour rating.",
+       "start": 29.305541666666667,
+       "end": 31.3
+      }
+     ]
+    },
+    {
+     "start": 31.5,
+     "end": 34.57,
+     "phrases": [
+      {
+       "cap": "Those totals count what's in cabinets",
+       "say": "Those totals count what's in cabinets",
+       "start": 31.5,
+       "end": 33.57
+      },
+      {
+       "cap": "and safety cans.",
+       "say": "and safety cans.",
+       "start": 33.57,
+       "end": 34.57
+      }
+     ]
+    }
+   ],
+   "end": 34.722
+  },
+  {
+   "id": "teaching",
+   "pages": [
+    32
+   ],
+   "start": 34.722,
+   "lines": [
+    {
+     "start": 34.95,
+     "end": 38.105000000000004,
+     "phrases": [
+      {
+       "cap": "Teaching labs and health care labs?",
+       "say": "Teaching labs and health care labs?",
+       "start": 34.95,
+       "end": 36.99454166666667
+      },
+      {
+       "cap": "Class D only.",
+       "say": "Class D only.",
+       "start": 36.99454166666667,
+       "end": 38.105000000000004
+      }
+     ]
+    },
+    {
+     "start": 38.30500000000001,
+     "end": 41.88000000000001,
+     "phrases": [
+      {
+       "cap": "And they stay at 150,",
+       "say": "And they stay at one hundred fifty,",
+       "start": 38.30500000000001,
+       "end": 40.371750000000006
+      },
+      {
+       "cap": "even with a 2-hour rating.",
+       "say": "even with a two-hour rating.",
+       "start": 40.371750000000006,
+       "end": 41.88000000000001
+      }
+     ]
+    }
+   ],
+   "end": 42.03200000000001
+  },
+  {
+   "id": "remember",
+   "pages": [
+    19,
+    32
+   ],
+   "start": 42.03200000000001,
+   "lines": [
+    {
+     "start": 42.26000000000001,
+     "end": 46.10000000000001,
+     "phrases": [
+      {
+       "cap": "Remember:",
+       "say": "Remember:",
+       "start": 42.26000000000001,
+       "end": 42.83000000000001
+      },
+      {
+       "cap": "B is dense, but small.",
+       "say": "B is dense, but small.",
+       "start": 42.83000000000001,
+       "end": 44.53612500000001
+      },
+      {
+       "cap": "D is spread out, but large.",
+       "say": "D is spread out, but large.",
+       "start": 44.53612500000001,
+       "end": 46.10000000000001
+      }
+     ]
+    }
+   ],
+   "end": 47.400000000000006
+  }
+ ]
+}

@@ -1,0 +1,146 @@
+[
+  {
+    "id": "I-1", "title": "Table I-1. Pre-existing laboratory type", "page": 19, "era": "pre",
+    "columns": [{ "label": "Type" }, { "label": "Fire rating" }, { "label": "Fire protection" }],
+    "rows": [["I", "2 hours", "Sprinklers"], ["II", "1 hour", "Sprinklers"], ["III", "2 hours", "No sprinklers"], ["IV", "1 hour", "No sprinklers"]],
+    "notes": []
+  },
+  {
+    "id": "II-2", "title": "Table II-2. Liquid limits for pre-existing labs", "page": 31, "era": "pre",
+    "columns": [{ "label": "Type" }, { "label": "Rating" }, { "label": "Sprinklers" }, { "label": "Flammable liquids" }, { "label": "Combustible liquids" }],
+    "rows": [
+      ["I", "2 hr", "Yes", "30 gal", "See note 1"],
+      ["II", "1 hr", "Yes", "25 gal", "See note 1"],
+      ["III", "2 hr", "No", "20 gal", "See note 1"],
+      ["IV", "1 hr", "No", "15 gal", "See note 1"],
+      ["Schools K-12", "1 or 2 hr", "Yes or no", "20 gal", "5 gal"]
+    ],
+    "notes": ["Note 1: the booklet says \"as per table 2703.1.1(1)\" and does not print that table, so no number is given here.", "Schools K-12: Appendix C (p. 98 to 100) lists limits for individual chemicals."]
+  },
+  {
+    "id": "I-2", "title": "Table I-2. Non-production lab classes in the new Fire Code", "page": 19, "era": "new",
+    "columns": [{ "label": "Class" }, { "label": "Fire rating" }, { "label": "Fire protection" }, { "label": "Liquid density" }, { "label": "Liquid limit" }],
+    "rows": [["B", "1 or 2 hours", "Sprinklers", "Up to 20 gal per 100 ft²", "Up to 30 gal"], ["D", "1 or 2 hours", "Sprinklers", "Up to 2 gal per 100 ft²", "Up to 200 gal"]],
+    "notes": ["Under the new building code, laboratory units must have automatic sprinklers throughout.", "Educational and instructional labs, and labs in health care occupancies, follow Class D only."]
+  },
+  {
+    "id": "II-3", "title": "Table II-3. Liquid limits in the new Fire Code", "page": 32, "era": "new",
+    "groups": [{ "label": "", "span": 1 }, { "label": "Excluding cabinets and safety cans", "span": 2 }, { "label": "Including cabinets and safety cans", "span": 2 }],
+    "columns": [{ "label": "Class" }, { "label": "Class I alone" }, { "label": "Class I, II, IIIA total" }, { "label": "Class I alone" }, { "label": "Class I, II, IIIA total" }],
+    "rows": [
+      ["B: per 100 ft²", "5 gal", "10 gal", "10 gal", "20 gal"],
+      ["B: maximum", "25 gal", "25 gal", "25 gal (b)", "25 gal (b)"],
+      ["D: per 100 ft²", "1 gal", "1 gal", "2 gal", "2 gal"],
+      ["D: maximum", "75 gal (c)", "75 gal (c)", "150 gal (d)", "150 gal (d)"]
+    ],
+    "notes": [
+      "b: rises to 30 gal with a 2-hour fire rating.",
+      "c: rises to 100 gal in labs that are not educational, instructional or in health care occupancies.",
+      "d: rises to 200 gal with a 2-hour fire rating in labs that are not educational, instructional or in health care occupancies.",
+      "Labs that teach students through 12th grade are limited to 50 percent of the flammable and combustible liquid quantity."
+    ]
+  },
+  {
+    "id": "D1", "title": "Table D1. Class D labs: flammable and combustible liquids (gallons)", "page": 101, "era": "new", "explore": true, "unit": "gal", "sizeUnit": "sq ft",
+    "groups": [{ "label": "", "span": 1 }, { "label": "Exclude cabinet", "span": 2 }, { "label": "Include cabinet", "span": 3 }],
+    "columns": [
+      { "label": "Lab size (sq ft)" },
+      { "label": "Teaching lab", "full": "Exclude cabinet: educational or instructional lab" },
+      { "label": "Other, 1 or 2 hr", "full": "Exclude cabinet: other Class D lab, 1-hour or 2-hour" },
+      { "label": "Teaching lab", "full": "Include cabinet: educational or instructional lab" },
+      { "label": "Other, 1 hr", "full": "Include cabinet: other Class D lab, 1-hour" },
+      { "label": "Other, 2 hr", "full": "Include cabinet: other Class D lab, 2-hour" }
+    ],
+    "rows": [
+      ["100", "1", "1", "2", "2", "2"], ["200", "2", "2", "4", "4", "4"], ["300", "3", "3", "6", "6", "6"], ["400", "4", "4", "8", "8", "8"], ["500", "5", "5", "10", "10", "10"],
+      ["1,000", "10", "10", "20", "20", "20"], ["1,500", "15", "15", "30", "30", "30"], ["2,000", "20", "20", "40", "40", "40"], ["2,500", "25", "25", "50", "50", "50"],
+      ["3,000", "30", "30", "60", "60", "60"], ["3,500", "35", "35", "70", "70", "70"], ["4,000", "40", "40", "80", "80", "80"], ["4,500", "45", "45", "90", "90", "90"],
+      ["5,000", "50", "50", "100", "100", "100"], ["5,500", "55", "55", "110", "110", "110"], ["6,000", "60", "60", "120", "120", "120"], ["6,500", "65", "65", "130", "130", "130"],
+      ["7,000", "70", "70", "140", "140", "140"], ["7,500", "75", "75", "150", "150", "150"], ["8,000", "75", "80", "150", "150", "160"], ["8,500", "75", "85", "150", "150", "170"],
+      ["9,000", "75", "90", "150", "150", "180"], ["9,500", "75", "95", "150", "150", "190"], ["≥10,000", "75", "100", "150", "150", "200"]
+    ],
+    "notes": ["Every column is the total of Class I, II and IIIA liquids.", "\"Teaching lab\" stands for the booklet's \"Educational/Instructional Laboratory\".", "Labs teaching students through 12th grade: Table II-3 (p. 32) also applies a 50 percent limit that Table D1 does not show."]
+  },
+  {
+    "id": "D2", "title": "Table D2. Class B labs: flammable and combustible liquids (gallons)", "page": 101, "era": "new", "explore": true, "unit": "gal", "sizeUnit": "sq ft",
+    "groups": [{ "label": "", "span": 1 }, { "label": "Exclude cabinet", "span": 2 }, { "label": "Include, 1 hr", "span": 2 }, { "label": "Include, 2 hr", "span": 2 }],
+    "columns": [
+      { "label": "Lab size (sq ft)" },
+      { "label": "Class I", "full": "Exclude cabinet: Class I alone" },
+      { "label": "I, II, IIIA", "full": "Exclude cabinet: Class I, II, IIIA total" },
+      { "label": "Class I", "full": "Include cabinet, 1-hour: Class I alone" },
+      { "label": "I, II, IIIA", "full": "Include cabinet, 1-hour: Class I, II, IIIA total" },
+      { "label": "Class I", "full": "Include cabinet, 2-hour: Class I alone" },
+      { "label": "I, II, IIIA", "full": "Include cabinet, 2-hour: Class I, II, IIIA total" }
+    ],
+    "rows": [
+      ["100", "5", "10", "10", "20", "10", "20"], ["150", "7.5", "15", "15", "25", "15", "30"], ["200", "10", "20", "20", "25", "20", "30"],
+      ["250", "12.5", "25", "25", "25", "25", "30"], ["300", "15", "25", "25", "25", "30", "30"], ["350", "17.5", "25", "25", "25", "30", "30"],
+      ["400", "20", "25", "25", "25", "30", "30"], ["450", "22.5", "25", "25", "25", "30", "30"], ["≥500", "25", "25", "25", "25", "30", "30"]
+    ],
+    "notes": []
+  },
+  {
+    "id": "II-4", "title": "Table II-4. Other hazardous materials in pre-existing labs", "page": 33, "era": "pre",
+    "columns": [{ "label": "Material" }, { "label": "I" }, { "label": "II" }, { "label": "III" }, { "label": "IV" }, { "label": "K-12" }],
+    "rows": [
+      ["Flammable solids", "15 lb", "10 lb", "6 lb", "3 lb", "50 lb"],
+      ["Oxidizing material", "50 lb", "40 lb", "30 lb", "20 lb", "100 lb"],
+      ["Unstable reactive", "12 lb", "6 lb", "3 lb", "2 lb", "30 lb"],
+      ["Corrosive", "N/A", "N/A", "N/A", "N/A", "50 gal"],
+      ["Other hazardous", "N/A", "N/A", "N/A", "N/A", "80 lb"]
+    ],
+    "notes": ["N/A is the booklet's \"Not applicable\".", "K-12: see Appendix C (p. 98 to 100) for limits on individual chemicals."]
+  },
+  {
+    "id": "II-6", "title": "Table II-6. Other hazardous materials in the new Fire Code", "page": 33, "era": "new",
+    "columns": [{ "label": "Material" }, { "label": "1-hour lab" }, { "label": "2-hour lab" }],
+    "rows": [
+      ["Water-reactive", "2.5 lb", "5 lb"], ["Pyrophoric", "0.5 lb", "1 lb"], ["Highly toxic", "5 lb", "5 lb"], ["Toxic", "250 lb", "250 lb"],
+      ["Corrosive", "250 gal", "250 gal"], ["Flammable solids", "10 lb", "15 lb"], ["Oxidizers / organic peroxides", "40 lb (a)", "50 lb (a)"], ["Unstable reactive", "6 lb (b)", "12 lb (b)"]
+    ],
+    "notes": ["a: no more than 2 lb of Class 3 oxidizers and 1 lb of Class I organic peroxides.", "b: no more than 1 lb of Class 3 unstable reactive material."]
+  },
+  {
+    "id": "II-5", "title": "Table II-5. Flammable gas in pre-existing labs", "page": 33, "era": "pre",
+    "columns": [{ "label": "Up to 500 sq ft" }, { "label": "Each extra 100 sq ft" }, { "label": "Maximum" }],
+    "rows": [["9.24 cu ft", "1.54 cu ft", "15.4 cu ft"]],
+    "notes": ["Measured as water container capacity."]
+  },
+  {
+    "id": "II-7", "title": "Table II-7. Gas in new labs that are not teaching labs", "page": 34, "era": "new",
+    "columns": [{ "label": "Gas" }, { "label": "Up to 500 sq ft" }, { "label": "Each extra 100 sq ft" }, { "label": "Maximum" }],
+    "rows": [
+      ["Flammable", "12 cu ft", "2.4 cu ft", "N/A"], ["Oxidizing", "12 cu ft", "2.4 cu ft", "N/A"], ["Liquefied flammable", "2.4 cu ft", "0.36 cu ft", "N/A"],
+      ["Other hazard gases (unstable reactive, pyrophoric, etc.)", "0.3 cu ft", "0.06 cu ft", "N/A"], ["Health hazard 3 or 4", "0.3 cu ft", "0.06 cu ft", "N/A"]
+    ],
+    "notes": ["Measured as water container capacity.", "N/A is the booklet's \"Not applicable\" for a maximum capacity."]
+  },
+  {
+    "id": "II-8", "title": "Table II-8. Gas in new educational and instructional labs", "page": 34, "era": "new",
+    "columns": [{ "label": "Gas" }, { "label": "Maximum" }],
+    "rows": [["Flammable", "6 cu ft"], ["Oxidizing", "6 cu ft"], ["Liquefied flammable", "1.2 cu ft"], ["Other hazard gases (unstable reactive, pyrophoric, etc.)", "20 SCF"], ["Health hazard 3 or 4", "20 SCF"]],
+    "notes": ["The cu ft figures are water container capacity.", "SCF is a different unit, the volume of the gas itself. The booklet says 20 SCF is about 0.10 cu ft."]
+  },
+  {
+    "id": "E1", "title": "Table E1. Pre-existing labs: flammable gas (cu ft, water container capacity)", "page": 102, "era": "pre", "explore": true, "unit": "cu ft", "sizeUnit": "sq ft",
+    "columns": [{ "label": "Lab size (sq ft)" }, { "label": "Flammable gases", "full": "Flammable gases" }],
+    "rows": [["≤500", "9.24"], ["600", "10.78"], ["700", "12.32"], ["800", "13.86"], ["≥900", "15.4"]],
+    "notes": []
+  },
+  {
+    "id": "E2", "title": "Table E2. New labs other than teaching labs: gases (cu ft, water container capacity)", "page": 102, "era": "new", "explore": true, "unit": "cu ft", "sizeUnit": "sq ft",
+    "columns": [
+      { "label": "Lab size (sq ft)" }, { "label": "Flammable", "full": "Flammable gases" }, { "label": "Oxidizing", "full": "Oxidizing gases" },
+      { "label": "Liquefied flammable", "full": "Liquefied flammable gases" }, { "label": "Health 3 or 4", "full": "Health hazard rating 3 or 4" }
+    ],
+    "rows": [
+      ["≤500", "12", "12", "2.4", "0.3"], ["600", "14.4", "14.4", "2.76", "0.36"], ["700", "16.8", "16.8", "3.12", "0.42"], ["800", "19.2", "19.2", "3.48", "0.48"], ["900", "21.6", "21.6", "3.84", "0.54"],
+      ["1,000", "24", "24", "4.2", "0.6"], ["1,500", "36", "36", "6", "0.9"], ["2,000", "48", "48", "7.8", "1.2"], ["2,500", "60", "60", "9.6", "1.5"], ["3,000", "72", "72", "11.4", "1.8"],
+      ["3,500", "84", "84", "13.2", "2.1"], ["4,000", "96", "96", "15", "2.4"], ["4,500", "108", "108", "16.8", "2.7"], ["5,000", "120", "120", "18.6", "3"], ["5,500", "132", "132", "20.4", "3.3"],
+      ["6,000", "144", "144", "22.2", "3.6"], ["6,500", "156", "156", "24", "3.9"], ["7,000", "168", "168", "25.8", "4.2"], ["7,500", "180", "180", "27.6", "4.5"], ["8,000", "192", "192", "29.4", "4.8"],
+      ["8,500", "204", "204", "31.2", "5.1"], ["9,000", "216", "216", "33", "5.4"], ["9,500", "228", "228", "34.8", "5.7"], ["10,000", "240", "240", "36.6", "6"]
+    ],
+    "notes": ["Table E2 has no column for \"other hazard gases\". Table II-7 (p. 34) gives them the same figures as health hazard 3 or 4 gases."]
+  }
+]

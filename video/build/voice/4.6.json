@@ -1,0 +1,297 @@
+{
+ "id": "4.6",
+ "title": "When the limit is zero",
+ "era": "all",
+ "duration": 47.345,
+ "scenes": [
+  {
+   "id": "hook",
+   "pages": [
+    35
+   ],
+   "start": 0,
+   "lines": [
+    {
+     "start": 0.12,
+     "end": 2.2600000000000002,
+     "phrases": [
+      {
+       "cap": "For some materials,",
+       "say": "For some materials,",
+       "start": 0.12,
+       "end": 1.2349999999999999
+      },
+      {
+       "cap": "the limit is zero.",
+       "say": "the limit is zero.",
+       "start": 1.2349999999999999,
+       "end": 2.2600000000000002
+      }
+     ]
+    }
+   ],
+   "end": 2.412
+  },
+  {
+   "id": "scope",
+   "pages": [
+    35
+   ],
+   "start": 2.412,
+   "lines": [
+    {
+     "start": 2.64,
+     "end": 7.35,
+     "phrases": [
+      {
+       "cap": "In every non-production lab,",
+       "say": "In every non-production lab,",
+       "start": 2.64,
+       "end": 4.11
+      },
+      {
+       "cap": "and its chemical storage rooms,",
+       "say": "and its chemical storage rooms,",
+       "start": 4.11,
+       "end": 6.16
+      },
+      {
+       "cap": "four groups are banned.",
+       "say": "four groups are banned.",
+       "start": 6.16,
+       "end": 7.35
+      }
+     ]
+    }
+   ],
+   "end": 7.502
+  },
+  {
+   "id": "list",
+   "pages": [
+    33,
+    35
+   ],
+   "start": 7.502,
+   "lines": [
+    {
+     "start": 7.7299999999999995,
+     "end": 9.03,
+     "phrases": [
+      {
+       "cap": "One: explosives.",
+       "say": "One: explosives.",
+       "start": 7.7299999999999995,
+       "end": 9.03
+      }
+     ]
+    },
+    {
+     "start": 9.229999999999999,
+     "end": 16.555,
+     "phrases": [
+      {
+       "cap": "Two: detonable materials.",
+       "say": "Two: detonable materials.",
+       "start": 9.229999999999999,
+       "end": 11.330083333333333
+      },
+      {
+       "cap": "Certain organic peroxides, pyrophorics,",
+       "say": "Certain organic peroxides, pyrophorics,",
+       "start": 11.330083333333333,
+       "end": 14.264666666666665
+      },
+      {
+       "cap": "unstable reactives, and water-reactives.",
+       "say": "unstable reactives, and water-reactives.",
+       "start": 14.264666666666665,
+       "end": 16.555
+      }
+     ]
+    },
+    {
+     "start": 16.755,
+     "end": 20.674999999999997,
+     "phrases": [
+      {
+       "cap": "Three: Class 4.",
+       "say": "Three: Class four.",
+       "start": 16.755,
+       "end": 18.16583333333333
+      },
+      {
+       "cap": "That's oxidizers,",
+       "say": "That's oxidizers,",
+       "start": 18.16583333333333,
+       "end": 19.247
+      },
+      {
+       "cap": "and unstable reactives.",
+       "say": "and unstable reactives.",
+       "start": 19.247,
+       "end": 20.674999999999997
+      }
+     ]
+    },
+    {
+     "start": 20.874999999999996,
+     "end": 23.489999999999995,
+     "phrases": [
+      {
+       "cap": "Class 3 is limited.",
+       "say": "Class three is limited.",
+       "start": 20.874999999999996,
+       "end": 22.319166666666664
+      },
+      {
+       "cap": "Class 4 is zero.",
+       "say": "Class four is zero.",
+       "start": 22.319166666666664,
+       "end": 23.489999999999995
+      }
+     ]
+    },
+    {
+     "start": 23.689999999999994,
+     "end": 26.034999999999993,
+     "phrases": [
+      {
+       "cap": "Four: any flammable gas",
+       "say": "Four: any flammable gas",
+       "start": 23.689999999999994,
+       "end": 25.322499999999994
+      },
+      {
+       "cap": "below grade.",
+       "say": "below grade.",
+       "start": 25.322499999999994,
+       "end": 26.034999999999993
+      }
+     ]
+    }
+   ],
+   "end": 26.18699999999999
+  },
+  {
+   "id": "flame",
+   "pages": [
+    35
+   ],
+   "start": 26.18699999999999,
+   "lines": [
+    {
+     "start": 26.414999999999992,
+     "end": 33.45499999999999,
+     "phrases": [
+      {
+       "cap": "One action is banned too.",
+       "say": "One action is banned too.",
+       "start": 26.414999999999992,
+       "end": 28.454583333333325
+      },
+      {
+       "cap": "Never use an open flame",
+       "say": "Never use an open flame",
+       "start": 28.454583333333325,
+       "end": 29.735
+      },
+      {
+       "cap": "to heat or distill",
+       "say": "to heat or distill",
+       "start": 29.735,
+       "end": 30.855
+      },
+      {
+       "cap": "a flammable solid, liquid or gas.",
+       "say": "a flammable solid, liquid or gas.",
+       "start": 30.855,
+       "end": 33.45499999999999
+      }
+     ]
+    }
+   ],
+   "end": 33.60699999999999
+  },
+  {
+   "id": "schools",
+   "pages": [
+    35
+   ],
+   "start": 33.60699999999999,
+   "lines": [
+    {
+     "start": 33.834999999999994,
+     "end": 39.13499999999999,
+     "phrases": [
+      {
+       "cap": "Pre-existing K-12 schools",
+       "say": "Pre-existing K through twelve schools",
+       "start": 33.834999999999994,
+       "end": 36.002333333333326
+      },
+      {
+       "cap": "have a longer list.",
+       "say": "have a longer list.",
+       "start": 36.002333333333326,
+       "end": 37.45895833333333
+      },
+      {
+       "cap": "Guncotton and picrates are on it.",
+       "say": "Guncotton and picrates are on it.",
+       "start": 37.45895833333333,
+       "end": 39.13499999999999
+      }
+     ]
+    }
+   ],
+   "end": 39.28699999999999
+  },
+  {
+   "id": "remember",
+   "pages": [
+    35
+   ],
+   "start": 39.28699999999999,
+   "lines": [
+    {
+     "start": 39.51499999999999,
+     "end": 44.3,
+     "phrases": [
+      {
+       "cap": "Remember:",
+       "say": "Remember:",
+       "start": 39.51499999999999,
+       "end": 40.230708333333325
+      },
+      {
+       "cap": "explosive, detonable, Class 4,",
+       "say": "explosive, detonable, Class four,",
+       "start": 40.230708333333325,
+       "end": 42.57645833333333
+      },
+      {
+       "cap": "or flammable gas below grade.",
+       "say": "or flammable gas below grade.",
+       "start": 42.57645833333333,
+       "end": 44.3
+      }
+     ]
+    },
+    {
+     "start": 44.5,
+     "end": 46.045,
+     "phrases": [
+      {
+       "cap": "The answer is always zero.",
+       "say": "The answer is always zero.",
+       "start": 44.5,
+       "end": 46.045
+      }
+     ]
+    }
+   ],
+   "end": 47.345
+  }
+ ]
+}

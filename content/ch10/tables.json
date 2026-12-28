@@ -1,0 +1,3 @@
+[
+  {"id": "cylinders", "title": "Typical internal volume of cylinders", "page": 76, "pages": [76], "era": "all", "columns": [{"label": "Model"}, {"label": "Diameter x length, inches"}, {"label": "Internal volume, cubic feet"}], "rows": [["Lecture bottle", "2 x 15", "0.016"], ["D", "4.5 x 18", "0.08"], ["E", "4.5 x 31", "0.164"], ["M", "7 x 43", "0.77"], ["G", "9 x 55", "1.54"], ["H", "9 x 60", "1.75"], ["LPG 16.4 oz.", "4¼ x 6¼", "0.051"], ["LPG 5 lb", "9⅜ x 12½", "0.192"], ["LPG 20 lb", "12⅛ x 20⅛", "0.769"], ["Acetylene B (40 SCF)", "6 x 25", "0.278"], ["Acetylene WC (110 SCF)", "8½ x 33½", "0.885"], ["Acetylene WK (330 SCF)", "13 x 42", "2.414"]], "notes": ["Dimensions include the valve and cap. The volume is the water volume."]}
+]

@@ -1,0 +1,41 @@
+[
+  {
+    "id": "11.1", "title": "Permit and lab safety checklist", "tagline": "Twelve questions to ask in any lab.", "pages": [79], "era": "all", "video": "11.1",
+    "blocks": [
+      {"type": "p", "era": "all", "pages": [79], "text": "The booklet ends with a **summary checklist** of the most common requirements. It's meant for a C-14 holder walking through a lab. It's also the best review sheet that you have, because the Fire Department chose what goes on it."},
+      {"type": "p", "era": "all", "pages": [79], "text": "This lesson covers Sections A and B. For each question, say the rule out loud **before** you open the lesson beside it. If you can't, that's the lesson to read again."},
+      {"type": "h", "text": "Section A: General requirement"},
+      {"type": "diagram", "kind": "checklist", "era": "all", "pages": [79], "title": "Two questions", "data": {"items": [{"text": "Is there a valid fire permit for the laboratory?", "lesson": "3.1", "page": 79}, {"text": "Is there a person in the lab unit who holds a C-14 and is responsible for supervision?", "lesson": "1.5", "page": 79}]}},
+      {"type": "p", "era": "all", "pages": [79], "text": "The first question has the strongest answer on the whole list. For nearly everything else, the action is \"correct and comply\". Without a valid permit, it's: **discontinue use, remove from site, and obtain a permit**."},
+      {"type": "h", "text": "Section B: Laboratory safety"},
+      {"type": "diagram", "kind": "checklist", "era": "all", "pages": [79], "title": "Ten questions", "data": {"items": [{"text": "Are all fire extinguishers available, unobstructed and clearly marked?", "lesson": "7.3", "page": 79}, {"text": "Has the owner designated an impairment coordinator?", "lesson": "7.1", "page": 79}, {"text": "Are all exit ways free and unobstructed?", "lesson": "5.7", "page": 79}, {"text": "Are emergency phone numbers and the evacuation plan up to date and posted?", "lesson": "8.1", "page": 79}, {"text": "Are the Safety Data Sheets correct and readily available to staff and emergency personnel?", "lesson": "3.4", "page": 79}, {"text": "Are the electrical cords in good condition?", "lesson": "3.2", "page": 79}, {"text": "Does each fume hood have its inspection record, and is it in good working order?", "lesson": "5.4", "page": 79}, {"text": "Does each safety shower have its inspection record, is it unobstructed, and does it work?", "lesson": "5.5", "page": 79}, {"text": "Are neutralizing or absorbing agents provided wherever acids are stored?", "lesson": "10.1", "page": 79}, {"text": "Are work areas neat, with no food or drink?", "lesson": "3.2", "page": 79}]}},
+      {"type": "h", "text": "Two that are new here"},
+      {"type": "p", "era": "all", "pages": [79], "text": "Most of the list repeats rules that you know. Two questions add something. **Electrical cords** have to be in good condition, so look for damage and not only for wet hands and outlets. And **food and drink** don't belong in the work area at all."},
+      {"type": "h", "text": "Small differences to know"},
+      {"type": "p", "era": "all", "pages": [44, 71, 79], "text": "The checklist is short, so it leaves out some details. It asks for neutralizing agents in **all** areas where acids are stored. Earlier pages require them above **5 gallons**. If you see 5 gallons in a question, go by the earlier pages. In a real lab, have them wherever there is acid."},
+      {"type": "p", "era": "all", "pages": [44, 79], "text": "It also asks for the shower's inspection record to be **on the shower**. Page 44 says that the record has to be kept **on the premises**. A tag on the shower does both."},
+      {"type": "h", "text": "Work an example"},
+      {"type": "p", "era": "all", "pages": [79], "text": "You walk through a lab. The permit expired last month. An extinguisher stands behind a coat rack. There's a cup of coffee beside the balance. The coffee and the extinguisher take a minute to fix. The permit doesn't. Work that needs the permit has to stop, and the materials have to leave the site until there is a new one."},
+      {"type": "callout", "kind": "exam", "era": "all", "pages": [79], "text": "\"Correct and comply\" is the action for almost every item. The missing **permit** is the exception."},
+      {"type": "callout", "kind": "key", "era": "all", "pages": [79], "text": "Permit, C-14 holder, extinguishers, exits, SDS, hoods, showers. If one is missing, act the same day."}
+    ]
+  },
+  {
+    "id": "11.2", "title": "Signs and storage checklist", "tagline": "The other half of the walk, and the numbers to know.", "pages": [80], "era": "all", "video": "11.2",
+    "blocks": [
+      {"type": "p", "era": "all", "pages": [80], "text": "Sections C and D cover signs and storage. Use them the same way: answer first, and then check yourself with the lesson."},
+      {"type": "h", "text": "Section C: Signs and warning placards"},
+      {"type": "diagram", "kind": "checklist", "era": "all", "pages": [80], "title": "Three questions", "data": {"items": [{"text": "Are the right warning signs posted on the exterior entrances to lab areas?", "lesson": "5.1", "page": 80}, {"text": "Are \"No Smoking\" signs posted at the entrances to storage and lab areas, and inside them?", "lesson": "5.1", "page": 80}, {"text": "Are refrigerators that aren't explosion-proof, and cold rooms, clearly labeled?", "lesson": "6.4", "page": 80}]}},
+      {"type": "p", "era": "all", "pages": [80], "text": "Notice the **cold rooms**. Chapter 6 talked about refrigerators. A cold room is a large refrigerator with people in it, so it needs a clear label too."},
+      {"type": "h", "text": "Section D: Chemical storage and handling"},
+      {"type": "diagram", "kind": "checklist", "era": "all", "pages": [80], "title": "Eight questions", "data": {"items": [{"text": "Is any prohibited hazardous material stored or used?", "lesson": "4.6", "page": 80}, {"text": "Is the lab within its maximum storage limits?", "lesson": "4.1", "page": 80}, {"text": "Are all chemical containers properly labeled?", "lesson": "6.2", "page": 80}, {"text": "Are all containers in good condition?", "lesson": "6.1", "page": 80}, {"text": "Are all chemicals safely segregated?", "lesson": "3.3", "page": 80}, {"text": "Are all gas containers properly secured and clearly labeled?", "lesson": "10.3", "page": 80}, {"text": "Have peroxide forming chemicals not expired, or been tested after their expiration date?", "lesson": "6.2", "page": 80}, {"text": "Are water-reactive chemicals in suitable, identified containers, away from fuel and water?", "lesson": "2.5", "page": 80}]}},
+      {"type": "callout", "kind": "exam", "era": "all", "pages": [80], "text": "The first question in Section D is the only one on the list where **\"yes\" is the bad answer**. Prohibited material has to go."},
+      {"type": "h", "text": "The numbers"},
+      {"type": "p", "era": "all", "pages": [80], "text": "These are the numbers that are easiest to mix up, with the page where you'll find each one. Cover the left column and test yourself."},
+      {"type": "table", "table": "numbers"},
+      {"type": "h", "text": "The day before the exam"},
+      {"type": "p", "era": "all", "pages": [4, 7], "text": "Do one full practice exam. Then read the explanations for the questions that you missed, and open the lessons that they link to. The real exam has 50 questions. A question that you leave blank counts as wrong, so **answer every one**."},
+      {"type": "callout", "kind": "key", "era": "all", "pages": [80], "text": "Signs up, limits met, containers labeled and apart, cylinders secured, old peroxide formers tested or gone."}
+    ]
+  }
+]

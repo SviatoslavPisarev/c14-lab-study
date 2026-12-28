@@ -1,0 +1,15 @@
+{
+  "name": "C-14 Lab Study (unofficial)",
+  "short_name": "C-14 Study",
+  "description": "Unofficial study course for the FDNY C-14 exam. Not affiliated with FDNY.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0F1F29",
+  "theme_color": "#0F1F29",
+  "icons": [
+    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "./icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

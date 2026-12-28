@@ -1,0 +1,102 @@
+[
+  {
+    "id": "3.1", "title": "Fire Department permits", "tagline": "Valid for 12 months, posted where people can see it.", "pages": [24, 25], "era": "all", "video": "3.1",
+    "blocks": [
+      {"type": "p", "era": "all", "pages": [24], "text": "The C-14 is about a person. The **permit** is about the place. A lab needs both: a permit for the laboratory or storage room, and a Certificate of Fitness holder to supervise it."},
+      {"type": "h", "text": "When a lab needs one"},
+      {"type": "p", "era": "all", "pages": [24], "text": "The lines are the same ones you learned in Chapter 1. A permit is required for a non-production laboratory or storage room that handles, stores or uses **more than 1 gallon** of flammable or combustible liquid, or **more than 75 SCF** of flammable gas."},
+      {"type": "diagram", "kind": "facts", "era": "all", "pages": [24], "title": "Permit facts", "data": {"items": [{"big": "12", "text": "months, then it expires"}, {"big": "1", "text": "inspection for every permit and every renewal"}, {"big": "0", "text": "transfers allowed"}]}},
+      {"type": "p", "era": "all", "pages": [24], "text": "The Fire Commissioner issues the permit after the location has been **inspected and approved**. It is valid for **12 months only**. A renewal needs an inspection too."},
+      {"type": "h", "text": "When you need a new permit"},
+      {"type": "p", "era": "all", "pages": [24], "text": "Permits are **not transferable**. Any change in one of these four means that a new permit must be issued:"},
+      {"type": "list", "era": "all", "pages": [24], "items": ["occupancy, or who and what the space is for", "operation, or what is done there", "tenancy, or who rents it", "ownership"]},
+      {"type": "p", "era": "all", "pages": [24], "text": "So if a lab moves out and another group takes over the same room, the old permit does not come with the room, even if it has six months left."},
+      {"type": "h", "text": "Where it goes"},
+      {"type": "p", "era": "all", "pages": [24], "text": "The current permit, or a **legible copy**, must be posted in a visible place and be ready for any Fire Department representative to inspect. Making sure that this happens is the **Certificate of Fitness holder's** job."},
+      {"type": "h", "text": "What happens without one"},
+      {"type": "p", "era": "all", "pages": [25], "text": "Enforcement action can be taken against the **building owner**, the **tenant** and the **Certificate of Fitness holder**. It can include fines, and the holder's certificate can be **revoked**. \"I only supervise\" is not a defense."},
+      {"type": "p", "era": "all", "pages": [25], "text": "A permit applicant also has to meet the requirements of the Department of Buildings. Other agencies, such as the city and state environmental and health departments, OSHA and the EPA, may have rules of their own."},
+      {"type": "h", "text": "What the permit tells you"},
+      {"type": "p", "era": "all", "pages": [25], "text": "You saw in Chapter 1 that the permit hints at a lab's age. A **type** under the address usually means a pre-existing lab. A **lab size** or a **fire rating** normally means a lab under the new Fire Code. Check with the building's fire safety personnel to be sure."},
+      {"type": "h", "text": "Work an example"},
+      {"type": "p", "era": "all", "pages": [24], "text": "A startup rents a lab from a university in March. The university's permit is posted by the door and expires in November. Can the startup use it? No. The tenancy has changed, so the startup needs a new permit, which means a new inspection."},
+      {"type": "h", "text": "Two papers, two jobs"},
+      {"type": "diagram", "kind": "compare", "era": "all", "pages": [1, 24, 25], "title": "Permit and certificate", "data": {"cols": [{"label": "Permit", "items": ["Belongs to the place", "Lasts 12 months", "Needs an inspection each time", "Ends when the owner, tenant, occupancy or operation changes"]}, {"label": "C-14 certificate", "items": ["Belongs to one person", "Must be renewed too", "Earned by passing the exam", "The holder checks that permits are posted"]}]}},
+      {"type": "callout", "kind": "key", "era": "all", "pages": [24], "text": "Twelve months, inspected every time, never transferable, always on display."}
+    ]
+  },
+  {
+    "id": "3.2", "title": "Housekeeping", "tagline": "A messy lab is a hazard before anything goes wrong.", "pages": [25, 26, 27], "era": "all", "video": "3.2",
+    "blocks": [
+      {"type": "p", "era": "all", "pages": [25], "text": "The booklet calls poor operations, housekeeping and work practices one of the leading causes of hazardous material incidents, workplace accidents and fires. Most of the fixes cost nothing."},
+      {"type": "h", "text": "Before the work starts"},
+      {"type": "p", "era": "all", "pages": [25], "text": "Every chemical reaction needs a hazard evaluation first. It covers three things:"},
+      {"type": "list", "era": "all", "pages": [25], "items": ["**The materials:** their properties and reactivity, including anything that forms along the way and at the end", "**The equipment:** hazards of running it at the conditions you plan to use", "**The reaction itself:** for example, oxidation or polymerization"]},
+      {"type": "h", "text": "Around the lab"},
+      {"type": "diagram", "kind": "compare", "era": "all", "pages": [25, 26], "title": "What an inspector should see", "data": {"cols": [{"label": "Do", "mark": "yes", "items": ["Keep aisles, access doors and exit doors clear", "Keep only the minimum amount needed for the job", "Cover process containers when not in use", "Wipe drips off benches, hoods and floors", "Know where the eyewash, shower, alarm, exits and extinguishers are"]}, {"label": "Don't", "mark": "no", "items": ["Store things in hallways or stairwells", "Let combustible dust build up", "Use liquids where they can reach an outlet or switch", "Leave storage areas unsecured"]}]}},
+      {"type": "p", "era": "all", "pages": [26], "text": "Furniture and equipment must be arranged so that you can reach an exit easily **from any point** in the lab. Entrances to places where hazardous materials are stored must have the signs that the code requires."},
+      {"type": "h", "text": "Empty is not clean"},
+      {"type": "p", "era": "all", "pages": [26], "text": "Treat an empty container that has not been cleaned as if it were **still full**. What is left inside can be worse than the liquid was. Gasoline vapor, for example, is more flammable than liquid gasoline."},
+      {"type": "h", "text": "Spills and leaks"},
+      {"type": "p", "era": "all", "pages": [26], "text": "Clean up spilled chemicals **immediately**. Small spills can be handled by properly trained employees with the right supplies, and the waste has to be disposed of properly. Check tanks, pipes, hoses and storage areas for leaks as a routine. Inspect spill control equipment periodically."},
+      {"type": "p", "era": "all", "pages": [26], "text": "Letting a hazardous material get into a sewer, a waterway, the ground or the air is subject to federal, state and local rules."},
+      {"type": "h", "text": "Building systems: who does what"},
+      {"type": "p", "era": "all", "pages": [26, 27], "text": "The **building owner** provides the periodic inspection, testing and maintenance of the building's systems. The list includes utilities, ventilation, fire protection equipment, alarms, gas regulators, waste systems, fire doors, emergency lights and exit signs."},
+      {"type": "p", "era": "all", "pages": [27], "text": "Your part as the Certificate of Fitness holder is to **speak up**. If you know that one of these is not working, notify the building owner or the designated building employee **immediately**, so that it gets fixed."},
+      {"type": "h", "text": "Work an example"},
+      {"type": "p", "era": "all", "pages": [26, 27], "text": "You notice a dark exit sign and an uncapped, empty acetone bottle on the bench. Report the sign to the building owner or the designated employee now. Handle the bottle as if it were full of acetone, because its vapor can still ignite."},
+      {"type": "h", "text": "Why inspectors care"},
+      {"type": "p", "era": "all", "pages": [25, 26], "text": "Each rule here removes one step from the chain that turns a small mistake into a big fire. Less material means less fuel. A covered container gives off less vapor. A clean floor means that nobody slips while carrying a bottle. A clear aisle means that everybody gets out."},
+      {"type": "p", "era": "all", "pages": [25], "text": "Two places are always off limits for storage: **hallways** and **stairwells**. It doesn't matter that it is only for a day, or that the box is not hazardous."},
+      {"type": "callout", "kind": "key", "era": "all", "pages": [26], "text": "Clear exits, small amounts, clean surfaces. And an empty container is a full one until it's cleaned."}
+    ]
+  },
+  {
+    "id": "3.3", "title": "Keeping incompatibles apart", "tagline": "Four ways to separate chemicals that must never meet.", "pages": [15, 27, 28, 29, 30], "era": "all", "video": "3.3",
+    "blocks": [
+      {"type": "p", "era": "all", "pages": [15], "text": "**Incompatible materials** can explode, make heat or gas, or react in some other dangerous way if they are mixed. Each bottle may be perfectly safe alone. Storage has to make sure that a leak or a broken shelf doesn't bring them together."},
+      {"type": "h", "text": "Pick one of four ways"},
+      {"type": "p", "era": "all", "pages": [27], "text": "In storage, incompatible materials must be separated by **one** of these methods:"},
+      {"type": "diagram", "kind": "path", "era": "all", "pages": [27], "title": "Four ways to separate them", "data": {"steps": [{"q": "Distance", "a": "At least 20 feet apart."}, {"q": "Hazardous material storage cabinets", "a": "For liquids and solids. Never both in the same cabinet."}, {"q": "Gas cabinets or exhausted enclosures", "a": "For compressed gases. Never both in the same one."}, {"q": "A noncombustible partition", "a": "At least 18 inches above and to the sides of the stored material."}], "plain": true}},
+      {"type": "diagram", "kind": "facts", "era": "all", "pages": [27], "title": "Two numbers to keep straight", "data": {"items": [{"big": "20 ft", "text": "apart, with nothing in between"}, {"big": "18 in.", "text": "partition beyond the material, above and to the sides"}]}},
+      {"type": "p", "era": "all", "pages": [27], "text": "A cabinet only works as separation if each material has **its own**. Two incompatible bottles in one cabinet are not separated at all, no matter how good the cabinet is."},
+      {"type": "h", "text": "The small container exception"},
+      {"type": "p", "era": "all", "pages": [27], "text": "The separation rule does not cover materials in individual containers that hold no more than **5 pounds** or **0.5 gallon** each. The limit is the size of each container."},
+      {"type": "h", "text": "Pairs worth remembering"},
+      {"type": "p", "era": "all", "pages": [28, 29, 30], "text": "Table II-1 gives examples. You don't need to memorize all of it, but a few patterns make it easier to use:"},
+      {"type": "list", "era": "all", "pages": [28, 29, 30], "items": ["**Acids** with cyanides, sulfides, azides and hypochlorites", "**Oxidizers**, such as nitric acid and hydrogen peroxide, with flammable liquids and other organic materials", "**Water** with lithium, sodium, potassium and calcium oxide", "**Oxygen** with grease, oils, hydrogen and anything flammable", "**Chlorine** with ammonia, acetylene and hydrogen"]},
+      {"type": "table", "table": "II-1"},
+      {"type": "p", "era": "all", "pages": [27], "text": "The table only has examples. For the chemicals on your own shelf, check the **Safety Data Sheet**."},
+      {"type": "h", "text": "Diluting a corrosive"},
+      {"type": "p", "era": "all", "pages": [27], "text": "Always add the **corrosive to the water**, slowly, while stirring. Never pour water into the corrosive. The mixing gives off heat, which can flash water to steam and splash you, causing chemical and thermal burns."},
+      {"type": "h", "text": "How to use Table II-1"},
+      {"type": "p", "era": "all", "pages": [27, 28], "text": "Find your chemical in the left column. Everything beside it must be kept from touching it. Look up **both** chemicals, because a pair may be listed under only one of them. Some rows point to another row: for bromine, the table says to see chlorine, and for sodium, to see potassium."},
+      {"type": "h", "text": "Work an example"},
+      {"type": "p", "era": "all", "pages": [27, 29], "text": "You have 1-gallon bottles of nitric acid and acetone, which is a flammable liquid. The table lists flammable liquids beside concentrated nitric acid. One gallon is over the 0.5 gallon exception, so they need one of the four methods. The simplest is a separate cabinet for each."},
+      {"type": "callout", "kind": "key", "era": "all", "pages": [27], "text": "20 feet apart, separate cabinets, or a partition that goes 18 inches past. And acid goes into water."}
+    ]
+  },
+  {
+    "id": "3.4", "title": "Using Safety Data Sheets", "tagline": "The first place to look when you have a question.", "pages": [16, 23, 25, 27, 30], "era": "all", "video": "3.4",
+    "blocks": [
+      {"type": "p", "era": "all", "pages": [30], "text": "You can't know every chemical by heart, and the booklet doesn't expect you to. It expects you to know where to look. A **Safety Data Sheet**, or SDS, comes with each hazardous material and says what it does and how to work with it."},
+      {"type": "h", "text": "What it tells you"},
+      {"type": "diagram", "kind": "defs", "era": "all", "pages": [30], "title": "Questions an SDS can answer", "data": {"items": [{"term": "What can it do to me?", "text": "Health hazards"}, {"term": "Can it burn or explode?", "text": "Physical hazards"}, {"term": "How do I work with it?", "text": "Safe work practices and required protective equipment"}, {"term": "What if it catches fire?", "text": "May list the right and the wrong extinguishing agents"}, {"term": "What if it spills or someone is exposed?", "text": "May describe emergency procedures"}]}},
+      {"type": "p", "era": "all", "pages": [25, 30], "text": "SDS information has to be **readily available** in the lab. A binder locked in an office doesn't help someone with a splash in the eye."},
+      {"type": "h", "text": "Who uses it"},
+      {"type": "p", "era": "all", "pages": [30], "text": "**You do.** The Certificate of Fitness holder must refer to the SDS when a question comes up about how to handle, use or store a hazardous material. Guessing, or asking whoever is nearby, is not a substitute."},
+      {"type": "p", "era": "all", "pages": [30], "text": "**Medical staff do too.** Health care personnel may ask for the SDS to treat someone who was exposed. If a coworker goes to the hospital after an exposure, the SDS should go with them or be sent quickly."},
+      {"type": "h", "text": "Four jobs for an SDS"},
+      {"type": "diagram", "kind": "path", "era": "all", "pages": [23, 27, 30], "title": "When to reach for the SDS", "data": {"steps": [{"q": "Before storing", "a": "Check which materials it must be kept away from."}, {"q": "Before labeling", "a": "Find the ratings if the container has no NFPA marking."}, {"q": "Before using", "a": "Check the protective equipment and safe practices."}, {"q": "In an emergency", "a": "Check the extinguishing agent and first aid."}], "plain": true}},
+      {"type": "p", "era": "all", "pages": [23], "text": "The NFPA diamond gives you a quick rating. When a container has no diamond, the booklet says to work out the rating from the data in the **manufacturer's SDS**."},
+      {"type": "h", "text": "Finding your way around one"},
+      {"type": "p", "era": "all", "pages": [90, 91, 92, 93], "text": "Appendix B of the booklet prints a sample SDS. It is divided into numbered sections, so you can go straight to the part you need. In the sample, Section 2 is the hazards, Section 4 is first aid, Section 5 is fire-fighting, Section 6 is spills, Section 7 is handling and storage, and Section 8 is protective equipment."},
+      {"type": "p", "era": "all", "pages": [91, 92], "text": "The sample is for a cleaning solution. Its fire section says there is a negligible fire hazard, but also that high-pressure water should not be used. Its storage section lists strong acids, reducing agents and oxidizers as incompatible. Neither fact is something you would guess from the name of a cleaner."},
+      {"type": "h", "text": "Work an example"},
+      {"type": "p", "era": "all", "pages": [27, 30], "text": "A new bottle arrives. You want to know if it can sit beside your nitric acid. Table II-1 doesn't list it. That doesn't mean it is safe, because the table only has examples. Open the SDS and look for incompatible materials before you shelve it."},
+      {"type": "callout", "kind": "exam", "era": "all", "pages": [16], "text": "You may see the older name, Material Safety Data Sheet. The booklet's definition uses it for the same document."},
+      {"type": "p", "era": "all", "pages": [30], "text": "Make it a habit to read the sheet **before** the first use. During a spill or a fire, there is no time to learn how it is organized."},
+      {"type": "callout", "kind": "key", "era": "all", "pages": [30], "text": "When in doubt, check the SDS. It has to be there, and it is the holder's job to use it."}
+    ]
+  }
+]

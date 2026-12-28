@@ -1,0 +1,77 @@
+[
+  {
+    "id": "8.1", "title": "The emergency plan and training", "tagline": "Ten things decided before anything goes wrong.", "pages": [64, 65], "era": "all", "video": "8.1",
+    "blocks": [
+      {"type": "p", "era": "all", "pages": [64], "text": "Nobody thinks clearly in a room full of smoke. An emergency plan moves the thinking to a quiet day. The **owner** of a laboratory, new or pre-existing, must have plans prepared for a **chemical emergency, a fire or an explosion**."},
+      {"type": "h", "text": "What the plan covers"},
+      {"type": "p", "era": "all", "pages": [64], "text": "The booklet lists ten procedures. They are easier to remember in the order that things happen:"},
+      {"type": "diagram", "kind": "path", "era": "all", "pages": [64, 65], "title": "The ten parts of the plan", "data": {"steps": [{"q": "Alert", "a": "Sound the alarm. Notify the Fire Department and other agencies, and coordinate with them."}, {"q": "Get out", "a": "Evacuate by a primary and a secondary route, account for everybody, and keep the designated aisles open."}, {"q": "Help", "a": "Set out who does rescue and medical duties."}, {"q": "Shut down", "a": "Isolate equipment, and name who keeps critical functions running or stops them."}, {"q": "Practice", "a": "Hold regular drills on a schedule. Appoint and train the people with duties."}, {"q": "Stay ready and recover", "a": "Maintain fire protection equipment. Have safe steps for starting up again."}], "plain": true}},
+      {"type": "p", "era": "all", "pages": [64], "text": "Two of these are often forgotten. **Accounting for people** means that someone has to know who was in the lab and check that they all got out. And **starting up again** needs its own procedure, because equipment that stopped suddenly may not be safe to switch back on."},
+      {"type": "h", "text": "Training"},
+      {"type": "diagram", "kind": "facts", "era": "all", "pages": [65], "title": "Everyone who uses the lab", "data": {"items": [{"big": "Before", "text": "they use the lab for the first time"}, {"big": "Every year", "text": "after that, at least"}, {"big": "3 years", "text": "how long the training records stay on site, at least"}]}},
+      {"type": "p", "era": "all", "pages": [65], "text": "**All** laboratory users must be trained on the plan, and the booklet names **instructors and students** in particular. A visiting student who comes for one afternoon needs the training before that afternoon."},
+      {"type": "h", "text": "What the C-14 holder does with it"},
+      {"type": "p", "era": "all", "pages": [64, 65], "text": "Preparing the plan is the owner's duty. Yours is to know it well enough that people can follow you. Know both routes out, the place where people gather, and who shuts down which equipment."},
+      {"type": "h", "text": "Work an example"},
+      {"type": "p", "era": "all", "pages": [65], "text": "An inspector asks for training records. You have this year's and last year's, but you threw away the ones from the year before. That is a violation, because records have to stay on the premises for at least **3 years**. The records also show that a student who joined in September was trained in October. That is a second problem, because the training has to come **before** the student uses the lab."},
+      {"type": "p", "era": "all", "pages": [64, 65], "text": "Both could have been avoided with a simple habit: no training record, no lab access, and nothing thrown away for three years."},
+      {"type": "callout", "kind": "exam", "era": "all", "pages": [25, 65], "text": "Two yearly rules sound alike. **Training** is at least once a year. A **permit** is valid for 12 months."},
+      {"type": "h", "text": "Drills and assigned people"},
+      {"type": "p", "era": "all", "pages": [64], "text": "A plan on paper isn't enough. It needs a **schedule for regular drills**, and named people for each duty. Those people are trained when they first get the duty, and again when their duties or the planned response change."},
+      {"type": "p", "era": "all", "pages": [64], "text": "Suppose that the person who shuts down the gas leaves the lab. Until someone else is appointed and trained, that part of the plan doesn't exist. Checking the names is a good job for the day that somebody leaves. The same goes for the evacuation routes: when a door is closed for construction, the plan has to change with it."},
+      {"type": "callout", "kind": "key", "era": "all", "pages": [64, 65], "text": "The owner prepares the plan. Everyone is trained before they start and every year. Records stay for 3 years."}
+    ]
+  },
+  {
+    "id": "8.2", "title": "Fires, burning clothing and spills", "tagline": "What to do in the first minute.", "pages": [62, 65], "era": "all", "video": "8.2",
+    "blocks": [
+      {"type": "p", "era": "all", "pages": [65], "text": "The first minute decides a lot. This lesson has three situations: a fire in the lab, a person on fire, and a major spill. One rule links them. **When in doubt, call 911 first.**"},
+      {"type": "h", "text": "A fire"},
+      {"type": "diagram", "kind": "path", "era": "all", "pages": [65], "title": "If you discover an unwanted fire", "data": {"steps": [{"q": "Call 911 immediately", "a": "Anyone who becomes aware of the fire must do this."}, {"q": "Pull the manual alarm station", "a": "It sounds the alarm in the building. Use it only for a fire."}, {"q": "Tell the fire safety person", "a": "They know the building, and will meet and guide the firefighters."}], "plain": true}},
+      {"type": "p", "era": "all", "pages": [65], "text": "The pull station typically also signals the Fire Department, but it does **not** replace the call. You do both."},
+      {"type": "p", "era": "all", "pages": [65], "text": "**Nobody may delay a report.** No supervisor or other person may give an order, or do anything else, to prevent or delay the reporting of a fire or other emergency. If your supervisor says \"wait, let me look at it first\", you call anyway."},
+      {"type": "p", "era": "all", "pages": [65], "text": "The C-14 holder must know where the pull stations and extinguishers are, and how to use both."},
+      {"type": "h", "text": "Clothing on fire"},
+      {"type": "diagram", "kind": "path", "era": "all", "pages": [65], "title": "If someone's clothes catch fire", "data": {"steps": [{"q": "Drop and roll", "a": "Drop to the floor immediately and roll. Rolling smothers the flames."}, {"q": "If they panic and run", "a": "Knock them to the floor and roll them around."}, {"q": "If a safety shower is near", "a": "Use it. It works too."}, {"q": "Every time", "a": "Get medical attention immediately."}], "plain": true}},
+      {"type": "p", "era": "all", "pages": [65], "text": "Running feeds the flames with air. That is why the booklet tells you to stop a running person, even by knocking them down."},
+      {"type": "h", "text": "After the flames are out"},
+      {"type": "diagram", "kind": "compare", "era": "all", "pages": [65], "title": "The burned clothing", "data": {"cols": [{"label": "It comes off", "mark": "yes", "items": ["Remove it"]}, {"label": "It is burnt onto the skin", "mark": "no", "items": ["Don't remove it", "Soak it with water", "Keep it cool"]}]}},
+      {"type": "p", "era": "all", "pages": [65], "text": "Pulling off cloth that is stuck to a burn does more damage. Leave that to the medical staff."},
+      {"type": "h", "text": "A major spill"},
+      {"type": "p", "era": "all", "pages": [65], "text": "The C-14 holder must notify the Fire Department by calling **911 immediately**. A small spill can be cleaned up by trained employees, as you learned in Chapter 3. A major one can't wait while people look for absorbent."},
+      {"type": "h", "text": "Work an example"},
+      {"type": "p", "era": "all", "pages": [65], "text": "You smell smoke and see flames behind a centrifuge. A colleague wants to call the building manager first. You call 911, and ask your colleague to pull the alarm station on the way out. Then you find the building's fire safety person, tell them which room it is, and let them meet the firefighters."},
+      {"type": "callout", "kind": "exam", "era": "all", "pages": [65], "text": "\"Pull the alarm\" alone is not a complete answer to a fire. **Calling 911** always has to be there."},
+      {"type": "h", "text": "Alone or together"},
+      {"type": "p", "era": "all", "pages": [65], "text": "With several people in the room, give each one a job and say it out loud: one calls 911, one pulls the alarm, and one helps anyone who is hurt. Alone, start with 911."},
+      {"type": "p", "era": "all", "pages": [62, 65], "text": "The rules here fit most fires. For a lithium-ion battery, the booklet's order is to leave and close the door first, then call 911 from a safe place."},
+      {"type": "callout", "kind": "key", "era": "all", "pages": [65], "text": "Fire or major spill: call 911. Clothing on fire: drop and roll. Stuck to the skin: leave it, soak it, cool it."}
+    ]
+  },
+  {
+    "id": "8.3", "title": "Penalties and keeping your record up to date", "tagline": "Two duties that follow you out of the lab.", "pages": [25, 65], "era": "all", "video": "8.3",
+    "blocks": [
+      {"type": "p", "era": "all", "pages": [65], "text": "A Certificate of Fitness is a personal responsibility. This short lesson covers what the Fire Department expects from you as a **holder**, including one thing that many people forget: telling it when you move."},
+      {"type": "h", "text": "Report changes promptly"},
+      {"type": "p", "era": "all", "pages": [65], "text": "Applicants and certificate holders must **promptly notify** the Department of a change in:"},
+      {"type": "list", "era": "all", "pages": [65], "items": ["your **home address**", "your **work location**, when it's required for the certificate or permit, or printed on it", "any other information that the Department requires"]},
+      {"type": "p", "era": "all", "pages": [65], "text": "This applies to applicants too. If you move between applying and receiving the certificate, the Department has to know."},
+      {"type": "p", "era": "all", "pages": [65], "text": "Notice that it's **your** duty. Your employer's human resources office may know your new address, but that doesn't count as telling the Fire Department."},
+      {"type": "h", "text": "What you are responsible for"},
+      {"type": "p", "era": "all", "pages": [65], "text": "Certificate and permit holders must make sure that **all requirements of the Fire Code and the Fire Department's rules** are met. That is broad on purpose. It includes the limits, the signs, the storage, the records and the supervision that you studied in the other chapters."},
+      {"type": "h", "text": "What can happen"},
+      {"type": "diagram", "kind": "defs", "era": "all", "pages": [25, 65], "title": "Enforcement action, in plain words", "data": {"items": [{"term": "Violation", "text": "A notice that a rule was broken"}, {"term": "Summons", "text": "An order to answer for it"}, {"term": "Fine", "text": "Money that has to be paid"}, {"term": "Revocation", "text": "The certificate is taken away"}]}},
+      {"type": "p", "era": "all", "pages": [25, 65], "text": "Page 65 names violations, summonses and fines. Page 25 adds that a missing permit can lead to the **revocation** of the certificate. Both the certificate holder and the permit holder can face enforcement action."},
+      {"type": "h", "text": "Work an example"},
+      {"type": "p", "era": "all", "pages": [65], "text": "You change jobs from one university to another in June. Your certificate shows the old work location. In August, an inspector visits the new lab and asks for your certificate. The address doesn't match. The problem isn't that you changed jobs. The problem is that two months went by without telling the Department."},
+      {"type": "h", "text": "Stay out of trouble"},
+      {"type": "diagram", "kind": "path", "era": "all", "pages": [25, 65], "title": "Three habits", "data": {"steps": [{"q": "When you move or change jobs", "a": "Tell the Fire Department, the same week if you can."}, {"q": "When you find a violation", "a": "Fix it or report it to the person who can."}, {"q": "When a permit is about to expire", "a": "Remind the owner before it does."}], "plain": true}},
+      {"type": "p", "era": "all", "pages": [65], "text": "None of this is meant to scare you. A holder who walks through the lab regularly, keeps the records and asks questions early will rarely have a problem."},
+      {"type": "h", "text": "A quick self-check"},
+      {"type": "p", "era": "all", "pages": [25, 65], "text": "Ask yourself four questions twice a year. Does the Fire Department have my home address? Does it have my work location? Are the permits posted and still valid? Is there a problem in the lab that I have noticed but not reported? If any answer bothers you, act on it the same day."},
+      {"type": "callout", "kind": "exam", "era": "all", "pages": [65], "text": "The duty to report an address change belongs to the **holder or applicant**, not the employer, and the word is \"promptly\"."},
+      {"type": "p", "era": "all", "pages": [25], "text": "Remember from Chapter 3 that the building owner and the tenant can be held responsible too. Shared responsibility doesn't make yours smaller."},
+      {"type": "callout", "kind": "key", "era": "all", "pages": [65], "text": "Moved or changed jobs? Tell the Fire Department promptly. And the rules of the lab are your responsibility."}
+    ]
+  }
+]

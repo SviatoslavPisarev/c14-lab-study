@@ -1,0 +1,156 @@
+name: Build the apps
+
+# Runs by hand from the Actions tab, and for every version tag such as v1.0.0.
+# A tag also makes a draft release with the files. Nobody else sees it until you publish it.
+on:
+  workflow_dispatch:
+    inputs:
+      apps: { description: 'Which apps', type: choice, options: [all, windows, mac, android, checks only], default: all }
+      site: { description: 'Load videos from another address (for tests only)', type: string, default: '' }
+  push:
+    tags: ['v*']
+
+permissions: { contents: read }
+env: { SITE_URL: '${{ inputs.site }}' }
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with: { node-version: 24, cache: npm }
+      - run: npm ci
+      - run: npm run check -- ${{ github.ref_type != 'tag' && '--draft' || '' }}
+      - run: npx tsc --noEmit
+      - run: npx vite build
+      - run: npx playwright install --with-deps chromium webkit
+      - run: npm test
+        env: { WEBKIT: '1' } # also runs the iPhone tests, in the engine that Safari uses
+
+  windows:
+    if: github.event_name == 'push' || inputs.apps == 'all' || inputs.apps == 'windows'
+    runs-on: windows-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with: { node-version: 24, cache: npm }
+      - run: npm ci
+      - run: npx tauri build --ci --bundles nsis
+      - name: Install it and try it
+        shell: bash
+        run: |
+          mkdir -p out shots
+          cp src-tauri/target/release/bundle/nsis/*-setup.exe out/C-14-Lab-Study-Windows-Setup.exe
+          npx vite build
+          node tests/installed/windows.mjs out/C-14-Lab-Study-Windows-Setup.exe
+      - uses: actions/upload-artifact@v7
+        with: { name: windows, path: out }
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with: { name: shots-windows, path: shots }
+
+  mac:
+    if: github.event_name == 'push' || inputs.apps == 'all' || inputs.apps == 'mac'
+    runs-on: macos-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with: { node-version: 24, cache: npm }
+      - run: rustup target add aarch64-apple-darwin x86_64-apple-darwin
+      - run: npm ci
+      - run: npx tauri build --ci --target universal-apple-darwin --bundles app,dmg
+      - name: Install it and try it
+        run: |
+          mkdir -p out shots
+          cp src-tauri/target/universal-apple-darwin/release/bundle/dmg/*.dmg out/C-14-Lab-Study-Mac.dmg
+          bash tests/installed/mac.sh out/C-14-Lab-Study-Mac.dmg
+      - uses: actions/upload-artifact@v7
+        with: { name: mac, path: out }
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with: { name: shots-mac, path: shots }
+
+  android:
+    if: github.event_name == 'push' || inputs.apps == 'all' || inputs.apps == 'android'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with: { node-version: 24, cache: npm }
+      - uses: actions/setup-java@v5
+        with: { distribution: temurin, java-version: 21 }
+      - run: rustup target add aarch64-linux-android armv7-linux-androideabi x86_64-linux-android
+      - run: npm ci
+      - name: Signing key
+        env:
+          KEY: ${{ secrets.ANDROID_KEY_BASE64 }}
+          ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+        run: |
+          store="$RUNNER_TEMP/android.jks"
+          if [ -n "$KEY" ]; then
+            echo "$KEY" | base64 --decode > "$store"
+          elif [ "$GITHUB_REF_TYPE" = tag ]; then
+            echo "::error::A release needs the Android signing key. Add the three ANDROID_KEY secrets first (see README)."; exit 1
+          else
+            echo "::warning::No signing key yet, so this APK has a throwaway one. It is only for testing: later versions can't update it."
+            ALIAS=test PASSWORD=$(openssl rand -hex 16); echo "::add-mask::$PASSWORD"
+            keytool -genkeypair -keystore "$store" -alias "$ALIAS" -keyalg RSA -keysize 2048 -validity 30 -storepass "$PASSWORD" -keypass "$PASSWORD" -dname "CN=Test build"
+          fi
+          printf 'storeFile=%s\nkeyAlias=%s\npassword=%s\n' "$store" "$ALIAS" "$PASSWORD" > src-tauri/gen/android/keystore.properties
+      - name: Build
+        run: |
+          export NDK_HOME="$ANDROID_HOME/ndk/$(ls "$ANDROID_HOME/ndk" | sort -V | tail -1)"
+          npx tauri android build --ci --apk --target aarch64 armv7 x86_64
+          mkdir -p out shots
+          cp src-tauri/gen/android/app/build/outputs/apk/universal/release/app-universal-release.apk out/C-14-Lab-Study-Android.apk
+          "$ANDROID_HOME/build-tools/$(ls "$ANDROID_HOME/build-tools" | sort -V | tail -1)/apksigner" verify --print-certs out/C-14-Lab-Study-Android.apk
+      - name: Remove the key from this machine
+        if: always()
+        run: rm -f "$RUNNER_TEMP/android.jks" src-tauri/gen/android/keystore.properties
+      - uses: actions/upload-artifact@v7
+        with: { name: android, path: out }
+
+  android-try:
+    needs: android
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with: { node-version: 24, cache: npm }
+      - run: npm ci && npx vite build && mkdir -p shots
+      - uses: actions/download-artifact@v8
+        with: { name: android, path: out }
+      - name: Allow the emulator to use the processor's virtual machine support
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+      - uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 35
+          target: google_apis
+          arch: x86_64
+          profile: pixel_7
+          disable-animations: true
+          script: node tests/installed/android.mjs out/C-14-Lab-Study-Android.apk
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with: { name: shots-android, path: shots }
+
+  release:
+    if: github.ref_type == 'tag'
+    needs: [checks, windows, mac, android, android-try]
+    runs-on: ubuntu-latest
+    permissions: { contents: write }
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/download-artifact@v8
+        with: { path: files, pattern: '{windows,mac,android}' , merge-multiple: true }
+      - run: gh release create "$GITHUB_REF_NAME" files/* --draft --title "C-14 Lab Study $GITHUB_REF_NAME" --notes-file .github/release-notes.md
+        env: { GH_TOKEN: '${{ github.token }}' }

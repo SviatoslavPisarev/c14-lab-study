@@ -1,0 +1,29 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "C-14 Lab Study",
+  "version": "../package.json",
+  "identifier": "io.github.sviatoslavpisarev.c14labstudy",
+  "build": {
+    "beforeBuildCommand": "npm run build:app",
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://localhost:5173",
+    "frontendDist": "../dist-app"
+  },
+  "app": {
+    "windows": [{ "title": "C-14 Lab Study", "width": 1200, "height": 820, "minWidth": 360, "minHeight": 560 }],
+    "security": {
+      "csp": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; font-src 'self'; media-src 'self' blob: https:; connect-src 'self' ipc: http://ipc.localhost"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis", "dmg"],
+    "icon": ["icons/32x32.png", "icons/128x128.png", "icons/128x128@2x.png", "icons/icon.icns", "icons/icon.ico"],
+    "category": "Education",
+    "shortDescription": "Unofficial C-14 study course",
+    "longDescription": "Unofficial study course for the FDNY C-14 exam. Not affiliated with, endorsed by or approved by the FDNY or the City of New York.",
+    "macOS": { "signingIdentity": "-", "minimumSystemVersion": "11.0" },
+    "windows": { "webviewInstallMode": { "type": "downloadBootstrapper" }, "nsis": { "installMode": "currentUser" } },
+    "android": { "minSdkVersion": 26 }
+  }
+}

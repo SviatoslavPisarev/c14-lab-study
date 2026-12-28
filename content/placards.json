@@ -1,0 +1,15 @@
+{
+  "1": {"top": "#f07d1a", "ink": "#111", "symbol": "burst", "word": "EXPLOSIVES", "num": "1"},
+  "2.1": {"top": "#d3222a", "ink": "#fff", "symbol": "flame", "word": "FLAMMABLE GAS", "num": "2"},
+  "2.2": {"top": "#1f9d55", "ink": "#fff", "symbol": "cylinder", "word": "NON-FLAMMABLE GAS", "num": "2"},
+  "2.3": {"top": "#fff", "ink": "#111", "symbol": "skull", "word": "INHALATION HAZARD", "num": "2"},
+  "3": {"top": "#d3222a", "ink": "#fff", "symbol": "flame", "word": "FLAMMABLE LIQUID", "num": "3"},
+  "4.1": {"top": "#fff", "stripes": "#d3222a", "ink": "#111", "symbol": "flame", "word": "FLAMMABLE SOLID", "num": "4"},
+  "4.2": {"top": "#fff", "bottom": "#d3222a", "ink": "#111", "symbol": "flame", "word": "SPONTANEOUSLY COMBUSTIBLE", "num": "4"},
+  "4.3": {"top": "#2f77bd", "ink": "#fff", "symbol": "flame", "word": "DANGEROUS WHEN WET", "num": "4"},
+  "5.1": {"top": "#ffd800", "ink": "#111", "symbol": "oxidizer", "word": "OXIDIZER", "num": "5.1"},
+  "5.2": {"top": "#ffd800", "ink": "#111", "symbol": "oxidizer", "word": "ORGANIC PEROXIDE", "num": "5.2"},
+  "6": {"top": "#fff", "ink": "#111", "symbol": "skull", "word": "TOXIC", "num": "6"},
+  "7": {"top": "#ffd800", "bottom": "#fff", "ink": "#111", "symbol": "radioactive", "word": "RADIOACTIVE", "num": "7"},
+  "8": {"top": "#fff", "bottom": "#111", "ink": "#111", "ink2": "#fff", "symbol": "corrosive", "word": "CORROSIVE", "num": "8"}
+}

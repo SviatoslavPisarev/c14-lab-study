@@ -1,0 +1,310 @@
+{
+ "id": "4.3",
+ "title": "Four choices, one number",
+ "era": "new",
+ "duration": 46.07,
+ "scenes": [
+  {
+   "id": "hook",
+   "pages": [
+    34
+   ],
+   "start": 0,
+   "lines": [
+    {
+     "start": 0.12,
+     "end": 2.745,
+     "phrases": [
+      {
+       "cap": "Don't memorize this table.",
+       "say": "Don't memorize this table.",
+       "start": 0.12,
+       "end": 1.7845416666666667
+      },
+      {
+       "cap": "Learn how to use it.",
+       "say": "Learn how to use it.",
+       "start": 1.7845416666666667,
+       "end": 2.745
+      }
+     ]
+    }
+   ],
+   "end": 2.8970000000000002
+  },
+  {
+   "id": "steps",
+   "pages": [
+    101
+   ],
+   "start": 2.8970000000000002,
+   "lines": [
+    {
+     "start": 3.125,
+     "end": 4.95,
+     "phrases": [
+      {
+       "cap": "Appendix D takes four choices.",
+       "say": "Appendix D takes four choices.",
+       "start": 3.125,
+       "end": 4.95
+      }
+     ]
+    },
+    {
+     "start": 5.15,
+     "end": 9.675,
+     "phrases": [
+      {
+       "cap": "One, the class.",
+       "say": "One, the class.",
+       "start": 5.15,
+       "end": 6.197958333333334
+      },
+      {
+       "cap": "Class D is Table D1.",
+       "say": "Class D is Table D one.",
+       "start": 6.197958333333334,
+       "end": 8.056458333333333
+      },
+      {
+       "cap": "Class B is Table D2.",
+       "say": "Class B is Table D two.",
+       "start": 8.056458333333333,
+       "end": 9.675
+      }
+     ]
+    },
+    {
+     "start": 9.875,
+     "end": 12.754999999999999,
+     "phrases": [
+      {
+       "cap": "Two, the side.",
+       "say": "Two, the side.",
+       "start": 9.875,
+       "end": 11.005083333333333
+      },
+      {
+       "cap": "Cabinets excluded, or included.",
+       "say": "Cabinets excluded, or included.",
+       "start": 11.005083333333333,
+       "end": 12.754999999999999
+      }
+     ]
+    },
+    {
+     "start": 12.954999999999998,
+     "end": 17.459999999999997,
+     "phrases": [
+      {
+       "cap": "Three, the column.",
+       "say": "Three, the column.",
+       "start": 12.954999999999998,
+       "end": 14.083874999999999
+      },
+      {
+       "cap": "For Class D: teaching lab or not,",
+       "say": "For Class D: teaching lab or not,",
+       "start": 14.083874999999999,
+       "end": 16.406374999999997
+      },
+      {
+       "cap": "then the fire rating.",
+       "say": "then the fire rating.",
+       "start": 16.406374999999997,
+       "end": 17.459999999999997
+      }
+     ]
+    },
+    {
+     "start": 17.659999999999997,
+     "end": 18.874999999999996,
+     "phrases": [
+      {
+       "cap": "Four, the lab size.",
+       "say": "Four, the lab size.",
+       "start": 17.659999999999997,
+       "end": 18.874999999999996
+      }
+     ]
+    }
+   ],
+   "end": 19.026999999999994
+  },
+  {
+   "id": "example",
+   "pages": [
+    101
+   ],
+   "start": 19.026999999999994,
+   "lines": [
+    {
+     "start": 19.254999999999995,
+     "end": 25.389999999999993,
+     "phrases": [
+      {
+       "cap": "Try one.",
+       "say": "Try one.",
+       "start": 19.254999999999995,
+       "end": 20.007999999999996
+      },
+      {
+       "cap": "A Class D research lab.",
+       "say": "A Class D research lab.",
+       "start": 20.007999999999996,
+       "end": 21.878416666666663
+      },
+      {
+       "cap": "2-hour rating, 8,000 square feet,",
+       "say": "Two-hour rating, eight thousand square feet,",
+       "start": 21.878416666666663,
+       "end": 24.328583333333327
+      },
+      {
+       "cap": "cabinets included.",
+       "say": "cabinets included.",
+       "start": 24.328583333333327,
+       "end": 25.389999999999993
+      }
+     ]
+    },
+    {
+     "start": 25.589999999999993,
+     "end": 29.48999999999999,
+     "phrases": [
+      {
+       "cap": "Take the include side,",
+       "say": "Take the include side,",
+       "start": 25.589999999999993,
+       "end": 27.060583333333327
+      },
+      {
+       "cap": "the 2-hour column,",
+       "say": "the two-hour column,",
+       "start": 27.060583333333327,
+       "end": 28.232499999999995
+      },
+      {
+       "cap": "and the 8,000 row.",
+       "say": "and the eight thousand row.",
+       "start": 28.232499999999995,
+       "end": 29.48999999999999
+      }
+     ]
+    },
+    {
+     "start": 29.68999999999999,
+     "end": 31.199999999999992,
+     "phrases": [
+      {
+       "cap": "160 gallons.",
+       "say": "One hundred sixty gallons.",
+       "start": 29.68999999999999,
+       "end": 31.199999999999992
+      }
+     ]
+    }
+   ],
+   "end": 31.35199999999999
+  },
+  {
+   "id": "changes",
+   "pages": [
+    101
+   ],
+   "start": 31.35199999999999,
+   "lines": [
+    {
+     "start": 31.57999999999999,
+     "end": 34.46499999999999,
+     "phrases": [
+      {
+       "cap": "Same lab, 1-hour rating?",
+       "say": "Same lab, one-hour rating?",
+       "start": 31.57999999999999,
+       "end": 33.54545833333332
+      },
+      {
+       "cap": "150.",
+       "say": "One hundred fifty.",
+       "start": 33.54545833333332,
+       "end": 34.46499999999999
+      }
+     ]
+    },
+    {
+     "start": 34.66499999999999,
+     "end": 37.004999999999995,
+     "phrases": [
+      {
+       "cap": "Only what's outside the cabinets?",
+       "say": "Only what's outside the cabinets?",
+       "start": 34.66499999999999,
+       "end": 36.56499999999999
+      },
+      {
+       "cap": "80.",
+       "say": "Eighty.",
+       "start": 36.56499999999999,
+       "end": 37.004999999999995
+      }
+     ]
+    },
+    {
+     "start": 37.205,
+     "end": 40.955,
+     "phrases": [
+      {
+       "cap": "What if it's a teaching lab?",
+       "say": "What if it's a teaching lab?",
+       "start": 37.205,
+       "end": 38.82041666666667
+      },
+      {
+       "cap": "Cabinets included, 150.",
+       "say": "Cabinets included, one hundred fifty.",
+       "start": 38.82041666666667,
+       "end": 40.955
+      }
+     ]
+    }
+   ],
+   "end": 41.107
+  },
+  {
+   "id": "remember",
+   "pages": [
+    101
+   ],
+   "start": 41.107,
+   "lines": [
+    {
+     "start": 41.335,
+     "end": 44.77,
+     "phrases": [
+      {
+       "cap": "Remember:",
+       "say": "Remember:",
+       "start": 41.335,
+       "end": 41.86
+      },
+      {
+       "cap": "table, side, column, row.",
+       "say": "table, side, column, row.",
+       "start": 41.86,
+       "end": 43.8155
+      },
+      {
+       "cap": "Then read the number.",
+       "say": "Then read the number.",
+       "start": 43.8155,
+       "end": 44.77
+      }
+     ]
+    }
+   ],
+   "end": 46.07
+  }
+ ]
+}
