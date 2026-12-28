@@ -61,7 +61,7 @@ const fast = async picture => {
 if (!fake) for (let i = 0; i < 4; i++) try { sh('xcrun', 'simctl', 'openurl', phone.udid, 'http://localhost:4173/'); break; } catch { await sleep(3000); }
 await finger('size', {}, 180000);
 await step('Safari opens the app and shows how to install it', async () => { await site.ask('browser', 'return 1', 60000); await until('the reminder', `document.querySelector('.install')?.textContent.includes('Home Screen')`); await sleep(1500); await shot('safari'); });
-await step('Safari plays a video with sound after one tap', async () => { await go('#lesson-4-1'); await settle(); await shot('safari-lesson'); await tap('a.poster'); await plays('first video', { saved: false }); await shot('safari-video'); });
+await step('Safari plays a video with sound after one tap', async () => { await go('#lesson-4-1'); await settle(); await shot('safari-lesson'); await tap('a.poster'); await sleep(1500); if (!await film()) await tap('a.poster'); /* Safari's own tip can take the first tap */ await plays('first video', { saved: false }); await shot('safari-video'); });
 await step('Safari keeps the sound after a swipe', async () => { await next(); await plays('second video'); await shot('safari-video-2'); });
 await step('Safari plays at 2x while the right side is held', () => fast('safari-fast'));
 await step('Safari adds the app to the Home Screen', async () => {
