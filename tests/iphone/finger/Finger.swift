@@ -41,7 +41,7 @@ final class Finger: XCTestCase {
       let kinds = [XCUIElement.ElementType.button, .cell, .icon, .menuItem].map { NSNumber(value: $0.rawValue) }
       let named = app.descendants(matching: .any).matching(NSPredicate(format: "elementType IN %@ AND (label IN %@ OR identifier IN %@)", kinds, names, names))
       repeat {
-        for i in 0..<min(named.count, 6) where named.element(boundBy: i).isHittable { named.element(boundBy: i).tap(); return true }
+        for i in 0..<min(named.count, 6) where named.element(boundBy: i).isHittable && named.element(boundBy: i).isEnabled { named.element(boundBy: i).tap(); return true }
         Thread.sleep(forTimeInterval: 0.3)
       } while Date() < until
       return false
