@@ -47,12 +47,23 @@ async function plays(what, { saved, muted = false } = {}) {
 const next = async () => { const [w, h] = await finger('size'); await finger('swipe', { from: [w / 2, h * 0.7], to: [w / 2, h * 0.25] }); await sleep(900); };
 async function step(name, f) { try { await f(); console.log(`ok   ${name}`); } catch (e) { failed++; console.log(`FAIL ${name}: ${e.message}`); await shot(`fail-${name.replace(/\W+/g, '-')}`).catch(() => {}); } }
 
+/** Holds the right side of the playing video for four seconds, and looks at it before and after letting go. */
+const fast = async picture => {
+  if (fake) return;
+  const [w, h] = await finger('size'), state = () => ask(`const v = document.querySelector('video'); return [v.playbackRate, v.paused, !!document.querySelector('.fast')].join()`);
+  const hold = finger('hold', { at: [w * 0.85, h * 0.45], for: 4 }); let held;
+  for (let i = 0; i < 16 && held !== '2,false,true'; i++) { held = await state(); await sleep(200); }
+  sh('xcrun', 'simctl', 'io', phone.udid, 'screenshot', `${shots}/${String(++pictures).padStart(2, '0')}-${picture}.png`);
+  await hold; await sleep(500); const after = await state(); if (held !== '2,false,true' || after !== '1,false,false') throw new Error(`while holding: ${held}, then: ${after}`);
+};
+
 // In Safari -------------------------------------------------------------
 if (!fake) for (let i = 0; i < 4; i++) try { sh('xcrun', 'simctl', 'openurl', phone.udid, 'http://localhost:4173/'); break; } catch { await sleep(3000); }
 await finger('size', {}, 180000);
 await step('Safari opens the app and shows how to install it', async () => { await site.ask('browser', 'return 1', 60000); await until('the reminder', `document.querySelector('.install')?.textContent.includes('Home Screen')`); await sleep(1500); await shot('safari'); });
 await step('Safari plays a video with sound after one tap', async () => { await go('#lesson-4-1'); await settle(); await shot('safari-lesson'); await tap('a.poster'); await plays('first video', { saved: false }); await shot('safari-video'); });
 await step('Safari keeps the sound after a swipe', async () => { await next(); await plays('second video'); await shot('safari-video-2'); });
+await step('Safari plays at 2x while the right side is held', () => fast('safari-fast'));
 await step('Safari adds the app to the Home Screen', async () => {
   await go('#course'); await ask('scrollTo(0, 0)'); await sleep(800);
   if (!await finger('press', { app: SAFARI, names: ['Share', 'ShareButton'], wait: 2 })) { if (!await finger('press', { app: SAFARI, names: ['More', 'MoreMenuButton', 'MoreButton', '•••'], wait: 2 })) throw new Error('no menu button'); await sleep(1000); await shot('safari-menu'); if (!await finger('press', { app: SAFARI, names: ['Share', 'ShareButton', 'Share…'], wait: 3 })) { await tree(SAFARI); throw new Error('no Share button'); } }
@@ -81,6 +92,7 @@ await step('a lesson can be read and answered', async () => {
   for (const q of await ask(`return [...document.querySelectorAll('.question')].map(q => q.dataset.q)`)) await tap(`[data-q="${q}"] .option`); await until('complete', `document.querySelector('.finish')?.textContent.includes('This lesson is complete')`); await shot('app-questions');
 });
 await step('videos play with sound, and a swipe keeps it', async () => { await go('#ch4'); await go('#lesson-4-2'); await tap('a.poster'); await plays('first'); await shot('app-video'); await fills('.feed'); await next(); await plays('after a swipe'); await tap('section:has(video) .controls .round'); await sleep(300); if ((await film()).playing) throw new Error('pause did not work'); await tap('section:has(video) .controls .round'); await plays('after a pause'); });
+await step('the app plays at 2x while the right side is held', () => fast('app-fast'));
 await step('turning the phone shows the wide video', async () => { await finger('turn', { to: 'wide' }); await sleep(2500); await shot('app-video-wide'); const v = await film(); if (v.tall) throw new Error(JSON.stringify(v)); await go('#lesson-4-2'); await sleep(800); await shot('app-lesson-wide'); await finger('turn', { to: 'tall' }); await sleep(2000); });
 await step('a chapter of videos can be saved', async () => { await go('#ch4'); await tap('.btn', 'Save 6'); await until('saved', `document.body.textContent.includes('are saved on this device')`, 60000); await shot('app-saved'); console.log('  kept by the phone:', await ask('return navigator.storage.persisted()')); });
 await step('it works without a connection after a restart', async () => {
