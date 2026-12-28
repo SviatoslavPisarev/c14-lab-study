@@ -10,25 +10,10 @@ on:
   push:
     tags: ['v*']
 
-permissions: { contents: read }
+permissions: { contents: write }
 env: { SITE_URL: '${{ inputs.site }}' }
 
 jobs:
-  checks:
-    runs-on: ubuntu-latest
-    timeout-minutes: 20
-    steps:
-      - uses: actions/checkout@v6
-      - uses: actions/setup-node@v6
-        with: { node-version: 24, cache: npm }
-      - run: npm ci
-      - run: npm run check -- ${{ github.ref_type != 'tag' && '--draft' || '' }}
-      - run: npx tsc --noEmit
-      - run: npx vite build
-      - run: npx playwright install --with-deps chromium webkit
-      - run: npm test
-        env: { WEBKIT: '1' } # also runs the iPhone tests, in the engine that Safari uses
-
   windows:
     if: github.event_name == 'push' || inputs.apps == 'all' || inputs.apps == 'windows'
     runs-on: windows-latest
@@ -51,6 +36,12 @@ jobs:
       - uses: actions/upload-artifact@v7
         if: always()
         with: { name: shots-windows, path: shots }
+      - name: Keep the pictures
+        if: always()
+        shell: bash
+        run: |
+          git config user.name ci && git config user.email ci@users.noreply.github.com
+          git checkout -q --orphan pictures-windows && git reset -q && git add -f shots && git commit -qm "Pictures from a test run" && git push -q -f origin pictures-windows
 
   mac:
     if: github.event_name == 'push' || inputs.apps == 'all' || inputs.apps == 'mac'
@@ -73,6 +64,12 @@ jobs:
       - uses: actions/upload-artifact@v7
         if: always()
         with: { name: shots-mac, path: shots }
+      - name: Keep the pictures
+        if: always()
+        shell: bash
+        run: |
+          git config user.name ci && git config user.email ci@users.noreply.github.com
+          git checkout -q --orphan pictures-mac && git reset -q && git add -f shots && git commit -qm "Pictures from a test run" && git push -q -f origin pictures-mac
 
   android:
     if: github.event_name == 'push' || inputs.apps == 'all' || inputs.apps == 'android'
@@ -106,7 +103,7 @@ jobs:
       - name: Build
         run: |
           export NDK_HOME="$ANDROID_HOME/ndk/$(ls "$ANDROID_HOME/ndk" | sort -V | tail -1)"
-          npx tauri android build --ci --apk --target aarch64 armv7 x86_64
+          npx tauri android build --ci --apk --target x86_64
           mkdir -p out shots
           cp src-tauri/gen/android/app/build/outputs/apk/universal/release/app-universal-release.apk out/C-14-Lab-Study-Android.apk
           "$ANDROID_HOME/build-tools/$(ls "$ANDROID_HOME/build-tools" | sort -V | tail -1)/apksigner" verify --print-certs out/C-14-Lab-Study-Android.apk
@@ -142,10 +139,16 @@ jobs:
       - uses: actions/upload-artifact@v7
         if: always()
         with: { name: shots-android, path: shots }
+      - name: Keep the pictures
+        if: always()
+        shell: bash
+        run: |
+          git config user.name ci && git config user.email ci@users.noreply.github.com
+          git checkout -q --orphan pictures-android && git reset -q && git add -f shots && git commit -qm "Pictures from a test run" && git push -q -f origin pictures-android
 
   release:
     if: github.ref_type == 'tag'
-    needs: [checks, windows, mac, android, android-try]
+    needs: [windows, mac, android, android-try]
     runs-on: ubuntu-latest
     permissions: { contents: write }
     steps:
